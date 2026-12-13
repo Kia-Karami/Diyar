@@ -1,0 +1,23 @@
+{
+  "name": "@diyar/mcp-core",
+  "version": "0.0.0",
+  "description": "MCP server for deterministic Persian and Iran utilities.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "diyar-mcp-core": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@diyar/core": "workspace:*",
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.24.0"
+  }
+}

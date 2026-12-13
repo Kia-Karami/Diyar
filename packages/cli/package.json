@@ -1,0 +1,21 @@
+{
+  "name": "@diyar/cli",
+  "version": "0.0.0",
+  "description": "Diyar command line interface.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "diyar": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@diyar/core": "workspace:*"
+  }
+}
