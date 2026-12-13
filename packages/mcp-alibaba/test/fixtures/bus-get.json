@@ -1,0 +1,50 @@
+{
+  "result": {
+    "firstNextAvailableDate": null,
+    "firstNextAvailablePrice": 0.0,
+    "routeAvailability": "Available",
+    "state": false,
+    "availableList": [
+      {
+        "proposalId": "TEST_BUS_PROPOSAL_1",
+        "companyName": "آرو (پایانه جنوب)",
+        "departureDate": "1405/09/29",
+        "departureTime": "17:30",
+        "departureDateTime": "2026-12-20T17:30:00",
+        "busType": "تک صندلی VIP",
+        "orginCityName": "تهران پایانه جنوب",
+        "destinationCityName": "مشهد",
+        "price": 16100000,
+        "beforeDiscountPrice": 16100000,
+        "availableSeats": 15,
+        "orginTerminal": "تهران پایانه جنوب",
+        "destinationTerminal": "پایانه امام رضا",
+        "originCityCode": "11320000",
+        "destinationCityCode": "31310000",
+        "isRefundable": true,
+        "isCharter": false
+      },
+      {
+        "proposalId": "TEST_BUS_PROPOSAL_2",
+        "companyName": "آرو (پایانه جنوب)",
+        "departureDate": "1405/09/29",
+        "departureTime": "18:30",
+        "departureDateTime": "2026-12-20T18:30:00",
+        "busType": "تک صندلی VIP",
+        "orginCityName": "تهران پایانه جنوب",
+        "destinationCityName": "مشهد",
+        "price": 16100000,
+        "beforeDiscountPrice": 16100000,
+        "availableSeats": 25,
+        "orginTerminal": "تهران پایانه جنوب",
+        "destinationTerminal": "پایانه امام رضا",
+        "originCityCode": "11320000",
+        "destinationCityCode": "31310000",
+        "isRefundable": true,
+        "isCharter": false
+      }
+    ]
+  },
+  "success": true,
+  "error": null
+}

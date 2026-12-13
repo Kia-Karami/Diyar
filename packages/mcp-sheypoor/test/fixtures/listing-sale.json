@@ -1,0 +1,159 @@
+{
+  "jsonapi": { "version": "1.1" },
+  "meta": {
+    "seo": {
+      "title": "آپارتمان نمونه ۱۱۳ متری در الهیه",
+      "description": "آپارتمان نمونه با تمام امکانات.",
+      "h1": "آپارتمان نمونه ۱۱۳ متری"
+    }
+  },
+  "links": {
+    "self": "https://www.sheypoor.com/api/v10.0.0/listings/400000001"
+  },
+  "data": {
+    "type": "publicListingDetails",
+    "id": "400000001",
+    "attributes": {
+      "title": "آپارتمان نمونه ۱۱۳ متری در الهیه",
+      "url": "https://www.sheypoor.com/v/sample-apartment-400000001.html",
+      "timePassedLabel": "لحظاتی پیش",
+      "imageCount": 4,
+      "videoCount": 0,
+      "breadcrumbs": [
+        {
+          "title": "استان تهران",
+          "url": "https://www.sheypoor.com/s/tehran-province",
+          "type": "region"
+        },
+        {
+          "title": "تهران",
+          "url": "https://www.sheypoor.com/s/tehran",
+          "type": "city"
+        },
+        {
+          "title": "املاک",
+          "url": "https://www.sheypoor.com/s/tehran/real-estate",
+          "type": "category",
+          "subType": 1
+        },
+        {
+          "title": "خرید و فروش خانه و آپارتمان",
+          "url": "https://www.sheypoor.com/s/tehran/houses-apartments-for-sale",
+          "type": "category",
+          "subType": 2
+        },
+        {
+          "title": "الهیه",
+          "url": "https://www.sheypoor.com/s/tehran/elahiyeh/houses-apartments-for-sale",
+          "type": "neighbourhood"
+        }
+      ],
+      "seller": {
+        "url": "https://www.sheypoor.com/users/redacted",
+        "name": "[redacted seller]",
+        "registeredAt": "عضو شیپور از سال ۱۳۹۷",
+        "image": "https://www.sheypoor.com/img/placeholders/user-redesign.png",
+        "rates": null,
+        "hasReviews": false,
+        "callbackUrl": null,
+        "listingCount": null,
+        "invoiceCount": null
+      },
+      "hideContactInfo": false,
+      "consultant": null,
+      "isSecurable": false,
+      "labels": [],
+      "topCategoryId": 43603,
+      "categoryId": 43604,
+      "price": [
+        {
+          "label": null,
+          "amount": 12500000000,
+          "currency": "تومان"
+        }
+      ],
+      "deliveryPrices": null,
+      "description": "آپارتمان نمونه ۱۱۳ متری\n\nبا تمام امکانات\nتک واحدی\nنور عالی\n\nآدرس: تهران، خیابان نمونه، پلاک ۱۲\nتماس: 09123456789\nایمیل: test@example.com",
+      "location": "تهران، تهران، الهیه",
+      "images": [
+        {
+          "source": {
+            "mobile": "https://cdn.sheypoor.com/imgs/redacted/400000001/mobile-1.webp",
+            "desktop": "https://cdn.sheypoor.com/imgs/redacted/400000001/desktop-1.webp"
+          },
+          "title": "تصویر نمونه ۱",
+          "alt": "تصویر نمونه ۱"
+        },
+        {
+          "source": {
+            "mobile": "https://cdn.sheypoor.com/imgs/redacted/400000001/mobile-2.webp",
+            "desktop": "https://cdn.sheypoor.com/imgs/redacted/400000001/desktop-2.webp"
+          },
+          "title": "تصویر نمونه ۲",
+          "alt": "تصویر نمونه ۲"
+        },
+        {
+          "source": {
+            "mobile": "https://cdn.sheypoor.com/imgs/redacted/400000001/mobile-3.webp",
+            "desktop": "https://cdn.sheypoor.com/imgs/redacted/400000001/desktop-3.webp"
+          },
+          "title": "تصویر نمونه ۳",
+          "alt": "تصویر نمونه ۳"
+        },
+        {
+          "source": {
+            "mobile": "https://cdn.sheypoor.com/imgs/redacted/400000001/mobile-4.webp",
+            "desktop": "https://cdn.sheypoor.com/imgs/redacted/400000001/desktop-4.webp"
+          },
+          "title": "تصویر نمونه ۴",
+          "alt": "تصویر نمونه ۴"
+        }
+      ],
+      "videos": [],
+      "phone": "0912XXX6789",
+      "isPhoneVerified": true,
+      "isShopProfile": false,
+      "paidTags": [],
+      "actions": ["chat", "call"],
+      "attributes": [
+        {
+          "a68085": "113",
+          "id": "68085",
+          "key": "متراژ",
+          "value": "113",
+          "type": "1",
+          "mobileApiVersion": "0"
+        },
+        {
+          "a68094": "440470",
+          "id": "68094",
+          "key": "نوع ملک",
+          "value": "آپارتمان",
+          "type": "5",
+          "mobileApiVersion": "0"
+        },
+        {
+          "a68133": "439415",
+          "id": "68133",
+          "key": "تعداد اتاق",
+          "value": "2",
+          "type": "5",
+          "mobileApiVersion": "0"
+        },
+        {
+          "a69190": "459874",
+          "id": "69190",
+          "key": "پارکینگ",
+          "value": "دارد",
+          "type": "5",
+          "mobileApiVersion": "0"
+        }
+      ],
+      "position": { "lat": 35.123456, "lon": 51.456789 },
+      "approximatePosition": false,
+      "mapImage": "https://cdn.sheypoor.com/imgs/redacted/map.webp",
+      "addedAt": "2026-12-13 16:54:49.3544",
+      "specificationSummary": null
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "closingPriceDaily": [
+    {
+      "priceChange": -140.0,
+      "priceMin": 5790.0,
+      "priceMax": 6090.0,
+      "priceYesterday": 5960.0,
+      "priceFirst": 6090.0,
+      "insCode": "46348559193224090",
+      "dEven": 20261212,
+      "hEven": 122958,
+      "pClosing": 5810.0,
+      "pDrCotVal": 5820.0,
+      "zTotTran": 40002.0,
+      "qTotTran5J": 2226487339.0,
+      "qTotCap": 12934739896940.0
+    },
+    {
+      "priceChange": 170.0,
+      "priceMin": 5810.0,
+      "priceMax": 5990.0,
+      "priceYesterday": 5820.0,
+      "priceFirst": 5820.0,
+      "insCode": "46348559193224090",
+      "dEven": 20261209,
+      "hEven": 150333,
+      "pClosing": 5960.0,
+      "pDrCotVal": 5990.0,
+      "zTotTran": 24944.0,
+      "qTotTran5J": 1844796617.0,
+      "qTotCap": 11004209622220.0
+    },
+    {
+      "priceChange": -170.0,
+      "priceMin": 5820.0,
+      "priceMax": 5950.0,
+      "priceYesterday": 5990.0,
+      "priceFirst": 5900.0,
+      "insCode": "46348559193224090",
+      "dEven": 20261208,
+      "hEven": 122959,
+      "pClosing": 5820.0,
+      "pDrCotVal": 5820.0,
+      "zTotTran": 20781.0,
+      "qTotTran5J": 1177859481.0,
+      "qTotCap": 6860900578060.0
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "message": null,
+  "result": {
+    "suggestions": [
+      {
+        "resultType": "plp",
+        "title": "تهران - استان تهران",
+        "url": "city-tehran",
+        "countText": "1966 اقامتگاه"
+      },
+      {
+        "resultType": "plp",
+        "title": "استان تهران",
+        "url": "province-tehran",
+        "countText": "2694 اقامتگاه"
+      },
+      {
+        "resultType": "plp",
+        "title": "آپارتمان‌های تهران",
+        "url": "stays-tehran-apartment",
+        "countText": "1499 اقامتگاه"
+      }
+    ]
+  },
+  "success": true,
+  "error": null
+}

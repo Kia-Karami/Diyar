@@ -1,0 +1,22 @@
+{
+  "closingPriceInfo": {
+    "instrumentState": {
+      "cEtaval": "A ",
+      "underSupervision": 1,
+      "cEtavalTitle": "مجاز"
+    },
+    "priceChange": 0.0,
+    "priceMin": 5790.0,
+    "priceMax": 5980.0,
+    "priceYesterday": 5810.0,
+    "priceFirst": 5800.0,
+    "insCode": "0",
+    "dEven": 20261213,
+    "hEven": 123000,
+    "pClosing": 5970.0,
+    "pDrCotVal": 5980.0,
+    "zTotTran": 30935.0,
+    "qTotTran5J": 2727265981.0,
+    "qTotCap": 16279613713640.0
+  }
+}

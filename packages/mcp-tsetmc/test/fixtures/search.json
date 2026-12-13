@@ -1,0 +1,20 @@
+{
+  "instrumentSearch": [
+    {
+      "insCode": "46348559193224090",
+      "lVal18AFC": "فولاد",
+      "lVal30": "فولاد مباركه اصفهان",
+      "flowTitle": "بازار بورس",
+      "cIsin": null,
+      "cgrValCotTitle": ""
+    },
+    {
+      "insCode": "56871139881800017",
+      "lVal18AFC": "توسكا",
+      "lVal30": "صندوق س توسعه فولاد- ثابت",
+      "flowTitle": "بازار بورس",
+      "cIsin": null,
+      "cgrValCotTitle": "بازار صندوق های قابل معامله"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "status": true,
+  "errors": [],
+  "metadata": null,
+  "data": {
+    "brand": "immotors",
+    "brand_fa": "آی ام موتورز",
+    "model": "ls7",
+    "model_fa": "LS7",
+    "trim": "luxury",
+    "trim_fa": "لاکچری",
+    "image": "https://cdn.example.test/price.jpg",
+    "review_url": "/car-reviews/immotors/ls7-specs-1677-luxury",
+    "last_update": "3 ساعت پیش",
+    "seo": null,
+    "items": [
+      {
+        "detail": {
+          "trim": "luxury",
+          "trim_fa": "لاکچری",
+          "model_year": 2025,
+          "class": null,
+          "price": 19500000000,
+          "price_diff": 0,
+          "price_date": "3 ساعت پیش",
+          "price_provider": "قیمت بازار"
+        },
+        "history": [
+          {
+            "price": 19500000000,
+            "date": "18 آذر"
+          },
+          {
+            "price": 19500000000,
+            "date": "21 آذر"
+          },
+          {
+            "price": 19500000000,
+            "date": "22 آذر"
+          }
+        ]
+      },
+      {
+        "detail": {
+          "trim": "luxury",
+          "trim_fa": "لاکچری",
+          "model_year": 2025,
+          "class": null,
+          "price": 19300000000,
+          "price_diff": 0,
+          "price_date": "3 ساعت پیش",
+          "price_provider": "قیمت نمایندگی"
+        },
+        "history": [
+          {
+            "price": 19300000000,
+            "date": "18 آذر"
+          },
+          {
+            "price": 19300000000,
+            "date": "21 آذر"
+          },
+          {
+            "price": 19300000000,
+            "date": "22 آذر"
+          }
+        ]
+      }
+    ]
+  }
+}

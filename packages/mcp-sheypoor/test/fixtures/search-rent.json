@@ -1,0 +1,148 @@
+{
+  "data": [
+    {
+      "id": "400000101",
+      "type": "normal",
+      "attributes": {
+        "title": "اجاره آپارتمان نمونه ۷۵ متری",
+        "location": "تهران، پونک",
+        "bump": false,
+        "url": "https://www.sheypoor.com/v/sample-rent-400000101.html",
+        "categoryId": 43604,
+        "timePassedLabel": "۱ روز پیش",
+        "price": [
+          {
+            "label": "رهن",
+            "amount": "500,000,000",
+            "currency": "تومان"
+          },
+          {
+            "label": "اجاره",
+            "amount": "22,000,000",
+            "currency": "تومان"
+          }
+        ],
+        "priceTag": null,
+        "paidTags": [],
+        "images": {
+          "thumbnails": {
+            "round": "https://cdn.sheypoor.com/imgs/redacted/400000101/round.webp",
+            "landscape": "https://cdn.sheypoor.com/imgs/redacted/400000101/landscape.webp"
+          }
+        },
+        "imageCount": 8,
+        "videoCount": 0,
+        "shopLogo": null,
+        "isSecurePurchase": false,
+        "telephone": "[redacted]",
+        "hidePhoneNumber": false,
+        "categories": [
+          { "name": "املاک", "id": "43603" },
+          { "name": "رهن و اجاره خانه و آپارتمان", "id": 43606 }
+        ]
+      },
+      "fullAttributes": [],
+      "description": "آپارتمان نمونه.",
+      "geo": { "lat": 0, "lon": 0 },
+      "sort": [1, 1797179333212]
+    },
+    {
+      "id": "400000102",
+      "type": "normal",
+      "attributes": {
+        "title": "اجاره واحد نمونه با رهن کامل",
+        "location": "تهران، جنت آباد",
+        "bump": false,
+        "url": "https://www.sheypoor.com/v/sample-rent-400000102.html",
+        "categoryId": 43604,
+        "timePassedLabel": "۳ ساعت پیش",
+        "price": [
+          {
+            "label": "رهن",
+            "amount": "5,300,000,000",
+            "currency": "تومان"
+          }
+        ],
+        "priceTag": null,
+        "paidTags": [],
+        "images": {
+          "thumbnails": {
+            "round": "https://cdn.sheypoor.com/imgs/redacted/400000102/round.webp",
+            "landscape": "https://cdn.sheypoor.com/imgs/redacted/400000102/landscape.webp"
+          }
+        },
+        "imageCount": 2,
+        "videoCount": 0,
+        "shopLogo": null,
+        "isSecurePurchase": false,
+        "telephone": "[redacted]",
+        "hidePhoneNumber": false,
+        "categories": [
+          { "name": "املاک", "id": "43603" },
+          { "name": "رهن و اجاره خانه و آپارتمان", "id": 43606 }
+        ]
+      },
+      "fullAttributes": [],
+      "description": "واحد نمونه.",
+      "geo": { "lat": 0, "lon": 0 },
+      "sort": [1, 1797179000000]
+    },
+    {
+      "id": "400000103",
+      "type": "normal",
+      "attributes": {
+        "title": "اجاره ویلا نمونه با قیمت توافقی",
+        "location": "تهران، سعادت آباد",
+        "bump": false,
+        "url": "https://www.sheypoor.com/v/sample-rent-400000103.html",
+        "categoryId": 43604,
+        "timePassedLabel": "۲ روز پیش",
+        "price": [
+          {
+            "label": "رهن",
+            "amount": "توافقی",
+            "currency": ""
+          },
+          {
+            "label": "اجاره",
+            "amount": "توافقی",
+            "currency": ""
+          }
+        ],
+        "priceTag": null,
+        "paidTags": [],
+        "images": {
+          "thumbnails": {
+            "round": "https://cdn.sheypoor.com/imgs/redacted/400000103/round.webp",
+            "landscape": "https://cdn.sheypoor.com/imgs/redacted/400000103/landscape.webp"
+          }
+        },
+        "imageCount": 1,
+        "videoCount": 0,
+        "shopLogo": null,
+        "isSecurePurchase": false,
+        "telephone": "[redacted]",
+        "hidePhoneNumber": false,
+        "categories": [
+          { "name": "املاک", "id": "43603" },
+          { "name": "رهن و اجاره خانه و آپارتمان", "id": 43606 }
+        ]
+      },
+      "fullAttributes": [],
+      "description": "ویلا نمونه.",
+      "geo": { "lat": 0, "lon": 0 },
+      "sort": [1, 1797079333212]
+    }
+  ],
+  "extra_sections": [],
+  "meta": {
+    "total": 4783,
+    "normal_count": 3,
+    "p": 1,
+    "items_per_page": 24,
+    "mnp": 0,
+    "mxp": 200000000,
+    "api_version": "v10.0.0",
+    "add_style": "gallery_view"
+  }
+}

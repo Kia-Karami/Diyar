@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "message": null,
+  "object": {
+    "id": 123,
+    "phone": "09121234567",
+    "firstname": "Test",
+    "lastname": "User",
+    "email": "test@example.invalid",
+    "credit": 500000
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "id": 13838,
+  "title": "شمارهٔ ۴",
+  "fullTitle": "رودکی » قصاید و قطعات » شمارهٔ ۴",
+  "urlSlug": "sh4",
+  "fullUrl": "/roodaki/baghimande/sh4",
+  "plainText": "دلا  تا کی همی جویی منی را\r\nچه داری دوست هرزه دشمنی را\r\nچرا جویی وفا از بی وفایی\r\nچه کوبی بیهده سرد آهنی را\r\nایا سوسن بناگوشی که داری\r\nبه رشک خویشتن هر سوسنی را\r\nیکی زین برزن ناراه برشو\r\nکه بر آتش نشانی برزنی را\r\nدل من ارزنی عشق تو کوهی\r\nچه سایی زیر کوهی ارزنی را\r\nببخشا ای پسر بر من ببخشا\r\nمکش در عشق خیره چون منی را\r\nبیا اینک نگه کن رودکی را\r\nاگر بی جان روان خواهی تنی را",
+  "sourceName": "ویکی‌درج",
+  "category": {
+    "poet": {
+      "id": 12,
+      "name": "رودکی سمرقندی",
+      "description": "ابوعبدالله جعفر بن محمد بن حکیم بن عبدالرحمن بن آدم رودکی سمرقندی؛ زادهٔ اواسط قرن سوم هجری قمری (شاید ۲۴۴ قمری) از شاعران ایرانی دورهٔ سامانی در سدهٔ چهارم هجری قمری است. او استاد شاعران آغاز قرن چهار هجری قمری ایران است. رودکی به روایتی از کودکی نابینا بوده است و به روایتی بعدها کور شد. او در روستایی به‌نام بَنُج رودک در ناحیهٔ رودک (پنجکت در تاجیکستان امروزی) در نزدیکی نخشب و سمرقند به دنیا آمد. رودکی را نخستین شاعر بزرگ پارسی‌گوی و پدر شعر پارسی می‌دانند. وی در دربار امیر نصر سامانی بسیار محبوب شد و ثروت بسیاری به دست آورد، با این حال در سالهای پایانی عمر مورد بی‌مهری امیران قرار گرفته بود. او در اواخر عمر به زادگاهش بنجرود بازگشت و در همانجا به سال ۳۲۹ هجری (۹۴۱ میلادی) درگذشت.",
+      "fullUrl": "/roodaki",
+      "rootCatId": 209,
+      "nickname": "رودکی",
+      "published": true,
+      "imageUrl": "/api/ganjoor/poet/image/roodaki.gif",
+      "birthYearInLHijri": 244,
+      "validBirthDate": true,
+      "deathYearInLHijri": 329,
+      "validDeathDate": true,
+      "pinOrder": 0,
+      "birthPlace": "بنج",
+      "birthPlaceLatitude": 38.133333,
+      "birthPlaceLongitude": 68.95,
+      "deathPlace": "",
+      "deathPlaceLatitude": 0,
+      "deathPlaceLongitude": 0
+    },
+    "cat": {
+      "id": 210,
+      "title": "قصاید و قطعات",
+      "urlSlug": "baghimande",
+      "fullUrl": "/roodaki/baghimande",
+      "ancestors": [
+        {
+          "id": 209,
+          "title": "رودکی",
+          "fullUrl": "/roodaki"
+        }
+      ]
+    }
+  },
+  "verses": [
+    {
+      "id": 2545176,
+      "vOrder": 1,
+      "coupletIndex": 0,
+      "versePosition": 0,
+      "sectionIndex1": 0,
+      "sectionIndex2": null,
+      "sectionIndex3": null,
+      "sectionIndex4": null,
+      "text": "دلا‌ تا کِی همی جویی منی را",
+      "languageId": null,
+      "coupletSummary": "ای دل من، تا کی دنبال کسی می‌گردی که با تو مثل دشمن رفتار می‌کند؟چرا کسی را دوست داری که بی‌دلیل و بی‌رحمانه آزارت می‌دهد؟",
+      "originalText": null
+    },
+    {
+      "id": 2545177,
+      "vOrder": 2,
+      "coupletIndex": 0,
+      "versePosition": 1,
+      "sectionIndex1": 0,
+      "sectionIndex2": null,
+      "sectionIndex3": null,
+      "sectionIndex4": null,
+      "text": "چه داری دوستْ هرزه دشمنی را",
+      "languageId": null,
+      "coupletSummary": null,
+      "originalText": null
+    },
+    {
+      "id": 2545178,
+      "vOrder": 3,
+      "coupletIndex": 1,
+      "versePosition": 0,
+      "sectionIndex1": 0,
+      "sectionIndex2": null,
+      "sectionIndex3": null,
+      "sectionIndex4": null,
+      "text": "چرا جویی وفا از بی‌وفایی",
+      "languageId": null,
+      "coupletSummary": "چرا از آدم بی‌وفا انتظار وفاداری داری؟وقتی چیزی سخت و سرد است، هرچقدر هم به آن ضربه بزنی، فایده‌ای ندارد.",
+      "originalText": null
+    },
+    {
+      "id": 2545179,
+      "vOrder": 4,
+      "coupletIndex": 1,
+      "versePosition": 1,
+      "sectionIndex1": 0,
+      "sectionIndex2": null,
+      "sectionIndex3": null,
+      "sectionIndex4": null,
+      "text": "چه کوبی بیهُده سرد آهنی را",
+      "languageId": null,
+      "coupletSummary": null,
+      "originalText": null
+    }
+  ],
+  "coupletsCount": null
+}

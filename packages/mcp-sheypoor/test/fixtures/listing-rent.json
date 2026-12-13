@@ -1,0 +1,145 @@
+{
+  "jsonapi": { "version": "1.1" },
+  "meta": {
+    "seo": {
+      "title": "اجاره آپارتمان نمونه ۷۵ متری در نیروی هوایی",
+      "description": "آپارتمان نمونه.",
+      "h1": "اجاره آپارتمان نمونه ۷۵ متری"
+    }
+  },
+  "links": {
+    "self": "https://www.sheypoor.com/api/v10.0.0/listings/400000101"
+  },
+  "data": {
+    "type": "publicListingDetails",
+    "id": "400000101",
+    "attributes": {
+      "title": "اجاره آپارتمان نمونه ۷۵ متری",
+      "url": "https://www.sheypoor.com/v/sample-rent-400000101.html",
+      "timePassedLabel": "۱ روز پیش",
+      "imageCount": 8,
+      "videoCount": 0,
+      "breadcrumbs": [
+        {
+          "title": "استان تهران",
+          "url": "https://www.sheypoor.com/s/tehran-province",
+          "type": "region"
+        },
+        {
+          "title": "تهران",
+          "url": "https://www.sheypoor.com/s/tehran",
+          "type": "city"
+        },
+        {
+          "title": "املاک",
+          "url": "https://www.sheypoor.com/s/tehran/real-estate",
+          "type": "category",
+          "subType": 1
+        },
+        {
+          "title": "رهن و اجاره خانه و آپارتمان",
+          "url": "https://www.sheypoor.com/s/tehran/house-apartment-for-rent",
+          "type": "category",
+          "subType": 2
+        },
+        {
+          "title": "نیروی هوایی",
+          "url": "https://www.sheypoor.com/s/tehran/niru-havai/house-apartment-for-rent",
+          "type": "neighbourhood"
+        }
+      ],
+      "seller": {
+        "url": "https://www.sheypoor.com/users/redacted",
+        "name": "[redacted seller]",
+        "registeredAt": "عضو شیپور از سال ۱۳۹۷",
+        "image": "https://www.sheypoor.com/img/placeholders/user-redesign.png",
+        "rates": null,
+        "hasReviews": false,
+        "callbackUrl": null,
+        "listingCount": null,
+        "invoiceCount": null
+      },
+      "hideContactInfo": false,
+      "consultant": null,
+      "isSecurable": false,
+      "labels": [],
+      "topCategoryId": 43603,
+      "categoryId": 43604,
+      "price": null,
+      "deliveryPrices": null,
+      "description": "آپارتمان نمونه ۷۵ متری\n\nدو خواب\nپارکینگ ندارد\n\nتماس: ۰۹۱۲ ۳۴۵ ۶۷۸۹",
+      "location": "تهران، تهران، نیروی هوایی",
+      "images": [
+        {
+          "source": {
+            "mobile": "https://cdn.sheypoor.com/imgs/redacted/400000101/mobile-1.webp",
+            "desktop": "https://cdn.sheypoor.com/imgs/redacted/400000101/desktop-1.webp"
+          },
+          "title": "تصویر نمونه ۱",
+          "alt": "تصویر نمونه ۱"
+        },
+        {
+          "source": {
+            "mobile": "https://cdn.sheypoor.com/imgs/redacted/400000101/mobile-2.webp",
+            "desktop": "https://cdn.sheypoor.com/imgs/redacted/400000101/desktop-2.webp"
+          },
+          "title": "تصویر نمونه ۲",
+          "alt": "تصویر نمونه ۲"
+        }
+      ],
+      "videos": [],
+      "phone": "0912XXX6789",
+      "isPhoneVerified": true,
+      "isShopProfile": false,
+      "paidTags": [],
+      "actions": ["chat", "call"],
+      "attributes": [
+        {
+          "a68085": "75",
+          "id": "68085",
+          "key": "متراژ",
+          "value": "75",
+          "type": "1",
+          "mobileApiVersion": "0"
+        },
+        {
+          "a68090": "500000000",
+          "id": "68090",
+          "key": "رهن",
+          "value": "500,000,000 تومان",
+          "type": "1",
+          "mobileApiVersion": "0"
+        },
+        {
+          "a68092": "22000000",
+          "id": "68092",
+          "key": "اجاره",
+          "value": "22,000,000 تومان",
+          "type": "1",
+          "mobileApiVersion": "0"
+        },
+        {
+          "a68096": "440477",
+          "id": "68096",
+          "key": "نوع ملک",
+          "value": "آپارتمان",
+          "type": "5",
+          "mobileApiVersion": "0"
+        },
+        {
+          "a68133": "439415",
+          "id": "68133",
+          "key": "تعداد اتاق",
+          "value": "2",
+          "type": "5",
+          "mobileApiVersion": "0"
+        }
+      ],
+      "position": { "lat": 35.123456, "lon": 51.456789 },
+      "approximatePosition": false,
+      "mapImage": "https://cdn.sheypoor.com/imgs/redacted/map.webp",
+      "addedAt": "2026-12-12 10:00:00.0000",
+      "specificationSummary": null
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "result": {
+    "items": [
+      {
+        "id": 14,
+        "parentId": null,
+        "domainCode": "31310000",
+        "name": "مشهد",
+        "displayNames": [{ "language": "en-US", "value": "MHD" }],
+        "subStations": []
+      }
+    ],
+    "totalRecordCount": 1,
+    "totalPageCount": 1,
+    "pageNumber": 1,
+    "pageSize": 10
+  },
+  "success": true,
+  "error": null
+}

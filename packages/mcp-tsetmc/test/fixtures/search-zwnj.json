@@ -1,0 +1,20 @@
+{
+  "instrumentSearch": [
+    {
+      "insCode": "65883838195688438",
+      "lVal18AFC": "خودرو",
+      "lVal30": "ايران‌ خودرو",
+      "flowTitle": "بازار بورس",
+      "cIsin": null,
+      "cgrValCotTitle": "بازار دوم بورس"
+    },
+    {
+      "insCode": "12088545433107773",
+      "lVal18AFC": "خودروح",
+      "lVal30": "ح . ايران‌ خودرو",
+      "flowTitle": "بازار بورس",
+      "cIsin": null,
+      "cgrValCotTitle": "بازار دوم بورس"
+    }
+  ]
+}

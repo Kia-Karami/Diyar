@@ -1,0 +1,75 @@
+{
+  "data": [
+    {
+      "type": "Row",
+      "id": 1,
+      "attributes": {
+        "id": 1,
+        "title": { "text": "", "caption": null },
+        "output_type": "video",
+        "dataSource_type": "searchResult",
+        "dataSource_key": "نمونه",
+        "total": 10,
+        "limit": 10,
+        "link": null,
+        "ads": false
+      },
+      "relationships": {
+        "video": {
+          "data": [
+            { "type": "Video", "id": "1003" },
+            { "type": "Video", "id": "1004" }
+          ]
+        }
+      }
+    }
+  ],
+  "included": [
+    {
+      "type": "Video",
+      "id": "1003",
+      "attributes": {
+        "id": "1003",
+        "title": "ویدیوی نمونه سوم",
+        "username": "sample_user",
+        "uid": "ccc33",
+        "visit_cnt": "900",
+        "visit_cnt_int": "900",
+        "duration": "130",
+        "sdate": "3 هفته پیش",
+        "sdate_rss": "2026-11-16 10:00:00",
+        "like_cnt": "4",
+        "medium_poster": "https://static.cdn.asset.aparat.com/avt/1003.jpg?width=700&secret=REDACTED",
+        "process": "done"
+      },
+      "relationships": {
+        "channel": { "data": { "type": "channel", "id": "1" } }
+      }
+    },
+    {
+      "type": "Video",
+      "id": "1004",
+      "attributes": {
+        "id": "1004",
+        "title": "ویدیوی نمونه چهارم",
+        "username": "sample_user",
+        "uid": "ddd44",
+        "visit_cnt": "70",
+        "visit_cnt_int": "70",
+        "duration": "45",
+        "sdate": "1 هفته پیش",
+        "sdate_rss": "2026-12-01 08:30:00",
+        "like_cnt": "1",
+        "medium_poster": "https://static.cdn.asset.aparat.com/avt/1004.jpg?width=700&secret=REDACTED",
+        "process": "done"
+      },
+      "relationships": {
+        "channel": { "data": { "type": "channel", "id": "1" } }
+      }
+    }
+  ],
+  "meta": {
+    "link_collect_data": "https://www.aparat.com/api/fa/v1/video/video/collect_data_video_search",
+    "uuid": ""
+  }
+}

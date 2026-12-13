@@ -1,0 +1,106 @@
+{
+  "data": [
+    {
+      "type": "Row",
+      "id": 1,
+      "attributes": {
+        "id": 1,
+        "title": { "text": "", "caption": null },
+        "output_type": "video",
+        "theme": "",
+        "more_type": "infinity",
+        "line_count": 0,
+        "total": 10,
+        "button": null,
+        "dataSource_type": "searchResult",
+        "dataSource_key": "نمونه",
+        "rand_data": false,
+        "limit": 10,
+        "link": {
+          "next": "https://www.aparat.com/api/fa/v1/video/video/search/text/sample?nextq=REDACTED&isnextpage=true"
+        },
+        "link_dsp_ads": null,
+        "ads": false,
+        "caption": null,
+        "play_all": null
+      },
+      "relationships": {
+        "video": {
+          "data": [
+            { "type": "Video", "id": "1001" },
+            { "type": "Video", "id": "1002" }
+          ]
+        }
+      }
+    }
+  ],
+  "included": [
+    {
+      "type": "Video",
+      "id": "1001",
+      "attributes": {
+        "id": "1001",
+        "title": "ویدیوی نمونه اول",
+        "description": "توضیح نمونه برای تست.",
+        "username": "sample_user",
+        "userid": "1",
+        "tags": ["نمونه"],
+        "uid": "aaa11",
+        "visit_cnt": "1.2 هزار",
+        "visit_cnt_int": "1200",
+        "duration": "95",
+        "sdate": "2 هفته پیش",
+        "sdate_rss": "2026-11-23 17:20:53",
+        "like_cnt": "12",
+        "medium_poster": "https://static.cdn.asset.aparat.com/avt/1001.jpg?width=700&quality=90&secret=REDACTED",
+        "big_poster": "https://static.cdn.asset.aparat.com/avt/1001.jpg?width=900&quality=90&secret=REDACTED",
+        "small_poster": "https://static.cdn.asset.aparat.com/avt/1001.jpg?width=300&quality=90&secret=REDACTED",
+        "process": "done"
+      },
+      "relationships": {
+        "channel": { "data": { "type": "channel", "id": "1" } }
+      }
+    },
+    {
+      "type": "Video",
+      "id": "1002",
+      "attributes": {
+        "id": "1002",
+        "title": "ویدیوی نمونه دوم",
+        "description": "توضیح نمونه دیگر.",
+        "username": "sample_user",
+        "userid": "1",
+        "tags": [""],
+        "uid": "bbb22",
+        "visit_cnt": "۳٬۴۵۶",
+        "visit_cnt_int": "3456",
+        "duration": "240",
+        "sdate": "1 ماه پیش",
+        "sdate_rss": "2026-11-12 19:51:41",
+        "like_cnt": "0",
+        "medium_poster": "https://static.cdn.asset.aparat.com/avt/1002.jpg?width=700&quality=90&secret=REDACTED",
+        "big_poster": "https://static.cdn.asset.aparat.com/avt/1002.jpg?width=900&quality=90&secret=REDACTED",
+        "small_poster": "https://static.cdn.asset.aparat.com/avt/1002.jpg?width=300&quality=90&secret=REDACTED",
+        "process": "done"
+      },
+      "relationships": {
+        "channel": { "data": { "type": "channel", "id": "1" } }
+      }
+    },
+    {
+      "type": "channel",
+      "id": "1",
+      "attributes": {
+        "id": "1",
+        "username": "sample_user",
+        "name": "Sample Channel",
+        "displayName": "Sample Channel",
+        "link": "/sample_user"
+      }
+    }
+  ],
+  "meta": {
+    "link_collect_data": "https://www.aparat.com/api/fa/v1/video/video/collect_data_video_search",
+    "uuid": ""
+  }
+}

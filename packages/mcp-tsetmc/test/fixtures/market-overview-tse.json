@@ -1,0 +1,17 @@
+{
+  "marketOverview": {
+    "indexLastValue": 10124182.2,
+    "indexChange": 203065.96,
+    "indexEqualWeightedLastValue": 3100986.56,
+    "indexEqualWeightedChange": 63855.73,
+    "marketActivityDEven": 20261213,
+    "marketActivityHEven": 171539,
+    "marketActivityZTotTran": 1137389,
+    "marketActivityQTotCap": 687031953576531.0,
+    "marketActivityQTotTran": 89574247784.0,
+    "marketState": "N",
+    "marketValue": 293274347762895320.0,
+    "marketValueBase": 0.0,
+    "marketStateTitle": "بسته"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "status": true,
+  "errors": [],
+  "metadata": null,
+  "data": [
+    {
+      "type": "state",
+      "title": "تهران",
+      "selectable": false,
+      "select_all": false,
+      "value": "tehran",
+      "text": "تهران",
+      "items": [
+        {
+          "type": "state",
+          "title": "تهران",
+          "selectable": true,
+          "select_all": true,
+          "value": "tehran",
+          "text": "همه شهرهای تهران",
+          "keywords": "تهران tehran",
+          "id": 0
+        },
+        {
+          "type": "city",
+          "title": "تهران - تهران",
+          "selectable": true,
+          "select_all": false,
+          "value": "tehran,tehran",
+          "text": "تهران",
+          "keywords": "تهران tehran",
+          "id": 7
+        },
+        {
+          "type": "city",
+          "title": "تهران - پردیس",
+          "selectable": true,
+          "select_all": false,
+          "value": "tehran,pardis",
+          "text": "پردیس",
+          "keywords": "پردیس pardis",
+          "id": 359
+        }
+      ]
+    },
+    {
+      "type": "state",
+      "title": "البرز",
+      "selectable": false,
+      "select_all": false,
+      "value": "alborz",
+      "text": "البرز",
+      "items": [
+        {
+          "type": "state",
+          "title": "البرز",
+          "selectable": true,
+          "select_all": true,
+          "value": "alborz",
+          "text": "همه شهرهای البرز",
+          "keywords": "البرز alborz",
+          "id": 0
+        },
+        {
+          "type": "city",
+          "title": "البرز - کرج",
+          "selectable": true,
+          "select_all": false,
+          "value": "alborz,karaj",
+          "text": "کرج",
+          "keywords": "کرج karaj",
+          "id": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "batchcomplete": true,
+  "query": {
+    "searchinfo": {
+      "totalhits": 203272
+    },
+    "search": [
+      {
+        "ns": 0,
+        "title": "ایران",
+        "pageid": 163930,
+        "wordcount": 31072,
+        "snippet": "<span class=\"searchmatch\">ایران</span> با نام رسمیِ جمهوری اسلامی <span class=\"searchmatch\">ایران</span>، کشوری در غرب آسیا است. این کشور از غرب با عراق، از شمال غربی با ترکیه، جمهوری آذربایجان و ارمنستان، از شمال با",
+        "timestamp": "2026-12-13T10:46:10Z"
+      },
+      {
+        "ns": 0,
+        "title": "فهرست استان‌های ایران",
+        "pageid": 446540,
+        "wordcount": 731,
+        "snippet": "تقسیمات کشوری در <span class=\"searchmatch\">ایران</span> درحال حاضر این کشور ۳۱ استان دارد که بزرگ‌ترینشان استان کرمان و کوچک‌ترینشان استان البرز هستند. از ۳۱ استان <span class=\"searchmatch\">ایران</span> ۶ استان بیش از",
+        "timestamp": "2026-10-29T17:47:51Z"
+      }
+    ]
+  }
+}

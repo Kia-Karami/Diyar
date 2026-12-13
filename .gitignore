@@ -45,3 +45,8 @@ coverage/
 tmp/
 temp/
 .cache/
+
+# ---------- Agent scratch ----------
+.agents/
+.claude/
+skills-lock.json

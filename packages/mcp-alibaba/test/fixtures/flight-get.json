@@ -1,0 +1,59 @@
+{
+  "result": {
+    "hasLabel": true,
+    "isCompleted": true,
+    "tryLogin": false,
+    "departing": [
+      {
+        "proposalId": "TEST_FLIGHT_PROPOSAL_1",
+        "origin": "THR",
+        "destination": "MHD",
+        "airlineCode": "MH",
+        "flightNumber": "4200",
+        "leaveDateTime": "2026-12-20T06:50:00",
+        "arrivalDateTime": "2026-12-20T07:50:00",
+        "aircraft": "Boeing737",
+        "priceChild": 80000000,
+        "priceAdult": 80000000,
+        "priceInfant": 8000000,
+        "class": "B",
+        "classTypeName": "اکونومی",
+        "isCharter": true,
+        "isRefundable": true,
+        "seat": 7,
+        "airlineName": "هواپیمایی مهر",
+        "originName": "تهران",
+        "destinationName": "مشهد"
+      },
+      {
+        "proposalId": "TEST_FLIGHT_PROPOSAL_2",
+        "origin": "THR",
+        "destination": "MHD",
+        "airlineCode": "I3",
+        "flightNumber": "5617",
+        "leaveDateTime": "2026-12-20T18:20:00",
+        "arrivalDateTime": "2026-12-20T19:40:00",
+        "aircraft": "Boeing 737-300",
+        "priceChild": 61360000,
+        "priceAdult": 81755000,
+        "priceInfant": 8229000,
+        "class": "E",
+        "classTypeName": "اکونومی",
+        "isCharter": false,
+        "isRefundable": true,
+        "seat": 5,
+        "airlineName": "آتا",
+        "originName": "تهران",
+        "destinationName": "مشهد"
+      }
+    ],
+    "returning": [],
+    "packages": []
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unauthorizedRequest": false,
+  "__wrapped": true,
+  "__traceId": null
+}

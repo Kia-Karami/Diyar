@@ -1,0 +1,61 @@
+{
+  "result": {
+    "departing": [
+      {
+        "proposalId": 23544323611,
+        "trainNumber": 584,
+        "wagonName": "5 ستاره اكونومي پلاس (پذيرايي باشام يا ناهار)",
+        "moveDatetime": "2026-12-19T00:00:00",
+        "departureDateTime": "2026-12-20T02:25:00",
+        "seat": 0,
+        "cost": 37140500,
+        "fullPrice": 41600000,
+        "isCompartment": true,
+        "compartmentCapacity": 4,
+        "timeOfArrival": "12:50:00",
+        "companyName": "نورالرضا",
+        "minPassengerCount": 1,
+        "maxPassengerCount": 0,
+        "nonRefundable": false,
+        "originName": "تهران",
+        "destinationName": "مشهد",
+        "originCode": "THR",
+        "destinationCode": "MHD",
+        "arrivalDateTime": "2026-12-20T12:50:00",
+        "availableType": "Regular"
+      },
+      {
+        "proposalId": 23544323604,
+        "trainNumber": 166,
+        "wagonName": "5 ستاره زمرد (باپذيرايي و شام )",
+        "moveDatetime": "2026-12-20T00:00:00",
+        "departureDateTime": "2026-12-20T18:45:00",
+        "seat": 5,
+        "cost": 37140500,
+        "fullPrice": 41600000,
+        "isCompartment": true,
+        "compartmentCapacity": 4,
+        "timeOfArrival": "05:10:00",
+        "companyName": "ریل سیر کوثر",
+        "minPassengerCount": 1,
+        "maxPassengerCount": 4,
+        "nonRefundable": false,
+        "originName": "تهران",
+        "destinationName": "مشهد",
+        "originCode": "THR",
+        "destinationCode": "MHD",
+        "arrivalDateTime": "2026-12-21T05:10:00",
+        "availableType": "Regular"
+      }
+    ],
+    "returning": [],
+    "departingPreBuy": [],
+    "isCompleted": true
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unauthorizedRequest": false,
+  "__wrapped": true,
+  "__traceId": null
+}

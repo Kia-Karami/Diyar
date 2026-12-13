@@ -1,0 +1,338 @@
+[
+  {
+    "name": "diyar-core",
+    "title": "Diyar Core Utilities",
+    "package": "@diyar/mcp-core",
+    "path": "packages/mcp-core",
+    "command": "node",
+    "args": ["packages/mcp-core/dist/index.js"],
+    "env": [],
+    "kind": "read",
+    "risk": "low",
+    "status": "ready",
+    "docs": "docs/mcp-servers.md"
+  },
+  {
+    "name": "diyar-neshan",
+    "title": "Neshan Maps",
+    "package": "@diyar/mcp-neshan",
+    "path": "packages/mcp-neshan",
+    "command": "node",
+    "args": ["packages/mcp-neshan/dist/index.js"],
+    "env": [
+      {
+        "name": "NESHAN_API_KEY",
+        "required": true,
+        "description": "Neshan API key, sent as the Api-Key header. Create one at https://platform.neshan.org/."
+      }
+    ],
+    "kind": "read",
+    "risk": "low",
+    "status": "ready",
+    "docs": "packages/mcp-neshan/README.md"
+  },
+  {
+    "name": "diyar-digikala",
+    "title": "Digikala Marketplace",
+    "package": "@diyar/mcp-digikala",
+    "path": "packages/mcp-digikala",
+    "command": "node",
+    "args": ["packages/mcp-digikala/dist/index.js"],
+    "env": [
+      {
+        "name": "DIGIKALA_BACKEND",
+        "required": false,
+        "description": "mock (default) or real. Real uses the user signing in to Digikala in the browser.",
+        "default": "mock"
+      },
+      {
+        "name": "DIGIKALA_MCP_HOME",
+        "required": false,
+        "description": "Override the session directory. Default ~/.diyar/digikala."
+      }
+    ],
+    "kind": "mixed",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-digikala/README.md"
+  },
+  {
+    "name": "diyar-torob",
+    "title": "Torob Price Comparison",
+    "package": "@diyar/mcp-torob",
+    "path": "packages/mcp-torob",
+    "command": "node",
+    "args": ["packages/mcp-torob/dist/index.js"],
+    "env": [
+      {
+        "name": "TOROB_API_BASE",
+        "required": false,
+        "description": "Advanced: override the Torob API base URL, usually to route through a trusted relay.",
+        "default": "https://api.torob.com"
+      }
+    ],
+    "kind": "read",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-torob/README.md"
+  },
+  {
+    "name": "diyar-divar",
+    "title": "Divar Classifieds",
+    "package": "@diyar/mcp-divar",
+    "path": "packages/mcp-divar",
+    "command": "node",
+    "args": ["packages/mcp-divar/dist/index.js"],
+    "env": [
+      {
+        "name": "DIVAR_BACKEND",
+        "required": false,
+        "description": "mock (default) or real. Real posting is experimental and needs a signed-in Divar account.",
+        "default": "mock"
+      },
+      {
+        "name": "DIVAR_MCP_HOME",
+        "required": false,
+        "description": "Override the session directory. Default ~/.diyar/divar."
+      }
+    ],
+    "kind": "mixed",
+    "risk": "high",
+    "status": "ready",
+    "docs": "packages/mcp-divar/README.md"
+  },
+  {
+    "name": "diyar-zarinpal",
+    "title": "Zarinpal Payments",
+    "package": "@diyar/mcp-zarinpal",
+    "path": "packages/mcp-zarinpal",
+    "command": "node",
+    "args": ["packages/mcp-zarinpal/dist/index.js"],
+    "env": [
+      {
+        "name": "ZARINPAL_MERCHANT_ID",
+        "required": true,
+        "description": "36-character merchant ID from the Zarinpal panel at https://next.zarinpal.com/beta/panel."
+      },
+      {
+        "name": "ZARINPAL_SANDBOX",
+        "required": false,
+        "description": "Set to true, 1, or yes to use sandbox.zarinpal.com.",
+        "default": "false"
+      },
+      {
+        "name": "ZARINPAL_CALLBACK_URL",
+        "required": false,
+        "description": "Default return URL when a payment is created without an explicit callback_url."
+      }
+    ],
+    "kind": "mixed",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-zarinpal/README.md"
+  },
+  {
+    "name": "diyar-kavenegar",
+    "title": "Kavenegar SMS",
+    "package": "@diyar/mcp-kavenegar",
+    "path": "packages/mcp-kavenegar",
+    "command": "node",
+    "args": ["packages/mcp-kavenegar/dist/index.js"],
+    "env": [
+      {
+        "name": "KAVENEGAR_API_KEY",
+        "required": true,
+        "description": "Kavenegar API key. Sending costs money and reaches real people."
+      },
+      {
+        "name": "KAVENEGAR_SENDER",
+        "required": false,
+        "description": "Default sender line for SMS. Omit to use the account's default line."
+      }
+    ],
+    "kind": "action",
+    "risk": "high",
+    "status": "ready",
+    "docs": "packages/mcp-kavenegar/README.md"
+  },
+  {
+    "name": "diyar-alibaba",
+    "title": "Alibaba.ir Travel",
+    "package": "@diyar/mcp-alibaba",
+    "path": "packages/mcp-alibaba",
+    "command": "node",
+    "args": ["packages/mcp-alibaba/dist/index.js"],
+    "env": [],
+    "kind": "read",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-alibaba/README.md"
+  },
+  {
+    "name": "diyar-alopeyk",
+    "title": "Alopeyk Delivery",
+    "package": "@diyar/mcp-alopeyk",
+    "path": "packages/mcp-alopeyk",
+    "command": "node",
+    "args": ["packages/mcp-alopeyk/dist/index.js"],
+    "env": [
+      {
+        "name": "ALOPEYK_TOKEN",
+        "required": false,
+        "description": "Alopeyk bearer token. Required for real orders; mock works without it."
+      },
+      {
+        "name": "ALOPEYK_BACKEND",
+        "required": false,
+        "description": "mock (default) or real.",
+        "default": "mock"
+      },
+      {
+        "name": "ALOPEYK_ENVIRONMENT",
+        "required": false,
+        "description": "production (default) or sandbox.",
+        "default": "production"
+      }
+    ],
+    "kind": "action",
+    "risk": "high",
+    "status": "ready",
+    "docs": "packages/mcp-alopeyk/README.md"
+  },
+  {
+    "name": "diyar-aparat",
+    "title": "Aparat Video",
+    "package": "@diyar/mcp-aparat",
+    "path": "packages/mcp-aparat",
+    "command": "node",
+    "args": ["packages/mcp-aparat/dist/index.js"],
+    "env": [],
+    "kind": "read",
+    "risk": "low",
+    "status": "ready",
+    "docs": "packages/mcp-aparat/README.md"
+  },
+  {
+    "name": "diyar-bama",
+    "title": "Bama Marketplace",
+    "package": "@diyar/mcp-bama",
+    "path": "packages/mcp-bama",
+    "command": "node",
+    "args": ["packages/mcp-bama/dist/index.js"],
+    "env": [],
+    "kind": "read",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-bama/README.md"
+  },
+  {
+    "name": "diyar-ganjoor",
+    "title": "Ganjoor Poetry",
+    "package": "@diyar/mcp-ganjoor",
+    "path": "packages/mcp-ganjoor",
+    "command": "node",
+    "args": ["packages/mcp-ganjoor/dist/index.js"],
+    "env": [],
+    "kind": "read",
+    "risk": "low",
+    "status": "ready",
+    "docs": "packages/mcp-ganjoor/README.md"
+  },
+  {
+    "name": "diyar-sheypoor",
+    "title": "Sheypoor Classifieds",
+    "package": "@diyar/mcp-sheypoor",
+    "path": "packages/mcp-sheypoor",
+    "command": "node",
+    "args": ["packages/mcp-sheypoor/dist/index.js"],
+    "env": [],
+    "kind": "read",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-sheypoor/README.md"
+  },
+  {
+    "name": "diyar-tapsi",
+    "title": "Tapsi Rides",
+    "package": "@diyar/mcp-tapsi",
+    "path": "packages/mcp-tapsi",
+    "command": "node",
+    "args": ["packages/mcp-tapsi/dist/index.js"],
+    "env": [
+      {
+        "name": "TAPSI_BACKEND",
+        "required": false,
+        "description": "mock (default) or real. Real requires signing in to Tapsi in the browser.",
+        "default": "mock"
+      },
+      {
+        "name": "TAPSI_MCP_HOME",
+        "required": false,
+        "description": "Override the session directory. Default ~/.diyar/tapsi."
+      }
+    ],
+    "kind": "action",
+    "risk": "high",
+    "status": "ready",
+    "docs": "packages/mcp-tapsi/README.md"
+  },
+  {
+    "name": "diyar-tgju",
+    "title": "TGJU Market Data",
+    "package": "@diyar/mcp-tgju",
+    "path": "packages/mcp-tgju",
+    "command": "node",
+    "args": ["packages/mcp-tgju/dist/index.js"],
+    "env": [],
+    "kind": "read",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-tgju/README.md"
+  },
+  {
+    "name": "diyar-tsetmc",
+    "title": "TSETMC Stock Market",
+    "package": "@diyar/mcp-tsetmc",
+    "path": "packages/mcp-tsetmc",
+    "command": "node",
+    "args": ["packages/mcp-tsetmc/dist/index.js"],
+    "env": [],
+    "kind": "read",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-tsetmc/README.md"
+  },
+  {
+    "name": "diyar-wikipedia",
+    "title": "Persian Wikipedia",
+    "package": "@diyar/mcp-wikipedia",
+    "path": "packages/mcp-wikipedia",
+    "command": "node",
+    "args": ["packages/mcp-wikipedia/dist/index.js"],
+    "env": [],
+    "kind": "read",
+    "risk": "low",
+    "status": "ready",
+    "docs": "packages/mcp-wikipedia/README.md"
+  },
+  {
+    "name": "snapp",
+    "title": "Snapp Rides",
+    "package": "snapp-mcp",
+    "path": null,
+    "command": "npx",
+    "args": ["-y", "github:Kia-Karami/snapp-mcp"],
+    "env": [
+      {
+        "name": "SNAPP_BACKEND",
+        "required": false,
+        "description": "Backend to use. mock is safe and does nothing real; set to snapp for the real service.",
+        "default": "mock"
+      }
+    ],
+    "kind": "action",
+    "risk": "high",
+    "status": "external",
+    "docs": "https://github.com/Kia-Karami/snapp-mcp"
+  }
+]

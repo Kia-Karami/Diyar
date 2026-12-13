@@ -1,0 +1,62 @@
+{
+  "status": "success",
+  "message": null,
+  "object": {
+    "id": 300,
+    "invoice_number": "TST01",
+    "customer_id": 99,
+    "courier_id": 99,
+    "status": "accepted",
+    "price": 45000,
+    "final_price": 45000,
+    "credit": true,
+    "cashed": false,
+    "has_return": false,
+    "distance": 5200,
+    "duration": 780,
+    "progress": 0.2,
+    "transport_type": "motorbike",
+    "created_at": "2026-12-13T10:00:00+03:30",
+    "launched_at": "2026-12-13T10:00:00+03:30",
+    "accepted_at": "2026-12-13T10:01:00+03:30",
+    "eta_minimal": {
+      "id": 636,
+      "last_position_id": 1814,
+      "duration": 420,
+      "distance": 1800,
+      "action": "pickup",
+      "address_id": "30378",
+      "updated_at": "2026-12-13 10:01:00"
+    },
+    "courier_info": {
+      "id": 99,
+      "phone": "09120000000",
+      "firstname": "Test",
+      "lastname": "Courier",
+      "plate_number": "12 ب 345",
+      "rates_avg": "4.8000"
+    },
+    "courier_vehicle": {
+      "title": "Motorcycle"
+    },
+    "last_position_minimal": {
+      "id": 300,
+      "courier_id": 99,
+      "lat": 35.75,
+      "lng": 51.41,
+      "updated_at": "2026-12-13 10:01:00"
+    },
+    "addresses": [
+      {
+        "type": "origin",
+        "status": "handled",
+        "priority": 0
+      },
+      {
+        "type": "destination",
+        "status": "pending",
+        "priority": 1
+      }
+    ]
+  }
+}

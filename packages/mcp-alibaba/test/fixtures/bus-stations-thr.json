@@ -1,0 +1,20 @@
+{
+  "result": {
+    "items": [
+      {
+        "id": 7,
+        "parentId": null,
+        "domainCode": "11320000",
+        "name": "تهران",
+        "displayNames": [{ "language": "en-US", "value": "THR" }],
+        "subStations": [{ "domainCode": "11321006", "name": "پایانه جنوب" }]
+      }
+    ],
+    "totalRecordCount": 1,
+    "totalPageCount": 1,
+    "pageNumber": 1,
+    "pageSize": 10
+  },
+  "success": true,
+  "error": null
+}

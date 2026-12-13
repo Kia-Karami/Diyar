@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "message": null,
+  "object": {
+    "id": 300,
+    "status": "cancelled",
+    "courier_id": null,
+    "customer_id": 99,
+    "order_token": null,
+    "final_price": null
+  }
+}

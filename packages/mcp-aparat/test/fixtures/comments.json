@@ -1,0 +1,68 @@
+{
+  "links": {
+    "more": "https://www.aparat.com/api/fa/v1/video/comment/list/videohash/aaa11/offset/0/nextid/REDACTED/tty/REDACTED/hash/REDACTED"
+  },
+  "data": [
+    {
+      "type": "Comment",
+      "id": "5001",
+      "attributes": {
+        "id": "5001",
+        "body": "نظر نمونه اول",
+        "reply": "",
+        "sdate": "1 ماه پیش",
+        "sdate_gregorian": "2026-11-12 20:01:08",
+        "like_cnt": "5",
+        "reply_cnt": "1",
+        "deleted": "no",
+        "is_pinned": true
+      },
+      "relationships": {
+        "channel": { "data": { "type": "channel", "id": "1" } }
+      }
+    },
+    {
+      "type": "Comment",
+      "id": "5002",
+      "attributes": {
+        "id": "5002",
+        "body": "نظر نمونه دوم",
+        "reply": "",
+        "sdate": "2 هفته پیش",
+        "sdate_gregorian": "2026-11-23 17:20:53",
+        "like_cnt": "0",
+        "reply_cnt": "0",
+        "deleted": "no",
+        "is_pinned": false
+      },
+      "relationships": {
+        "channel": { "data": { "type": "channel", "id": "2" } }
+      }
+    }
+  ],
+  "included": [
+    {
+      "type": "channel",
+      "id": "1",
+      "attributes": {
+        "id": "1",
+        "username": "sample_viewer",
+        "name": "Sample Viewer",
+        "displayName": "Sample Viewer",
+        "link": "/sample_viewer"
+      }
+    },
+    {
+      "type": "channel",
+      "id": "2",
+      "attributes": {
+        "id": "2",
+        "username": "second_viewer",
+        "name": "Second Viewer",
+        "displayName": "Second Viewer",
+        "link": "/second_viewer"
+      }
+    }
+  ],
+  "meta": { "body_char_limit": 600 }
+}

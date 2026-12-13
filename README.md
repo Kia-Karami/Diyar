@@ -5,15 +5,13 @@ Jalali dates, Iranian data, and MCP access to Iranian services.
 
 ## Status
 
-The foundation is working, and six MCP servers are built:
+One monorepo with:
 
-- Core library, CLI, and utility MCP.
-- **Neshan** — maps, geocoding, routing.
-- **Digikala** — product search, details, prices.
-- **Torob** — price comparison across shops.
-- **Divar** — classifieds search and listing details.
-- **Zarinpal** — payment links and verification.
-- **Kavenegar** — SMS and OTP.
+- **16 app MCP servers** plus a utility MCP server.
+- **27 Persian and Iran skills** for writing, design, web, money, dates, commerce, and
+  professional work.
+- A CLI that lists, adds, and removes catalogued servers in Claude Desktop, Cursor, and
+  Claude Code.
 
 The Snapp MCP is maintained separately at
 [Kia-Karami/snapp-mcp](https://github.com/Kia-Karami/snapp-mcp). It is the reference for
@@ -21,17 +19,42 @@ browser login and confirmed actions.
 
 ## Packages
 
-| Package                | Purpose                                      | Access                 |
-| ---------------------- | -------------------------------------------- | ---------------------- |
-| `@diyar/core`          | Deterministic Persian and Iran utilities     | —                      |
-| `@diyar/cli`           | The `diyar` command line                     | —                      |
-| `@diyar/mcp-core`      | MCP server for core utilities                | —                      |
-| `@diyar/mcp-neshan`    | Maps, geocoding, routes, distance matrix     | `NESHAN_API_KEY`       |
-| `@diyar/mcp-digikala`  | Product search, product details, prices      | Public                 |
-| `@diyar/mcp-torob`     | Product search and shop price comparison     | Public                 |
-| `@diyar/mcp-divar`     | Listing search and listing details           | Public                 |
-| `@diyar/mcp-zarinpal`  | Payment links, verification, unverified list | `ZARINPAL_MERCHANT_ID` |
-| `@diyar/mcp-kavenegar` | SMS, OTP, message status, account credit     | `KAVENEGAR_API_KEY`    |
+### Foundation
+
+| Package           | Purpose                                  |
+| ----------------- | ---------------------------------------- |
+| `@diyar/core`     | Deterministic Persian and Iran utilities |
+| `@diyar/cli`      | The `diyar` command line                 |
+| `@diyar/mcp-core` | MCP server for core utilities            |
+
+### Read-only MCP servers
+
+| Package                | Purpose                                  | Access           |
+| ---------------------- | ---------------------------------------- | ---------------- |
+| `@diyar/mcp-neshan`    | Maps, geocoding, routes, distance matrix | `NESHAN_API_KEY` |
+| `@diyar/mcp-torob`     | Product search and shop price comparison | Public           |
+| `@diyar/mcp-aparat`    | Video search, details, user videos       | Public           |
+| `@diyar/mcp-ganjoor`   | Persian poetry, poets, verse search      | Public           |
+| `@diyar/mcp-wikipedia` | Persian Wikipedia search and pages       | Public           |
+| `@diyar/mcp-tsetmc`    | Tehran stock quotes and history          | Public           |
+| `@diyar/mcp-tgju`      | Currency, gold, coin, and crypto prices  | Public           |
+| `@diyar/mcp-sheypoor`  | Classifieds search and listing details   | Public           |
+| `@diyar/mcp-bama`      | Car search, details, and price ranges    | Public           |
+| `@diyar/mcp-alibaba`   | Flights, trains, buses, and hotels       | Public           |
+
+### Mixed and action MCP servers
+
+| Package                | Purpose                                          | Access                   |
+| ---------------------- | ------------------------------------------------ | ------------------------ |
+| `@diyar/mcp-digikala`  | Product search and prices; optional cart actions | Public, or browser login |
+| `@diyar/mcp-divar`     | Listing search; optional posting actions         | Public, or browser login |
+| `@diyar/mcp-zarinpal`  | Payment links and verification                   | `ZARINPAL_MERCHANT_ID`   |
+| `@diyar/mcp-kavenegar` | SMS, OTP, message status, account credit         | `KAVENEGAR_API_KEY`      |
+| `@diyar/mcp-alopeyk`   | Delivery quotes, orders, status, cancel          | `ALOPEYK_TOKEN` for real |
+| `@diyar/mcp-tapsi`     | Ride quotes, booking, status, cancel             | Browser login for real   |
+
+Action servers default to a mock backend. Real actions are opt-in and require explicit
+confirmation.
 
 ## Quick start
 
@@ -50,8 +73,29 @@ Run any MCP server over stdio:
 node packages/mcp-digikala/dist/index.js
 ```
 
-Install guide for every server, env vars, and client configs:
+See every catalogued server:
+
+```bash
+node packages/cli/dist/index.js mcp list
+```
+
+Add one to a client. The command prints the config by default; add `--write` to apply it.
+
+```bash
+node packages/cli/dist/index.js mcp add diyar-digikala --client claude-code
+node packages/cli/dist/index.js mcp add diyar-neshan --client cursor --write
+```
+
+Full install guide, env vars, and live-verification status:
 [docs/mcp-servers.md](docs/mcp-servers.md).
+
+## Skills
+
+27 knowledge packs for Persian text, Iranian data, and common work: language and
+typography, numbers and Jalali dates, money, web development, design and print,
+freelancing and tax, commerce, and culture. Each has a source ledger, and deterministic
+operations ship as dependency-free Node scripts. See
+[`skills/README.md`](skills/README.md) for the catalog and install notes.
 
 ## Layout
 
@@ -62,8 +106,9 @@ Diyar/
 │  ├─ cli/           @diyar/cli
 │  ├─ mcp-core/      @diyar/mcp-core
 │  └─ mcp-<app>/     one package per integration
-├─ docs/             conventions and install guides
-├─ skills/           Persian knowledge packs (next)
+├─ catalog/          mcp.json: server metadata for the CLI
+├─ docs/             MCP and skill conventions, install guides
+├─ skills/           27 Persian and Iran knowledge packs
 ├─ adapters/         Claude, Cursor, and other clients (next)
 └─ .github/          CI
 ```
@@ -72,7 +117,7 @@ Diyar/
 
 - **Local first.** App actions run on the user's machine, with the user's IP and login.
 - **Read-only by default.** Actions need an explicit confirmation gate.
-- **Public APIs first.** No private endpoints, captcha bypass, or scraping behind a login.
+- **Public APIs first.** No captcha bypass or scraping behind a login.
 - **Deterministic where it matters.** Dates, money, validation, and text are code, not
   model guesses.
 - **No secrets in prompts.** Credentials stay in the environment or the OS keychain.

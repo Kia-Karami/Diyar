@@ -1,0 +1,11 @@
+{
+  "result": {
+    "requestId": "TEST_TRAIN_REQUEST"
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unauthorizedRequest": false,
+  "__wrapped": true,
+  "__traceId": null
+}

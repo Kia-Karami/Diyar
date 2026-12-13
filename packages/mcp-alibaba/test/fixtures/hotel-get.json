@@ -1,0 +1,69 @@
+{
+  "message": null,
+  "result": {
+    "metadata": {
+      "title": "اجاره ویلا و سوئیت در تهران",
+      "cityFa": "تهران",
+      "cityEn": "tehran"
+    },
+    "items": [
+      {
+        "id": "TEST_HOTEL_1",
+        "name": "اجاره آپارتمان سه خوابه طالعی فلسطین 3",
+        "nameEn": "2026-12-13T11:56:05.518Z",
+        "kind": "accommodation",
+        "type": "apartment",
+        "star": 0,
+        "minPrice": 45000000,
+        "price": {
+          "mainPrice": 45000000,
+          "discountedPrice": 45000000,
+          "totalPrice": 47300000
+        },
+        "location": {
+          "city": "تهران",
+          "province": "تهران",
+          "geo": { "latitude": 35.70017312440978, "longitude": 51.40165809541941 }
+        },
+        "region": "city",
+        "rateReview": { "count": 70, "score": 4.3 },
+        "capacity": { "base": 4, "extra": 0 },
+        "isInstant": true,
+        "status": "confirmed",
+        "code": 500609,
+        "minNight": 1,
+        "verified": true
+      },
+      {
+        "id": "TEST_HOTEL_2",
+        "name": "اجاره مجتمع اقامتگاهی دوخوابه سورنا واحد 3 مطهری",
+        "nameEn": "2026-12-13T07:44:05.299Z",
+        "kind": "accommodation",
+        "type": "complex",
+        "star": 0,
+        "minPrice": 55000000,
+        "price": {
+          "mainPrice": 55000000,
+          "discountedPrice": 55000000,
+          "totalPrice": 57810000
+        },
+        "location": {
+          "city": "تهران",
+          "province": "تهران",
+          "geo": { "latitude": 35.72830008260652, "longitude": 51.43219739198685 }
+        },
+        "region": "city",
+        "rateReview": { "count": 41, "score": 4.6 },
+        "capacity": { "base": 2, "extra": 0 },
+        "isInstant": true,
+        "status": "confirmed",
+        "code": 660261,
+        "minNight": 1,
+        "verified": true
+      }
+    ],
+    "total": 1314
+  },
+  "success": true,
+  "error": null
+}

@@ -143,6 +143,19 @@ export interface PriceResult {
   retrieved_at: string;
 }
 
+/** The minimum a cart action needs from the public product endpoint. */
+export interface ProductPurchaseInfo {
+  id: number;
+  title: string;
+  status: string | null;
+  availability: Availability;
+  available: boolean;
+  /** Digikala's default product variant id, the value cart endpoints accept. */
+  variant_id: number | null;
+  price: PriceInfo | null;
+  url: string | null;
+}
+
 export interface Suggestion {
   text: string;
   type: string | null;
@@ -222,6 +235,11 @@ function persianDigits(value: string): string {
 
 function tomanString(toman: number): string {
   return `${persianDigits(grouped(toman)).replace(/,/g, "٬")} تومان`;
+}
+
+/** Formats a Toman amount the same way every price in this server is formatted. */
+export function formatToman(toman: number): string {
+  return tomanString(toman);
 }
 
 function rialString(rial: number): string {
@@ -679,6 +697,35 @@ export async function getPrice(input: string): Promise<PriceResult> {
     price: product.price,
     source: product.source,
     retrieved_at: product.retrieved_at,
+  };
+}
+
+/**
+ * Reads the default variant id for a product. Cart endpoints on Digikala's web
+ * app take variant ids, not product ids. Public endpoint; no login needed.
+ */
+export async function getProductPurchaseInfo(input: string): Promise<ProductPurchaseInfo> {
+  const id = parseProductId(input);
+  const source = productEndpoint(id);
+  const { body } = await requestJson(source);
+  const data = dataObject(body);
+  const product = record(data.product);
+  if (product === null) throw invalidShape("data.product");
+
+  const defaultVariant = record(product.default_variant);
+  const firstVariant = record(array(product.variants)[0]);
+  const variant = defaultVariant ?? firstVariant;
+  const availability = buildAvailability(product.status, get(variant, "status"));
+
+  return {
+    id,
+    title: text(product.title_fa) ?? text(product.title_en) ?? `Product ${id}`,
+    status: text(product.status),
+    availability: availability.availability,
+    available: availability.available,
+    variant_id: number(variant?.id),
+    price: buildPrice(get(variant, "price")) ?? priceFromProduct(product),
+    url: productUrl(product),
   };
 }
 

@@ -1,0 +1,606 @@
+/**
+ * Curated map of TGJU feed slugs to stable, user-facing keys.
+ *
+ * The live feed at call1.tgju.org/ajax.json contains roughly 950 series. Exposing
+ * every internal slug would be noisy and unstable, so each tool publishes a small
+ * catalog of the public items named in the tool description.
+ */
+export interface CatalogItem {
+  /** Stable short key used in responses and as the default input value. */
+  key: string;
+  /** Slug in TGJU's `current` object. */
+  slug: string;
+  /** English display name. */
+  name: string;
+  /** Persian display name. */
+  name_fa: string;
+  /** Extra input spellings (codes, English names, Persian names, raw slug). */
+  aliases: string[];
+  /** The feed quotes this item in USD; the client derives a Toman/Rial price. */
+  derived_from_usd?: boolean;
+}
+
+export const CURRENCY_ITEMS: CatalogItem[] = [
+  {
+    key: "USD",
+    slug: "price_dollar_rl",
+    name: "US Dollar",
+    name_fa: "دلار آمریکا",
+    aliases: ["usd", "dollar", "دلار", "دلار آمریکا", "دلار امریکا"],
+  },
+  {
+    key: "EUR",
+    slug: "price_eur",
+    name: "Euro",
+    name_fa: "یورو",
+    aliases: ["eur", "euro", "یورو"],
+  },
+  {
+    key: "AED",
+    slug: "price_aed",
+    name: "UAE Dirham",
+    name_fa: "درهم امارات",
+    aliases: ["aed", "dirham", "درهم", "درهم امارات"],
+  },
+  {
+    key: "TRY",
+    slug: "price_try",
+    name: "Turkish Lira",
+    name_fa: "لیر ترکیه",
+    aliases: ["try", "lira", "لیر", "لیر ترکیه"],
+  },
+  {
+    key: "GBP",
+    slug: "price_gbp",
+    name: "British Pound",
+    name_fa: "پوند انگلیس",
+    aliases: ["gbp", "pound", "پوند", "پوند انگلیس"],
+  },
+  {
+    key: "CNY",
+    slug: "price_cny",
+    name: "Chinese Yuan",
+    name_fa: "یوان چین",
+    aliases: ["cny", "yuan", "یوان", "یوان چین"],
+  },
+  {
+    key: "JPY",
+    slug: "price_jpy",
+    name: "Japanese Yen",
+    name_fa: "ین ژاپن",
+    aliases: ["jpy", "yen", "ین", "ین ژاپن"],
+  },
+  {
+    key: "CAD",
+    slug: "price_cad",
+    name: "Canadian Dollar",
+    name_fa: "دلار کانادا",
+    aliases: ["cad", "دلار کانادا"],
+  },
+  {
+    key: "AUD",
+    slug: "price_aud",
+    name: "Australian Dollar",
+    name_fa: "دلار استرالیا",
+    aliases: ["aud", "دلار استرالیا"],
+  },
+  {
+    key: "CHF",
+    slug: "price_chf",
+    name: "Swiss Franc",
+    name_fa: "فرانک سوئیس",
+    aliases: ["chf", "franc", "فرانک", "فرانک سوئیس"],
+  },
+  {
+    key: "SAR",
+    slug: "price_sar",
+    name: "Saudi Riyal",
+    name_fa: "ریال عربستان",
+    aliases: ["sar", "ریال عربستان", "ریال سعودی"],
+  },
+  {
+    key: "KWD",
+    slug: "price_kwd",
+    name: "Kuwaiti Dinar",
+    name_fa: "دینار کویت",
+    aliases: ["kwd", "دینار کویت"],
+  },
+  {
+    key: "IQD",
+    slug: "price_iqd",
+    name: "Iraqi Dinar",
+    name_fa: "دینار عراق",
+    aliases: ["iqd", "دینار عراق"],
+  },
+  {
+    key: "INR",
+    slug: "price_inr",
+    name: "Indian Rupee",
+    name_fa: "روپیه هند",
+    aliases: ["inr", "rupee", "روپیه", "روپیه هند"],
+  },
+  {
+    key: "PKR",
+    slug: "price_pkr",
+    name: "Pakistani Rupee",
+    name_fa: "روپیه پاکستان",
+    aliases: ["pkr", "روپیه پاکستان"],
+  },
+  {
+    key: "AFN",
+    slug: "price_afn",
+    name: "Afghan Afghani",
+    name_fa: "افغانی افغانستان",
+    aliases: ["afn", "afghani", "افغانی", "افغانی افغانستان"],
+  },
+  {
+    key: "SEK",
+    slug: "price_sek",
+    name: "Swedish Krona",
+    name_fa: "کرون سوئد",
+    aliases: ["sek", "کرون سوئد"],
+  },
+  {
+    key: "NOK",
+    slug: "price_nok",
+    name: "Norwegian Krone",
+    name_fa: "کرون نروژ",
+    aliases: ["nok", "کرون نروژ"],
+  },
+  {
+    key: "DKK",
+    slug: "price_dkk",
+    name: "Danish Krone",
+    name_fa: "کرون دانمارک",
+    aliases: ["dkk", "کرون دانمارک"],
+  },
+  {
+    key: "MYR",
+    slug: "price_myr",
+    name: "Malaysian Ringgit",
+    name_fa: "رینگیت مالزی",
+    aliases: ["myr", "ringgit", "رینگیت", "رینگیت مالزی"],
+  },
+  {
+    key: "HKD",
+    slug: "price_hkd",
+    name: "Hong Kong Dollar",
+    name_fa: "دلار هنگ کنگ",
+    aliases: ["hkd", "دلار هنگ کنگ"],
+  },
+  {
+    key: "SGD",
+    slug: "price_sgd",
+    name: "Singapore Dollar",
+    name_fa: "دلار سنگاپور",
+    aliases: ["sgd", "دلار سنگاپور"],
+  },
+  {
+    key: "NZD",
+    slug: "price_nzd",
+    name: "New Zealand Dollar",
+    name_fa: "دلار نیوزیلند",
+    aliases: ["nzd", "دلار نیوزیلند"],
+  },
+  {
+    key: "KRW",
+    slug: "price_krw",
+    name: "South Korean Won",
+    name_fa: "وون کره جنوبی",
+    aliases: ["krw", "won", "وون", "وون کره", "وون کره جنوبی"],
+  },
+  {
+    key: "THB",
+    slug: "price_thb",
+    name: "Thai Baht",
+    name_fa: "بات تایلند",
+    aliases: ["thb", "baht", "بات", "بات تایلند"],
+  },
+  {
+    key: "OMR",
+    slug: "price_omr",
+    name: "Omani Rial",
+    name_fa: "ریال عمان",
+    aliases: ["omr", "ریال عمان"],
+  },
+  {
+    key: "BHD",
+    slug: "price_bhd",
+    name: "Bahraini Dinar",
+    name_fa: "دینار بحرین",
+    aliases: ["bhd", "دینار بحرین"],
+  },
+  {
+    key: "QAR",
+    slug: "price_qar",
+    name: "Qatari Riyal",
+    name_fa: "ریال قطر",
+    aliases: ["qar", "ریال قطر"],
+  },
+  {
+    key: "JOD",
+    slug: "price_jod",
+    name: "Jordanian Dinar",
+    name_fa: "دینار اردن",
+    aliases: ["jod", "دینار اردن"],
+  },
+  {
+    key: "EGP",
+    slug: "price_egp",
+    name: "Egyptian Pound",
+    name_fa: "پوند مصر",
+    aliases: ["egp", "پوند مصر"],
+  },
+  {
+    key: "AZN",
+    slug: "price_azn",
+    name: "Azerbaijani Manat",
+    name_fa: "منات آذربایجان",
+    aliases: ["azn", "منات آذربایجان"],
+  },
+  {
+    key: "AMD",
+    slug: "price_amd",
+    name: "Armenian Dram",
+    name_fa: "درام ارمنستان",
+    aliases: ["amd", "درام ارمنستان"],
+  },
+  {
+    key: "GEL",
+    slug: "price_gel",
+    name: "Georgian Lari",
+    name_fa: "لاری گرجستان",
+    aliases: ["gel", "لاری گرجستان"],
+  },
+  {
+    key: "TMT",
+    slug: "price_tmt",
+    name: "Turkmenistan Manat",
+    name_fa: "منات ترکمنستان",
+    aliases: ["tmt", "منات ترکمنستان"],
+  },
+  {
+    key: "UZS",
+    slug: "price_uzs",
+    name: "Uzbekistani Som",
+    name_fa: "سوم ازبکستان",
+    aliases: ["uzs", "سوم ازبکستان"],
+  },
+  {
+    key: "KGS",
+    slug: "price_kgs",
+    name: "Kyrgyzstani Som",
+    name_fa: "سوم قرقیزستان",
+    aliases: ["kgs", "سوم قرقیزستان"],
+  },
+  {
+    key: "TJS",
+    slug: "price_tjs",
+    name: "Tajikistani Somoni",
+    name_fa: "سومونی تاجیکستان",
+    aliases: ["tjs", "سومونی تاجیکستان"],
+  },
+  {
+    key: "RUB",
+    slug: "price_rub",
+    name: "Russian Ruble",
+    name_fa: "روبل روسیه",
+    aliases: ["rub", "ruble", "روبل", "روبل روسیه"],
+  },
+];
+
+export const DEFAULT_CURRENCIES = [
+  "USD",
+  "EUR",
+  "AED",
+  "TRY",
+  "GBP",
+  "CNY",
+  "JPY",
+  "CAD",
+  "AUD",
+  "CHF",
+  "SAR",
+  "KWD",
+];
+
+export const GOLD_ITEMS: CatalogItem[] = [
+  {
+    key: "ounce",
+    slug: "ons",
+    name: "Gold ounce",
+    name_fa: "انس طلا",
+    aliases: ["ounce", "gold_ounce", "gold-ounce", "ons", "انس", "انس طلا"],
+    derived_from_usd: true,
+  },
+  {
+    key: "gram18",
+    slug: "geram18",
+    name: "18k gold gram",
+    name_fa: "طلای ۱۸ عیار",
+    aliases: ["gram18", "geram18", "18k", "gold18", "طلای ۱۸ عیار", "گرم ۱۸"],
+  },
+  {
+    key: "gram24",
+    slug: "geram24",
+    name: "24k gold gram",
+    name_fa: "طلای ۲۴ عیار",
+    aliases: ["gram24", "geram24", "24k", "gold24", "طلای ۲۴ عیار", "گرم ۲۴"],
+  },
+  {
+    key: "mesghal",
+    slug: "mesghal",
+    name: "Gold mesghal",
+    name_fa: "مثقال طلا",
+    aliases: ["mesghal", "مثقال", "مثقال طلا"],
+  },
+  {
+    key: "gram17",
+    slug: "gold_17",
+    name: "17k gold gram",
+    name_fa: "طلای ۱۷ عیار",
+    aliases: ["gram17", "gold17", "17k", "طلای ۱۷ عیار", "گرم ۱۷"],
+  },
+  {
+    key: "melted_wholesale",
+    slug: "gold_melted_wholesale",
+    name: "Melted gold (wholesale)",
+    name_fa: "آبشده عمده",
+    aliases: ["melted_wholesale", "gold_melted_wholesale", "آبشده عمده"],
+  },
+  {
+    key: "melted_transfer",
+    slug: "gold_melted_transfer",
+    name: "Melted gold (trading)",
+    name_fa: "آبشده معاملاتی",
+    aliases: ["melted_transfer", "gold_melted_transfer", "آبشده معاملاتی"],
+  },
+];
+
+export const DEFAULT_GOLD_ITEMS = [
+  "ounce",
+  "gram18",
+  "gram24",
+  "mesghal",
+  "gram17",
+  "melted_wholesale",
+  "melted_transfer",
+];
+
+export const COIN_ITEMS: CatalogItem[] = [
+  {
+    key: "emami",
+    slug: "sekee",
+    name: "Emami coin",
+    name_fa: "سکه امامی",
+    aliases: ["emami", "sekee", "سکه امامی", "امامی"],
+  },
+  {
+    key: "bahar",
+    slug: "sekeb",
+    name: "Bahar Azadi coin",
+    name_fa: "سکه بهار آزادی",
+    aliases: ["bahar", "bahar_azadi", "sekeb", "سکه بهار آزادی", "بهار آزادی"],
+  },
+  {
+    key: "half",
+    slug: "nim",
+    name: "Half coin",
+    name_fa: "نیم سکه",
+    aliases: ["half", "nim", "نیم", "نیم سکه"],
+  },
+  {
+    key: "quarter",
+    slug: "rob",
+    name: "Quarter coin",
+    name_fa: "ربع سکه",
+    aliases: ["quarter", "rob", "ربع", "ربع سکه"],
+  },
+  {
+    key: "gerami",
+    slug: "gerami",
+    name: "Gerami coin",
+    name_fa: "سکه گرمی",
+    aliases: ["gerami", "سکه گرمی", "گرمی"],
+  },
+  {
+    key: "retail_emami",
+    slug: "retail_sekee",
+    name: "Emami coin (retail)",
+    name_fa: "سکه امامی تک‌فروشی",
+    aliases: ["retail_emami", "retail_sekee", "سکه امامی تک‌فروشی", "سکه امامی تک فروشی"],
+  },
+  {
+    key: "retail_bahar",
+    slug: "retail_sekeb",
+    name: "Bahar Azadi coin (retail)",
+    name_fa: "سکه بهار آزادی تک‌فروشی",
+    aliases: ["retail_bahar", "retail_sekeb", "سکه بهار آزادی تک‌فروشی", "سکه بهار آزادی تک فروشی"],
+  },
+  {
+    key: "retail_half",
+    slug: "retail_nim",
+    name: "Half coin (retail)",
+    name_fa: "نیم سکه تک‌فروشی",
+    aliases: ["retail_half", "retail_nim", "نیم سکه تک‌فروشی", "نیم سکه تک فروشی"],
+  },
+  {
+    key: "retail_quarter",
+    slug: "retail_rob",
+    name: "Quarter coin (retail)",
+    name_fa: "ربع سکه تک‌فروشی",
+    aliases: ["retail_quarter", "retail_rob", "ربع سکه تک‌فروشی", "ربع سکه تک فروشی"],
+  },
+  {
+    key: "retail_gerami",
+    slug: "retail_gerami",
+    name: "Gerami coin (retail)",
+    name_fa: "سکه گرمی تک‌فروشی",
+    aliases: ["retail_gerami", "سکه گرمی تک‌فروشی", "سکه گرمی تک فروشی"],
+  },
+];
+
+export const DEFAULT_COIN_ITEMS = ["emami", "bahar", "half", "quarter", "gerami"];
+
+export const CRYPTO_ITEMS: CatalogItem[] = [
+  {
+    key: "BTC",
+    slug: "crypto-bitcoin-irr",
+    name: "Bitcoin",
+    name_fa: "بیت‌کوین",
+    aliases: ["btc", "bitcoin", "بیت‌کوین", "بیت کوین"],
+  },
+  {
+    key: "ETH",
+    slug: "crypto-ethereum-irr",
+    name: "Ethereum",
+    name_fa: "اتریوم",
+    aliases: ["eth", "ethereum", "اتریوم"],
+  },
+  {
+    key: "USDT",
+    slug: "crypto-tether-irr",
+    name: "Tether (USDT)",
+    name_fa: "تتر",
+    aliases: ["usdt", "tether", "تتر"],
+  },
+  {
+    key: "USDC",
+    slug: "crypto-usd-coin-irr",
+    name: "USD Coin",
+    name_fa: "یواس‌دی کوین",
+    aliases: ["usdc", "usdcoin", "usd_coin", "یواس‌دی کوین", "یو اس دی کوین"],
+  },
+  {
+    key: "XRP",
+    slug: "crypto-ripple-irr",
+    name: "Ripple",
+    name_fa: "ریپل",
+    aliases: ["xrp", "ripple", "ریپل"],
+  },
+  {
+    key: "SOL",
+    slug: "crypto-solana-irr",
+    name: "Solana",
+    name_fa: "سولانا",
+    aliases: ["sol", "solana", "سولانا"],
+  },
+  {
+    key: "DOGE",
+    slug: "crypto-dogecoin-irr",
+    name: "Dogecoin",
+    name_fa: "دوج‌کوین",
+    aliases: ["doge", "dogecoin", "دوج‌کوین", "دوج کوین"],
+  },
+  {
+    key: "BNB",
+    slug: "crypto-binance-coin-irr",
+    name: "BNB",
+    name_fa: "بایننس کوین",
+    aliases: ["bnb", "binancecoin", "binance_coin", "بایننس کوین", "بایننس"],
+  },
+  {
+    key: "TRX",
+    slug: "crypto-tron-irr",
+    name: "TRON",
+    name_fa: "ترون",
+    aliases: ["trx", "tron", "ترون"],
+  },
+  {
+    key: "LTC",
+    slug: "crypto-litecoin-irr",
+    name: "Litecoin",
+    name_fa: "لایت‌کوین",
+    aliases: ["ltc", "litecoin", "لایت‌کوین", "لایت کوین"],
+  },
+  {
+    key: "ADA",
+    slug: "crypto-cardano-irr",
+    name: "Cardano",
+    name_fa: "کاردانو",
+    aliases: ["ada", "cardano", "کاردانو"],
+  },
+  {
+    key: "DOT",
+    slug: "crypto-polkadot-irr",
+    name: "Polkadot",
+    name_fa: "پولکادات",
+    aliases: ["dot", "polkadot", "پولکادات"],
+  },
+  {
+    key: "XLM",
+    slug: "crypto-stellar-irr",
+    name: "Stellar",
+    name_fa: "استلار",
+    aliases: ["xlm", "stellar", "استلار"],
+  },
+  {
+    key: "BCH",
+    slug: "crypto-bitcoin-cash-irr",
+    name: "Bitcoin Cash",
+    name_fa: "بیت‌کوین کش",
+    aliases: ["bch", "bitcoincash", "بیت‌کوین کش", "بیت کوین کش"],
+  },
+  {
+    key: "XMR",
+    slug: "crypto-monero-irr",
+    name: "Monero",
+    name_fa: "مونرو",
+    aliases: ["xmr", "monero", "مونرو"],
+  },
+  {
+    key: "LINK",
+    slug: "crypto-chainlink-irr",
+    name: "Chainlink",
+    name_fa: "چین‌لینک",
+    aliases: ["link", "chainlink", "چین‌لینک", "چین لینک"],
+  },
+  {
+    key: "AVAX",
+    slug: "crypto-avalanche-irr",
+    name: "Avalanche",
+    name_fa: "آوالانچ",
+    aliases: ["avax", "avalanche", "آوالانچ"],
+  },
+  {
+    key: "TON",
+    slug: "crypto-toncoin-irr",
+    name: "Toncoin",
+    name_fa: "تون‌کوین",
+    aliases: ["ton", "toncoin", "تون‌کوین", "تون کوین"],
+  },
+  {
+    key: "SHIB",
+    slug: "crypto-shiba-inu-irr",
+    name: "Shiba Inu",
+    name_fa: "شیبا اینو",
+    aliases: ["shib", "shibainu", "شیبا اینو", "شیبااینو"],
+  },
+  {
+    key: "EOS",
+    slug: "crypto-eos-irr",
+    name: "EOS",
+    name_fa: "ای‌اواس",
+    aliases: ["eos", "ای‌اواس"],
+  },
+  {
+    key: "DASH",
+    slug: "crypto-dash-irr",
+    name: "Dash",
+    name_fa: "دش",
+    aliases: ["dash", "دش"],
+  },
+];
+
+export const DEFAULT_CRYPTO_SYMBOLS = [
+  "BTC",
+  "ETH",
+  "USDT",
+  "USDC",
+  "XRP",
+  "SOL",
+  "DOGE",
+  "BNB",
+  "TRX",
+  "LTC",
+];

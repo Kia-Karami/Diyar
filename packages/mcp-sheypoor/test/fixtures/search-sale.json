@@ -1,0 +1,165 @@
+{
+  "data": [
+    {
+      "id": "400000001",
+      "type": "normal",
+      "attributes": {
+        "title": "آپارتمان نمونه ۸۰ متری در ونک",
+        "location": "تهران، ونک",
+        "bump": false,
+        "url": "https://www.sheypoor.com/v/sample-apartment-400000001.html",
+        "categoryId": 43604,
+        "timePassedLabel": "۲ ساعت پیش",
+        "price": [
+          {
+            "label": "",
+            "amount": "12,500,000,000",
+            "currency": "تومان"
+          }
+        ],
+        "priceTag": null,
+        "paidTags": [],
+        "images": {
+          "thumbnails": {
+            "round": "https://cdn.sheypoor.com/imgs/redacted/400000001/round.webp",
+            "landscape": "https://cdn.sheypoor.com/imgs/redacted/400000001/landscape.webp"
+          }
+        },
+        "imageCount": 3,
+        "videoCount": 0,
+        "shopLogo": null,
+        "isSecurePurchase": false,
+        "telephone": "[redacted]",
+        "hidePhoneNumber": false,
+        "categories": [
+          { "name": "املاک", "id": "43603" },
+          { "name": "خرید و فروش خانه و آپارتمان", "id": "43604" }
+        ]
+      },
+      "fullAttributes": [
+        { "id": "68085", "key": "متراژ", "value": "80", "type": "1" },
+        { "id": "68094", "key": "نوع ملک", "value": "آپارتمان", "type": "5" }
+      ],
+      "description": "آپارتمان نمونه با نور عالی.",
+      "geo": { "lat": 0, "lon": 0 },
+      "sort": [1, 1797181503752]
+    },
+    {
+      "id": "400000002",
+      "type": "normal",
+      "attributes": {
+        "title": "خانه نمونه با قیمت توافقی",
+        "location": "تهران",
+        "bump": false,
+        "url": "https://www.sheypoor.com/v/sample-house-400000002.html",
+        "categoryId": 43604,
+        "timePassedLabel": "دیروز",
+        "price": [
+          {
+            "label": "قیمت",
+            "amount": "توافقی",
+            "currency": ""
+          }
+        ],
+        "priceTag": null,
+        "paidTags": [],
+        "images": {
+          "thumbnails": {
+            "round": "https://cdn.sheypoor.com/imgs/redacted/400000002/round.webp",
+            "landscape": "https://cdn.sheypoor.com/imgs/redacted/400000002/landscape.webp"
+          }
+        },
+        "imageCount": 0,
+        "videoCount": 0,
+        "shopLogo": null,
+        "isSecurePurchase": false,
+        "telephone": "[redacted]",
+        "hidePhoneNumber": false,
+        "categories": [
+          { "name": "املاک", "id": "43603" },
+          { "name": "خرید و فروش خانه و آپارتمان", "id": "43604" }
+        ]
+      },
+      "fullAttributes": [],
+      "description": "خانه نمونه.",
+      "geo": { "lat": 0, "lon": 0 },
+      "sort": [1, 1797181400000]
+    },
+    {
+      "type": "special",
+      "separator": {
+        "type": "separator",
+        "title": "ویترین",
+        "desc": "آگهی‌های ویژه در شهر تهران."
+      },
+      "items": [
+        {
+          "type": "special",
+          "id": "400000003",
+          "attributes": {
+            "title": "آپارتمان ویژه نمونه در شهرک غرب",
+            "location": "تهران، شهرک غرب",
+            "bump": false,
+            "url": "https://www.sheypoor.com/v/sample-special-400000003.html",
+            "categoryId": 43604,
+            "timePassedLabel": "لحظاتی پیش",
+            "price": [
+              {
+                "label": "",
+                "amount": "20,000,000,000",
+                "currency": "تومان"
+              }
+            ],
+            "priceTag": null,
+            "paidTags": [],
+            "images": {
+              "thumbnails": {
+                "round": "https://cdn.sheypoor.com/imgs/redacted/400000003/round.webp",
+                "landscape": "https://cdn.sheypoor.com/imgs/redacted/400000003/landscape.webp"
+              }
+            },
+            "imageCount": 5,
+            "videoCount": 0,
+            "shopLogo": null,
+            "isSecurePurchase": false,
+            "telephone": "[redacted]",
+            "hidePhoneNumber": false,
+            "categories": [
+              { "name": "املاک", "id": "43603" },
+              { "name": "خرید و فروش خانه و آپارتمان", "id": "43604" }
+            ]
+          },
+          "fullAttributes": [],
+          "description": "آپارتمان ویژه نمونه.",
+          "geo": { "lat": 0, "lon": 0 },
+          "sort": [1, 1797181600000]
+        }
+      ],
+      "show_all": false
+    },
+    {
+      "type": "banner",
+      "id": "redacted-banner",
+      "attributes": {
+        "name": "",
+        "description": "",
+        "image": "https://cdn.sheypoor.com/imgs/redacted/banner.webp"
+      }
+    },
+    {
+      "type": "nativeAd",
+      "id": "redacted-ad"
+    }
+  ],
+  "extra_sections": [],
+  "meta": {
+    "total": 2400,
+    "normal_count": 2,
+    "p": 1,
+    "items_per_page": 24,
+    "mnp": 0,
+    "mxp": 990000000000,
+    "api_version": "v10.0.0",
+    "add_style": "gallery_view"
+  }
+}

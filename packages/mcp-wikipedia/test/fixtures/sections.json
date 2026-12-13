@@ -1,0 +1,50 @@
+{
+  "parse": {
+    "title": null,
+    "pageid": null,
+    "tocdata": {
+      "sections": [
+        {
+          "tocLevel": 1,
+          "hLevel": 2,
+          "line": "زمینهٔ تاریخی",
+          "number": "۱",
+          "index": "1",
+          "anchor": "زمینهٔ_تاریخی"
+        },
+        {
+          "tocLevel": 2,
+          "hLevel": 3,
+          "line": "زبان و ادب فارسی در روزگار حافظ",
+          "number": "۱.۱",
+          "index": "2",
+          "anchor": "زبان_و_ادب_فارسی_در_روزگار_حافظ"
+        },
+        {
+          "tocLevel": 1,
+          "hLevel": 2,
+          "line": "داستان‌های زندگی",
+          "number": "۲",
+          "index": "3",
+          "anchor": "داستان‌های_زندگی"
+        },
+        {
+          "tocLevel": 2,
+          "hLevel": 3,
+          "line": "در روزگار نو",
+          "number": "۲.۱",
+          "index": "4",
+          "anchor": "در_روزگار_نو"
+        },
+        {
+          "tocLevel": 3,
+          "hLevel": 4,
+          "line": "تولد",
+          "number": "۲.۱.۱",
+          "index": "5",
+          "anchor": "تولد"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@diyar/mcp-tapsi",
+  "version": "0.0.0",
+  "description": "MCP server for Tapsi.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "diyar-mcp-tapsi": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.24.0",
+    "playwright-core": "^1.64.1"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "status": true,
+  "errors": [],
+  "metadata": null,
+  "data": [
+    {
+      "type": "brand",
+      "title": "جک",
+      "selectable": false,
+      "select_all": false,
+      "value": "jac",
+      "text": "جک",
+      "id": 0,
+      "items": [
+        {
+          "type": "brand",
+          "title": "جک",
+          "selectable": true,
+          "select_all": true,
+          "value": "jac",
+          "text": "همه مدل های جک",
+          "keywords": "جک jac",
+          "id": 0
+        },
+        {
+          "type": "model",
+          "title": "جک S5",
+          "selectable": false,
+          "select_all": false,
+          "value": "jac,s5",
+          "text": "جک S5",
+          "id": 0,
+          "items": [
+            {
+              "type": "model",
+              "title": "جک S5",
+              "selectable": true,
+              "select_all": true,
+              "value": "jac,s5",
+              "text": "همه نوع جک S5",
+              "id": 0
+            },
+            {
+              "type": "trim",
+              "title": "جک S5 1.5 لیتر اتوماتیک",
+              "selectable": true,
+              "select_all": false,
+              "value": "jac,s5,at1500",
+              "text": "جک S5 1.5 لیتر اتوماتیک",
+              "id": 0
+            }
+          ]
+        },
+        {
+          "type": "model",
+          "title": "جک جی 4",
+          "selectable": false,
+          "select_all": false,
+          "value": "jac,j4",
+          "text": "جک جی 4",
+          "id": 0,
+          "items": [
+            {
+              "type": "model",
+              "title": "جک جی 4",
+              "selectable": true,
+              "select_all": true,
+              "value": "jac,j4",
+              "text": "همه نوع جک جی 4",
+              "id": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "brand",
+      "title": "پژو",
+      "selectable": false,
+      "select_all": false,
+      "value": "peugeot",
+      "text": "پژو",
+      "id": 0,
+      "items": [
+        {
+          "type": "brand",
+          "title": "پژو",
+          "selectable": true,
+          "select_all": true,
+          "value": "peugeot",
+          "text": "همه مدل های پژو",
+          "keywords": "پژو peugeot",
+          "id": 0
+        },
+        {
+          "type": "model",
+          "title": "پژو 206",
+          "selectable": false,
+          "select_all": false,
+          "value": "peugeot,206ir",
+          "text": "پژو 206",
+          "id": 0,
+          "items": [
+            {
+              "type": "model",
+              "title": "پژو 206",
+              "selectable": true,
+              "select_all": true,
+              "value": "peugeot,206ir",
+              "text": "همه نوع پژو 206",
+              "id": 0
+            }
+          ]
+        },
+        {
+          "type": "model",
+          "title": "پژو 207",
+          "selectable": false,
+          "select_all": false,
+          "value": "peugeot,207",
+          "text": "پژو 207",
+          "id": 0,
+          "items": [
+            {
+              "type": "model",
+              "title": "پژو 207",
+              "selectable": true,
+              "select_all": true,
+              "value": "peugeot,207",
+              "text": "همه نوع پژو 207",
+              "id": 0
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "video": {
+    "id": "1001",
+    "title": "ویدیوی نمونه اول",
+    "description": "توضیح نمونه برای تست.",
+    "username": "sample_user",
+    "userid": "1",
+    "uid": "aaa11",
+    "sender_name": "Sample Channel",
+    "visit_cnt": 1200,
+    "like_cnt": 12,
+    "duration": 95,
+    "sdate": "2 هفته پیش",
+    "create_date": "2026-11-23 17:20:53",
+    "cat_id": 10,
+    "cat_name": "فناوری و رایانه",
+    "official": "no",
+    "process": "done",
+    "can_download": true,
+    "tags": [
+      { "name": "نمونه", "video_cnt": "10" },
+      { "name": "نمونه", "video_cnt": "10" },
+      { "name": "تست", "video_cnt": "5" }
+    ],
+    "file_link": "https://cdn.example/aparat-video/1001-720p.apt?wmsAuthSign=REDACTED",
+    "file_link_all": [
+      {
+        "text": "با کیفیت 720p",
+        "size": "10 مگابایت",
+        "profile": "720p",
+        "urls": ["https://cdn.example/aparat-video/1001-720p.mp4?wmsAuthSign=REDACTED"]
+      }
+    ],
+    "frame": "https://www.aparat.com/video/video/embed/videohash/aaa11/vt/frame",
+    "medium_poster": "https://static.cdn.asset.aparat.com/avt/1001.jpg?width=700&quality=90&secret=REDACTED",
+    "big_poster": "https://static.cdn.asset.aparat.com/avt/1001.jpg?width=900&quality=90&secret=REDACTED",
+    "small_poster": "https://static.cdn.asset.aparat.com/avt/1001.jpg?width=300&quality=90&secret=REDACTED",
+    "has_comment": "yes"
+  }
+}

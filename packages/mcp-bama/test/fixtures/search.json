@@ -1,0 +1,264 @@
+{
+  "metadata": {
+    "total_count": 2,
+    "total_pages": 1,
+    "current_page": 0,
+    "has_next": false,
+    "has_previous": false
+  },
+  "status": true,
+  "errors": [],
+  "data": {
+    "url": "/car",
+    "ads": [
+      {
+        "type": "banner",
+        "detail": null,
+        "specs": null,
+        "dealer": null,
+        "price": null,
+        "cursor": null,
+        "images": null,
+        "metadata": null,
+        "breadcrump": null,
+        "banner": {
+          "type": "Image",
+          "position": 1,
+          "periodic_position": 0,
+          "is_periodic": false,
+          "title": "banner",
+          "href": "https://bama.ir/"
+        },
+        "promotion": null,
+        "similarity": null,
+        "authenticity": null,
+        "videos": [],
+        "collaboration_price": null
+      },
+      {
+        "type": "ad",
+        "detail": {
+          "type": "car",
+          "code": "TESTA0001",
+          "rank": 1,
+          "badge": true,
+          "pin": false,
+          "url": "/car/detail-TESTA0001-jac-s5-at1500-1401",
+          "title": "جک، S5",
+          "subtitle": "1401 | 1.5 لیتر اتوماتیک",
+          "trim": "1.5 لیتر اتوماتیک",
+          "time": "لحظاتی پیش",
+          "year": "1401",
+          "mileage": "80,000 km",
+          "location": "فریدون کنار",
+          "specialcase": null,
+          "transmission": "اتوماتیک",
+          "fuel": "بنزینی",
+          "color": "سفید / داخل -",
+          "body_color": "سفید",
+          "inside_color": "-",
+          "body_status": "بدون رنگ",
+          "description": "خودرو در حد صفر، بیمه بدنه دارد. [contact removed]",
+          "authenticated": true,
+          "body_type": "crossover",
+          "body_type_fa": "کراس اور",
+          "cylinder_fa": "4 سیلندر",
+          "image_count": 4,
+          "image": "https://cdn.example.test/car-1.jpg",
+          "modified_date": "2026-12-13T17:04:26.37",
+          "brand": "jac",
+          "brand_fa": "جک"
+        },
+        "specs": {
+          "volume": "1.5 لیتر",
+          "engine": "4 سیلندر توربوشارژ TGDi",
+          "acceleration": null,
+          "fuel": null,
+          "battery_capacity": null,
+          "all_electric_range": null,
+          "url_price": null,
+          "url_review": "/car-reviews/jac/s5-specs-1036-464-at1500"
+        },
+        "dealer": null,
+        "price": {
+          "type": "lumpsum",
+          "price": "5,200,000,000",
+          "prepayment": "0",
+          "payment": "0",
+          "prepayment_primary": "0",
+          "prepayment_secondary": "0",
+          "payment_primary": "0",
+          "month_number": 0,
+          "installments": 0,
+          "delivery_days": 0
+        },
+        "cursor": null,
+        "images": [
+          {
+            "large": "https://cdn.example.test/car-1-large.jpg",
+            "small": "https://cdn.example.test/car-1-small.jpg",
+            "thumb": "https://cdn.example.test/car-1-thumb.jpg",
+            "pinkie": "https://cdn.example.test/car-1-pinkie.jpg"
+          }
+        ],
+        "metadata": {
+          "title_tag": "جک S5 1.5 لیتر اتوماتیک فروشی امروز یکشنبه 22 آذر",
+          "keywords": "باما, مرجع خرید, خرید خودرو, فروش خودرو, اقساطی, ماشین, اتومبیل, ايران, جک, S5, 1.5 لیتر اتوماتیک, 1401,  bama, buy, sell, car, brand new, second hand, used",
+          "description": "خرید خودرو جک S5 1.5 لیتر اتوماتیک تولید 1401 در شهر فریدون کنار، ماشین بدون حرف در حد و خونگی دارای کفپوش و بیمه بدنه",
+          "canonical": "https://bama.ir/car/detail-x6eo1s5m-jac-s5-at1500-1401",
+          "noindex": true
+        },
+        "breadcrump": {
+          "links": [
+            {
+              "title": "باما",
+              "url": "/"
+            },
+            {
+              "title": "خودرو",
+              "url": "/car"
+            },
+            {
+              "title": "جک",
+              "url": "/car/jac"
+            },
+            {
+              "title": "S5",
+              "url": "/car/jac-s5"
+            },
+            {
+              "title": "1.5 لیتر اتوماتیک",
+              "url": "/car/jac-s5-at1500"
+            },
+            {
+              "title": "1401",
+              "url": "/car/jac-s5-at1500-y1401"
+            },
+            {
+              "title": "جزییات",
+              "url": null
+            }
+          ]
+        },
+        "banner": null,
+        "promotion": null,
+        "similarity": null,
+        "authenticity": null,
+        "videos": [],
+        "collaboration_price": null
+      },
+      {
+        "type": "ad",
+        "detail": {
+          "type": "car",
+          "code": "TESTA0002",
+          "rank": 2,
+          "badge": true,
+          "pin": false,
+          "url": "/car/detail-TESTA0002-jac-s5-at1500-1401",
+          "title": "جک، S5",
+          "subtitle": "1401 | 1.5 لیتر اتوماتیک",
+          "trim": "1.5 لیتر اتوماتیک",
+          "time": "1 ساعت پیش",
+          "year": "1401",
+          "mileage": "29,500 km",
+          "location": "رودسر",
+          "specialcase": null,
+          "transmission": "اتوماتیک",
+          "fuel": "بنزینی",
+          "color": "مشکی / داخل -",
+          "body_color": "مشکی",
+          "inside_color": "-",
+          "body_status": "بدون رنگ",
+          "description": "خودرو در حد صفر، بیمه بدنه دارد. [contact removed]",
+          "authenticated": false,
+          "body_type": "crossover",
+          "body_type_fa": "کراس اور",
+          "cylinder_fa": "4 سیلندر",
+          "image_count": 4,
+          "image": "https://cdn.example.test/car-2.jpg",
+          "modified_date": "2026-12-13T16:00:00.44",
+          "brand": "jac",
+          "brand_fa": "جک"
+        },
+        "specs": {
+          "volume": "1.5 لیتر",
+          "engine": "4 سیلندر توربوشارژ TGDi",
+          "acceleration": null,
+          "fuel": null,
+          "battery_capacity": null,
+          "all_electric_range": null,
+          "url_price": null,
+          "url_review": "/car-reviews/jac/s5-specs-1036-464-at1500"
+        },
+        "dealer": null,
+        "price": {
+          "type": "lumpsum",
+          "price": "5,200,000,000",
+          "prepayment": "0",
+          "payment": "0",
+          "prepayment_primary": "0",
+          "prepayment_secondary": "0",
+          "payment_primary": "0",
+          "month_number": 0,
+          "installments": 0,
+          "delivery_days": 0
+        },
+        "cursor": null,
+        "images": [
+          {
+            "large": "https://cdn.example.test/car-2-large.jpg",
+            "small": "https://cdn.example.test/car-2-small.jpg",
+            "thumb": "https://cdn.example.test/car-2-thumb.jpg",
+            "pinkie": "https://cdn.example.test/car-2-pinkie.jpg"
+          }
+        ],
+        "metadata": {
+          "title_tag": "جک S5 1.5 لیتر اتوماتیک فروشی امروز یکشنبه 22 آذر",
+          "keywords": "باما, مرجع خرید, خرید خودرو, فروش خودرو, اقساطی, ماشین, اتومبیل, ايران, جک, S5, 1.5 لیتر اتوماتیک, 1401,  bama, buy, sell, car, brand new, second hand, used",
+          "description": "خرید خودرو جک S5 1.5 لیتر اتوماتیک تولید 1401 در شهر رودسر، باسلام \nفروش جک s5 نیو فیس مدل 1401 موتور 1.5 لیتر توربو شارژ \nماشین بدون توضیحات \nفنی و بدنه درجه یک \nکم کارکرد ، 28500 تا کار\nلاستیک 80 درصد \n5 ماه بیمه شخص ثالث \nماشین دوم بوده خیلی کم استفاده شده",
+          "canonical": "https://bama.ir/car/detail-kcajim29-jac-s5-at1500-1401",
+          "noindex": true
+        },
+        "breadcrump": {
+          "links": [
+            {
+              "title": "باما",
+              "url": "/"
+            },
+            {
+              "title": "خودرو",
+              "url": "/car"
+            },
+            {
+              "title": "جک",
+              "url": "/car/jac"
+            },
+            {
+              "title": "S5",
+              "url": "/car/jac-s5"
+            },
+            {
+              "title": "1.5 لیتر اتوماتیک",
+              "url": "/car/jac-s5-at1500"
+            },
+            {
+              "title": "1401",
+              "url": "/car/jac-s5-at1500-y1401"
+            },
+            {
+              "title": "جزییات",
+              "url": null
+            }
+          ]
+        },
+        "banner": null,
+        "promotion": null,
+        "similarity": null,
+        "authenticity": null,
+        "videos": [],
+        "collaboration_price": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "result": {
+    "requestId": "TEST_FLIGHT_REQUEST"
+  },
+  "targetUrl": null,
+  "success": true,
+  "error": null,
+  "unauthorizedRequest": false,
+  "__wrapped": true,
+  "__traceId": null
+}

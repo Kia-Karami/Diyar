@@ -1,0 +1,145 @@
+{
+  "status": true,
+  "errors": [],
+  "metadata": null,
+  "data": {
+    "detail": {
+      "type": "car",
+      "code": "TESTA0001",
+      "url": "/car/detail-TESTA0001-jac-s5-at1500-1401",
+      "title": "جک، S5",
+      "subtitle": "1401 | 1.5 لیتر اتوماتیک",
+      "trim": "1.5 لیتر اتوماتیک",
+      "time": "لحظاتی پیش",
+      "year": "1401",
+      "location": "فریدون کنار",
+      "mileage": "80,000 km",
+      "transmission": "اتوماتیک",
+      "fuel": "بنزینی",
+      "color": "سفید / -",
+      "body_color": "سفید",
+      "inside_color": "-",
+      "body_status": "بدون رنگ",
+      "description": "خودرو در حد صفر، بیمه بدنه دارد. [contact removed]",
+      "authenticated": true,
+      "body_type": "crossover",
+      "image_count": 4,
+      "ad_class_i_d": 28,
+      "has_related": true,
+      "province": "مازندران",
+      "badge": true,
+      "brand_icon": "https://cdn-sth1.bama.ir/assets/filter/car-brand-logo/jac",
+      "brand": "jac",
+      "model": "s5",
+      "trim_en": "at1500",
+      "is_bookmarked": false,
+      "pre_sale_delivery": null,
+      "is_pre_sale": false,
+      "life_styles": [
+        {
+          "value": "Family",
+          "display_name": "خانواده"
+        },
+        {
+          "value": "MarketFavorite",
+          "display_name": "محبوب بازار"
+        }
+      ],
+      "body": {
+        "value": "crossover",
+        "display_name": "کراس اور"
+      }
+    },
+    "icon": {
+      "mileage": "https://cdn-sth1.bama.ir/assets/icons/svg/speed.svg",
+      "fuel": "https://cdn-sth1.bama.ir/assets/icons/svg/fuel.svg",
+      "transmission": "https://cdn-sth1.bama.ir/assets/icons/svg/gearbox.svg",
+      "color": "https://cdn-sth1.bama.ir/assets/icons/svg/brush.svg",
+      "inside_color": "https://cdn-sth1.bama.ir/assets/icons/svg/seat.svg",
+      "body_status": "https://cdn-sth1.bama.ir/assets/icons/svg/car_body.svg",
+      "volume": "https://cdn-sth1.bama.ir/assets/icons/svg/cylinder-outlined-bold.svg",
+      "engine": "https://cdn-sth1.bama.ir/assets/icons/svg/engine-outlined-bold.svg",
+      "acceleration": "https://cdn-sth1.bama.ir/assets/icons/svg/stopWatch-outlined-bold.svg",
+      "combined_consumption": "https://cdn-sth1.bama.ir/assets/icons/svg/fuelGauge-outlined-bold.svg",
+      "power": "https://cdn-sth1.bama.ir/assets/icons/svg/horsepower-outlined-bold.svg",
+      "drive_shaft": "https://cdn-sth1.bama.ir/assets/icons/svg/drive%20shaft-outlined-bold.svg",
+      "torque": "https://cdn-sth1.bama.ir/assets/icons/svg/torque-outlined-bold.svg"
+    },
+    "specs": {
+      "volume": "1.5 لیتر",
+      "engine": "4 سیلندر توربوشارژ TGDi",
+      "acceleration": null,
+      "fuel": null,
+      "drive_shaft": "دیفرانسیل جلو",
+      "body_type": "کراس اور جمع و جور",
+      "power": "171 اسب‌بخار",
+      "torque": "251 نیوتن‌متر",
+      "battery_capacity": null,
+      "all_electric_range": null,
+      "url_price": null,
+      "url_review": "/car-reviews/jac/s5-specs-1036-464-at1500"
+    },
+    "dealer": null,
+    "price": {
+      "type": "lumpsum",
+      "price": "5,200,000,000",
+      "prepayment_primary": "0",
+      "prepayment_secondary": "0",
+      "payment_primary": "0",
+      "month_number": 0,
+      "installments": 0,
+      "delivery_days": 0
+    },
+    "images": [
+      {
+        "large": "https://cdn.example.test/detail-large.jpg",
+        "small": "https://cdn.example.test/detail-small.jpg",
+        "thumb": "https://cdn.example.test/detail-thumb.jpg",
+        "original": "https://cdn.example.test/detail-original.jpg"
+      }
+    ],
+    "videos": [],
+    "options": null,
+    "metadata": null,
+    "breadcrump": {
+      "links": [
+        {
+          "title": "باما",
+          "url": "/"
+        },
+        {
+          "title": "خودرو",
+          "url": "/car"
+        },
+        {
+          "title": "جک",
+          "url": "/car/jac"
+        },
+        {
+          "title": "S5",
+          "url": "/car/jac-s5"
+        },
+        {
+          "title": "1.5 لیتر اتوماتیک",
+          "url": "/car/jac-s5-at1500"
+        },
+        {
+          "title": "1401",
+          "url": "/car/jac-s5-at1500-y1401"
+        },
+        {
+          "title": "جزییات",
+          "url": null
+        }
+      ]
+    },
+    "authenticity": null,
+    "inspection_station_count": 0,
+    "ads_statistics": {
+      "model": 269,
+      "trim": 66
+    },
+    "collaboration_price": null,
+    "publish_networks": null
+  }
+}
