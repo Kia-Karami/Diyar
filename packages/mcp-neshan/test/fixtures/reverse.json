@@ -1,0 +1,24 @@
+{
+  "status": "OK",
+  "formatted_address": "تهران، تهران، استاد معین، آزادی، میدان آزادی",
+  "route_name": "آزادی",
+  "route_type": "primary",
+  "neighbourhood": "استاد معین",
+  "city": "تهران",
+  "state": "تهران",
+  "place": "میدان آزادی",
+  "municipality_zone": "9",
+  "in_traffic_zone": false,
+  "in_odd_even_zone": false,
+  "addresses": [
+    {
+      "formatted": "آزادی، میدان آزادی",
+      "components": [
+        {
+          "name": "آزادی",
+          "type": "primary"
+        }
+      ]
+    }
+  ]
+}

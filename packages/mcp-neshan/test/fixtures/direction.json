@@ -1,0 +1,58 @@
+{
+  "routes": [
+    {
+      "overview_polyline": {
+        "points": "kz{xEggtxHn@E|@iAtMcAq@k`Ap@yO_OyA"
+      },
+      "legs": [
+        {
+          "summary": "آزادی - ولیعصر",
+          "distance": {
+            "value": 8998,
+            "text": "۹ کیلومتر"
+          },
+          "duration": {
+            "value": 2012,
+            "text": "۳۴ دقیقه"
+          },
+          "steps": [
+            {
+              "name": "عضدی جنوبی",
+              "instruction": "در جهت شرق در عضدی جنوبی قرار بگیرید",
+              "bearing_after": 90,
+              "type": "depart",
+              "modifier": "straight",
+              "distance": {
+                "value": 46,
+                "text": "۴۶ متر"
+              },
+              "duration": {
+                "value": 11,
+                "text": "کمتر از ۱ دقیقه"
+              },
+              "polyline": "qxu|EkpcjJb@{@Tc@b",
+              "start_location": [51.344035, 35.695452]
+            },
+            {
+              "name": "آزادی",
+              "instruction": "به سمت آزادی، به راست بپیچید",
+              "bearing_after": 180,
+              "type": "turn",
+              "modifier": "right",
+              "distance": {
+                "value": 2430,
+                "text": "۲ کیلومتر"
+              },
+              "duration": {
+                "value": 540,
+                "text": "۹ دقیقه"
+              },
+              "polyline": "gh{xE{ktxHASC]",
+              "start_location": [51.3451, 35.6959]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

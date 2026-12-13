@@ -1,0 +1,51 @@
+{
+  "status": "Ok",
+  "rows": [
+    {
+      "elements": [
+        {
+          "status": "Ok",
+          "duration": {
+            "value": 699,
+            "text": "۱۲ دقیقه"
+          },
+          "distance": {
+            "value": 8332,
+            "text": "۸ کیلومتر"
+          }
+        },
+        {
+          "status": "Ok",
+          "duration": {
+            "value": 1020,
+            "text": "۱۷ دقیقه"
+          },
+          "distance": {
+            "value": 12110,
+            "text": "۱۲ کیلومتر"
+          }
+        }
+      ]
+    },
+    {
+      "elements": [
+        {
+          "status": "Ok",
+          "duration": {
+            "value": 840,
+            "text": "۱۴ دقیقه"
+          },
+          "distance": {
+            "value": 9700,
+            "text": "۱۰ کیلومتر"
+          }
+        },
+        {
+          "status": "NoRoute"
+        }
+      ]
+    }
+  ],
+  "origin_addresses": ["36.317559,59.532226", "36.316177,59.548692"],
+  "destination_addresses": ["36.350681,59.545227", "36.340574,59.466775"]
+}

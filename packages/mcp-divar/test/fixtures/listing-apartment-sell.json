@@ -1,0 +1,136 @@
+{
+  "sections": [
+    {
+      "section_name": "BREADCRUMB",
+      "widgets": [
+        {
+          "widget_type": "BREADCRUMB",
+          "data": {
+            "@type": "type.googleapis.com/widgets.BreadcrumbData",
+            "parent_items": [{ "title": "املاک" }, { "title": "فروش مسکونی" }],
+            "current_page_title": "فروش آپارتمان"
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "TITLE",
+      "widgets": [
+        {
+          "widget_type": "LEGEND_TITLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.LegendTitleRowData",
+            "title": "فروش آپارتمان ۶۲ متری دو خواب"
+          }
+        },
+        {
+          "widget_type": "EXPANDABLE_SECTION",
+          "data": {
+            "@type": "type.googleapis.com/widgets.ExpandableSectionData",
+            "title": "دیروز در تهران، سلسبیل جنوبی"
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "DESCRIPTION",
+      "widgets": [
+        {
+          "widget_type": "DESCRIPTION_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.DescriptionRowData",
+            "text": "آپارتمان ۶۲ متری بازسازی شده، دو خواب، طبقه دوم، آسانسور و پارکینگ.\nآدرس: تهران، خیابان نمونه، پلاک ۱۲\nتماس: ۰۹۱۲۳۴۵۶۷۸۹\nایمیل: test@example.com\nتلگرام: @sample_agent",
+            "is_primary": true
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "IMAGE",
+      "widgets": [
+        {
+          "widget_type": "IMAGE_CAROUSEL",
+          "data": {
+            "@type": "type.googleapis.com/widgets.ImageCarouselData",
+            "items": [
+              { "image": { "url": "https://example.invalid/photo-1.webp" } },
+              { "image": { "url": "https://example.invalid/photo-2.webp" } },
+              { "image": { "url": "https://example.invalid/photo-3.webp" } }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "LIST_DATA",
+      "widgets": [
+        {
+          "widget_type": "UNEXPANDABLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+            "title": "قیمت کل",
+            "value": "‏۱۰,۹۰۰,۰۰۰,۰۰۰ تومان"
+          }
+        },
+        {
+          "widget_type": "UNEXPANDABLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+            "title": "قیمت هر متر",
+            "value": "‏۱۷۵,۸۰۶,۰۰۰ تومان"
+          }
+        },
+        {
+          "widget_type": "UNEXPANDABLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+            "title": "طبقه",
+            "value": "۲ از ۴"
+          }
+        },
+        {
+          "widget_type": "GROUP_FEATURE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.GroupFeatureRow",
+            "items": [{ "title": "آسانسور", "available": true }, { "title": "پارکینگ ندارد" }]
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "MAP",
+      "widgets": [
+        {
+          "widget_type": "MAP_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.MapRowData",
+            "location": {
+              "exact_data": {
+                "point": { "latitude": 35.65755192564, "longitude": 51.362494624766 }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "web_info": {
+      "title": "فروش آپارتمان ۶۲ متری دو خواب",
+      "district_persian": "سلسبیل جنوبی",
+      "city_persian": "تهران",
+      "category_slug_persian": "فروش آپارتمان"
+    },
+    "bread_crumb": [{ "name": "املاک" }, { "name": "فروش مسکونی" }, { "name": "فروش آپارتمان" }]
+  },
+  "city": {
+    "city_id": "1",
+    "name": "تهران",
+    "parent_id": "904",
+    "second_slug": "tehran"
+  },
+  "category": "apartment-sell",
+  "contact": {
+    "contact_uuid": "sanitized-contact-uuid"
+  }
+}

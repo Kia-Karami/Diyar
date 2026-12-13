@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "location": {
+        "latitude": 35.6997,
+        "longitude": 51.338
+      },
+      "province": "تهران",
+      "city": "تهران",
+      "neighbourhood": "استاد معین",
+      "unMatchedTerm": ""
+    },
+    {
+      "location": {
+        "latitude": 35.7005,
+        "longitude": 51.3362
+      },
+      "province": "تهران",
+      "city": "تهران",
+      "neighbourhood": "استاد معین",
+      "unMatchedTerm": "خیابان آزادی"
+    }
+  ]
+}

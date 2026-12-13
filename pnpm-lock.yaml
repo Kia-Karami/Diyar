@@ -56,6 +56,60 @@ importers:
         specifier: ^3.24.0
         version: 3.25.76
 
+  packages/mcp-digikala:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-divar:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-kavenegar:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-neshan:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-torob:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-zarinpal:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
 packages:
 
   '@esbuild/aix-ppc64@0.21.5':

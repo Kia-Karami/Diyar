@@ -1,0 +1,119 @@
+{
+  "list_top_widgets": [
+    {
+      "widget_type": "POST_LIST_HEADLINE",
+      "data": {
+        "@type": "type.googleapis.com/widgets.PostListHeadline",
+        "text": "اجاره و رهن آپارتمان، خانه و سوییت در تهران"
+      }
+    }
+  ],
+  "list_widgets": [
+    {
+      "widget_type": "POST_ROW",
+      "data": {
+        "title": "آپارتمان ۸۰ متری دو خواب در ونک",
+        "action": {
+          "type": "VIEW_POST",
+          "payload": {
+            "token": "TESTA0001",
+            "web_info": {
+              "title": "آپارتمان ۸۰ متری دو خواب در ونک",
+              "district_persian": "ونک",
+              "city_persian": "تهران"
+            }
+          }
+        },
+        "middle_description_text": "اجاره: ۱۵,۰۰۰,۰۰۰ تومان",
+        "top_description_text": "ودیعه: ۱,۰۰۰,۰۰۰,۰۰۰ تومان",
+        "image_count": 6,
+        "token": "TESTA0001"
+      },
+      "action_log": {
+        "server_side_info": {
+          "info": {
+            "post_token": "TESTA0001",
+            "sort_date": "2026-12-13T10:00:00.000000Z"
+          }
+        }
+      }
+    },
+    {
+      "widget_type": "POST_ROW",
+      "data": {
+        "title": "آپارتمان ۱۲۰ متری سه خواب در سعادت‌آباد",
+        "action": {
+          "type": "VIEW_POST",
+          "payload": {
+            "token": "TESTA0002",
+            "web_info": {
+              "title": "آپارتمان ۱۲۰ متری سه خواب در سعادت‌آباد",
+              "district_persian": "سعادت‌آباد",
+              "city_persian": "تهران"
+            }
+          }
+        },
+        "middle_description_text": "رهن کامل",
+        "top_description_text": "ودیعه: ۵,۰۰۰,۰۰۰,۰۰۰ تومان",
+        "image_count": 10,
+        "token": "TESTA0002"
+      },
+      "action_log": {
+        "server_side_info": {
+          "info": {
+            "post_token": "TESTA0002",
+            "sort_date": "2026-12-13T09:30:00.000000Z"
+          }
+        }
+      }
+    },
+    {
+      "widget_type": "POST_ROW",
+      "data": {
+        "title": "آپارتمان ۵۵ متری یک خواب در پونک",
+        "action": {
+          "type": "VIEW_POST",
+          "payload": {
+            "token": "TESTA0003",
+            "web_info": {
+              "title": "آپارتمان ۵۵ متری یک خواب در پونک",
+              "district_persian": "پونک",
+              "city_persian": "تهران"
+            }
+          }
+        },
+        "middle_description_text": "اجاره: ۲۵,۰۰۰,۰۰۰ تومان",
+        "top_description_text": "ودیعه: ۵۰۰,۰۰۰,۰۰۰ تومان",
+        "image_count": 3,
+        "token": "TESTA0003"
+      },
+      "action_log": {
+        "server_side_info": {
+          "info": {
+            "post_token": "TESTA0003",
+            "sort_date": "2026-12-13T09:00:00.000000Z"
+          }
+        }
+      }
+    }
+  ],
+  "pagination": {
+    "has_next_page": true,
+    "data": {
+      "@type": "type.googleapis.com/post_list.PaginationData",
+      "last_post_date": "2026-12-13T09:00:00.000000Z",
+      "page": 1,
+      "layer_page": 1,
+      "search_uid": "sanitized-search-uid",
+      "cumulative_widgets_count": 3,
+      "viewed_tokens": "sanitized-viewed-tokens"
+    }
+  },
+  "search_bar": {
+    "location": {
+      "enabled": true,
+      "title": "موقعیت:",
+      "place_description": "تهران"
+    }
+  }
+}

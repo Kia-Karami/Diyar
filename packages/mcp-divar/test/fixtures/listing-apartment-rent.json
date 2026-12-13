@@ -1,0 +1,88 @@
+{
+  "sections": [
+    {
+      "section_name": "TITLE",
+      "widgets": [
+        {
+          "widget_type": "LEGEND_TITLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.LegendTitleRowData",
+            "title": "اجاره آپارتمان ۸۰ متری در ونک"
+          }
+        },
+        {
+          "widget_type": "EXPANDABLE_SECTION",
+          "data": {
+            "@type": "type.googleapis.com/widgets.ExpandableSectionData",
+            "title": "۳ هفته پیش در تهران، ونک"
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "DESCRIPTION",
+      "widgets": [
+        {
+          "widget_type": "DESCRIPTION_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.DescriptionRowData",
+            "text": "آپارتمان ۸۰ متری، دو خواب، طبقه سوم، آسانسور دارد.",
+            "is_primary": true
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "IMAGE",
+      "widgets": [
+        {
+          "widget_type": "IMAGE_CAROUSEL",
+          "data": {
+            "@type": "type.googleapis.com/widgets.ImageCarouselData",
+            "items": [
+              { "image": { "url": "https://example.invalid/rent-1.webp" } },
+              { "image": { "url": "https://example.invalid/rent-2.webp" } }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "section_name": "LIST_DATA",
+      "widgets": [
+        {
+          "widget_type": "RENT_SLIDER",
+          "data": {
+            "@type": "type.googleapis.com/widgets.RentSliderData",
+            "credit": { "value": "1000000000" },
+            "rent": { "value": "15000000" }
+          }
+        },
+        {
+          "widget_type": "UNEXPANDABLE_ROW",
+          "data": {
+            "@type": "type.googleapis.com/widgets.UnexpandableRowData",
+            "title": "طبقه",
+            "value": "۳ از ۵"
+          }
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "web_info": {
+      "title": "اجاره آپارتمان ۸۰ متری در ونک",
+      "district_persian": "ونک",
+      "city_persian": "تهران",
+      "category_slug_persian": "اجارهٔ آپارتمان"
+    },
+    "bread_crumb": [{ "name": "املاک" }, { "name": "اجارهٔ مسکونی" }, { "name": "اجارهٔ آپارتمان" }]
+  },
+  "city": {
+    "city_id": "1",
+    "name": "تهران",
+    "parent_id": "904",
+    "second_slug": "tehran"
+  },
+  "category": "apartment-rent"
+}

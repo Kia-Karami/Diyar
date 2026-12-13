@@ -1,0 +1,93 @@
+{
+  "status": 200,
+  "data": {
+    "products": [
+      {
+        "id": 20109389,
+        "title_fa": "گوشی موبایل سامسونگ مدل Galaxy A07 دو سیم کارت ظرفیت 64 گیگابایت و رم 4 گیگابایت",
+        "title_en": "Samsung Galaxy A07 Dual SIM Storage 64GB And 4GB RAM Mobile Phone",
+        "url": {
+          "uri": "/product/dkp-20109389/گوشی-موبایل-سامسونگ-مدل-galaxy-a07-دو-سیم-کارت-ظرفیت-64-گیگابایت-و-رم-4-گیگابایت"
+        },
+        "status": "out_of_stock",
+        "rating": {
+          "rate": 87.2693313410534,
+          "count": 2677
+        },
+        "default_variant": {
+          "status": "out_of_stock",
+          "price": {
+            "selling_price": 429412000,
+            "rrp_price": 429412000,
+            "discount_percent": null,
+            "is_promotion": false
+          },
+          "marketable_stock": 0
+        },
+        "images": {
+          "main": {
+            "url": [
+              "https://dkstatics-public.digikala.com/digikala-products/6e193ccbadf1dd14bc3f15df8050006e44c96846_1763385148.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90"
+            ]
+          }
+        }
+      },
+      {
+        "id": 20490714,
+        "title_fa": "گوشی موبایل سامسونگ مدل Galaxy A17 4G دو سیم کارت ظرفیت 128 گیگابایت و رم 6 گیگابایت - ویتنام",
+        "title_en": "Samsung Galaxy A17 4G Dual SIM 128GB Storage And 6GB Ram Mobile Phone - Vietnam",
+        "url": {
+          "uri": "/product/dkp-20490714/گوشی-موبایل-سامسونگ-مدل-galaxy-a17-4g-دو-سیم-کارت-ظرفیت-128-گیگابایت-و-رم-6-گیگابایت-ویتنام"
+        },
+        "status": "marketable",
+        "rating": {
+          "rate": 88.75471698113208,
+          "count": 1590
+        },
+        "default_variant": {
+          "status": "marketable",
+          "price": {
+            "selling_price": 746291000,
+            "rrp_price": 746291000,
+            "discount_percent": null,
+            "is_promotion": false
+          },
+          "marketable_stock": 2
+        },
+        "images": {
+          "main": {
+            "url": [
+              "https://dkstatics-public.digikala.com/digikala-products/68a4f680e47e209c5b090c5479004a3902342d07_1771839003.jpg?x-oss-process=image/resize,m_lfit,h_600,w_600/quality,q_90"
+            ]
+          }
+        }
+      }
+    ],
+    "pager": {
+      "current_page": 1,
+      "total_pages": 50,
+      "total_items": 998
+    },
+    "sort": {
+      "default": 22
+    },
+    "sort_options": [
+      {
+        "id": 22,
+        "title_fa": "مرتبط‌ترین"
+      },
+      {
+        "id": 1,
+        "title_fa": "جدیدترین"
+      },
+      {
+        "id": 20,
+        "title_fa": "ارزان‌ترین"
+      },
+      {
+        "id": 21,
+        "title_fa": "گران‌ترین"
+      }
+    ]
+  }
+}

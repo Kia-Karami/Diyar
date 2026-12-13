@@ -1,0 +1,109 @@
+{
+  "random_key": "60f90a56-f971-434b-a1de-fc602e629b53",
+  "name1": "گوشی سامسونگ (ویتنام) A55 5G | حافظه 256 رم 8 گیگابایت",
+  "name2": "Samsung Galaxy A55 5G (Vietnam) 256/8 GB",
+  "price": 140000000,
+  "price_text": "از ۱۴۰٫۰۰۰٫۰۰۰ تومان",
+  "min_price": 140000000,
+  "max_price": 152000000,
+  "availability": true,
+  "image_url": "https://image.torob.com/base/images/KQ/p0/KQp0j5DCQavr8V2q.webp",
+  "image_count": 3,
+  "web_client_absolute_url": "/p/60f90a56-f971-434b-a1de-fc602e629b53/example-a55-256/",
+  "breadcrumbs": [
+    { "cat_id": "0", "title": "ترب" },
+    { "cat_id": "105", "title": "موبایل" },
+    { "cat_id": "106", "title": "گوشی موبایل" }
+  ],
+  "key_specs": [
+    {
+      "header": "مشخصات کلی",
+      "items": [
+        { "key": "برند", "value": "سامسونگ" },
+        { "key": "مدل", "value": "Galaxy A55 5G" },
+        { "key": "رنگ", "value": ["آبی", "مشکی"] }
+      ]
+    }
+  ],
+  "structural_specs": {
+    "headers": [
+      {
+        "header": "حافظه",
+        "specs": {
+          "حافظه داخلی": "۲۵۶ گیگابایت",
+          "رم": "۸ گیگابایت"
+        }
+      }
+    ]
+  },
+  "products_info": {
+    "title": "فروشنده‌ها",
+    "result": [
+      {
+        "shop_name": "دیجی‌کالا",
+        "shop_name2": "تهران",
+        "shop_id": "12345",
+        "shop_score": 4.8,
+        "shop_votes_count": 1200,
+        "price": 140000000,
+        "price_text": "۱۴۰٫۰۰۰٫۰۰۰ تومان",
+        "price_text_striked": "۱۵۲٫۰۰۰٫۰۰۰ تومان",
+        "availability": true,
+        "is_price_unreliable": false,
+        "page_url": "https://api.torob.com/v4/product-page/redirect/?prk=example&btn=buy",
+        "is_adv": false,
+        "is_recommended": true,
+        "postage_fee": "هزینه ارسال رایگان",
+        "guarantee_info": { "status": "enabled" },
+        "last_price_change_date": "۲ روز پیش",
+        "more_info": { "free_shipping": true, "payment_on_delivery": true }
+      },
+      {
+        "shop_name": "فروشگاه نمونه",
+        "shop_name2": "اصفهان",
+        "shop_id": "99999",
+        "shop_score": 3.2,
+        "shop_votes_count": 40,
+        "price": 145000000,
+        "price_text": "۱۴۵٫۰۰۰٫۰۰۰ تومان",
+        "availability": true,
+        "is_price_unreliable": true,
+        "page_url": "https://api.torob.com/v4/product-page/redirect/?prk=example&btn=buy",
+        "is_adv": true,
+        "postage_fee": "هزینه ارسال ۷۰٫۰۰۰ تومان",
+        "guarantee_info": { "status": "disabled" },
+        "last_price_change_date": "۳ روز پیش",
+        "more_info": { "free_shipping": false }
+      },
+      {
+        "shop_name": "فروشگاه ناموجود",
+        "shop_name2": "شیراز",
+        "shop_id": "55555",
+        "price": 0,
+        "price_text": "ناموجود",
+        "availability": false,
+        "is_price_unreliable": false
+      }
+    ]
+  },
+  "products_in_store_info": {
+    "count": 1,
+    "is_visible": true,
+    "result": [
+      {
+        "shop_name": "فروشگاه حضوری نمونه",
+        "shop_id": "555",
+        "city": "تهران",
+        "address": "خیابان ولیعصر، پلاک ۱",
+        "note": "تست و تحویل در حضور مشتری",
+        "price": 150000000,
+        "price_text": "۱۵۰٫۰۰۰٫۰۰۰ تومان",
+        "is_open": true,
+        "hours_today": "تا ۰۹:۰۰ امروز",
+        "last_price_change_date": "۸ ماه و ۹ روز پیش",
+        "score": 5,
+        "url": "https://torob.com/shop/555/"
+      }
+    ]
+  }
+}

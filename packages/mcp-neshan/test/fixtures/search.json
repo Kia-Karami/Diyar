@@ -1,0 +1,44 @@
+{
+  "count": 3,
+  "items": [
+    {
+      "title": "میدان تجریش",
+      "address": "میدان تجریش",
+      "category": "place",
+      "type": "town_square",
+      "region": "تهران، استان تهران",
+      "neighbourhood": "",
+      "location": {
+        "x": 51.42885773612889,
+        "y": 35.80698735620152
+      },
+      "poiHash": "fixture-hash-1"
+    },
+    {
+      "title": "ایستگاه پلیس میدان تجریش",
+      "address": "ولیعصر، دربندی",
+      "category": "place",
+      "type": "police",
+      "region": "تهران، استان تهران",
+      "neighbourhood": "محله تجریش",
+      "location": {
+        "x": 51.42926825823118,
+        "y": 35.806566737765394
+      },
+      "poiHash": "fixture-hash-2"
+    },
+    {
+      "title": "بازار تجریش",
+      "address": "میدان تجریش",
+      "category": "place",
+      "type": "market",
+      "region": "تهران، استان تهران",
+      "neighbourhood": "تجریش",
+      "location": {
+        "x": 51.455,
+        "y": 35.85
+      },
+      "poiHash": "fixture-hash-3"
+    }
+  ]
+}

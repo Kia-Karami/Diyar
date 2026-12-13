@@ -1,0 +1,53 @@
+{
+  "list_top_widgets": [
+    {
+      "widget_type": "POST_LIST_HEADLINE",
+      "data": {
+        "@type": "type.googleapis.com/widgets.PostListHeadline",
+        "text": "اجاره و رهن آپارتمان، خانه و سوییت در تهران"
+      }
+    }
+  ],
+  "list_widgets": [
+    {
+      "widget_type": "POST_ROW",
+      "data": {
+        "title": "آپارتمان ۹۰ متری دو خواب در جنت‌آباد",
+        "action": {
+          "type": "VIEW_POST",
+          "payload": {
+            "token": "TESTB0001",
+            "web_info": {
+              "title": "آپارتمان ۹۰ متری دو خواب در جنت‌آباد",
+              "district_persian": "جنت‌آباد",
+              "city_persian": "تهران"
+            }
+          }
+        },
+        "middle_description_text": "اجاره: ۴۰,۰۰۰,۰۰۰ تومان",
+        "top_description_text": "ودیعه: ۲,۰۰۰,۰۰۰,۰۰۰ تومان",
+        "image_count": 8,
+        "token": "TESTB0001"
+      },
+      "action_log": {
+        "server_side_info": {
+          "info": {
+            "post_token": "TESTB0001",
+            "sort_date": "2026-12-13T08:00:00.000000Z"
+          }
+        }
+      }
+    }
+  ],
+  "pagination": {
+    "has_next_page": false,
+    "data": {
+      "@type": "type.googleapis.com/post_list.PaginationData",
+      "page": 2,
+      "layer_page": 2,
+      "search_uid": "sanitized-search-uid",
+      "cumulative_widgets_count": 4,
+      "viewed_tokens": "sanitized-viewed-tokens"
+    }
+  }
+}

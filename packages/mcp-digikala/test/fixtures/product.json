@@ -1,0 +1,99 @@
+{
+  "status": 200,
+  "data": {
+    "product": {
+      "id": 17986495,
+      "title_fa": "گوشی موبایل اپل مدل iPhone 16 CH دو سیم کارت ظرفیت 128 گیگابایت و رم 8 گیگابایت",
+      "title_en": "Apple iPhone 16 CH Dual SIM Storage 128GB And RAM 8GB Mobile Phone",
+      "url": {
+        "uri": "/product/dkp-17986495/گوشی-موبایل-اپل-مدل-iphone-16-ch-دو-سیم-کارت-ظرفیت-128-گیگابایت-و-رم-8-گیگابایت"
+      },
+      "status": "marketable",
+      "brand": {
+        "code": "apple",
+        "title_fa": "اپل",
+        "title_en": "Apple"
+      },
+      "category": {
+        "title_fa": "گوشی موبایل",
+        "title_en": "گوشی موبایل"
+      },
+      "rating": {
+        "rate": 91.16,
+        "count": 3146
+      },
+      "default_variant": {
+        "id": 92760943,
+        "status": "marketable",
+        "price": {
+          "selling_price": 3537100000,
+          "rrp_price": 3537100000,
+          "discount_percent": 0.0,
+          "is_promotion": false
+        }
+      },
+      "review": {
+        "attributes": [
+          {
+            "title": "ریجن",
+            "values": ["چین"]
+          },
+          {
+            "title": "فناوری صفحه‌ نمایش",
+            "values": ["LTPO Super Retina XDR OLED"]
+          },
+          {
+            "title": "نسخه سیستم عامل",
+            "values": ["iOS 18"]
+          }
+        ]
+      },
+      "specifications": [
+        {
+          "title": "مشخصات کلی",
+          "attributes": [
+            {
+              "title": "ریجن",
+              "values": ["چین "]
+            },
+            {
+              "title": "نوع گوشی موبایل",
+              "values": ["سیستم عامل iOS "]
+            },
+            {
+              "title": "دسته ‌بندی",
+              "values": ["پرچم‌دار "]
+            }
+          ]
+        },
+        {
+          "title": "صفحه نمایش",
+          "attributes": [
+            {
+              "title": "فناوری صفحه‌ نمایش",
+              "values": ["LTPO Super Retina XDR OLED "]
+            },
+            {
+              "title": "نرخ به‌روزرسانی تصویر",
+              "values": ["60 هرتز"]
+            },
+            {
+              "title": "روشنایی صفحه نمایش",
+              "values": ["2000 نیت"]
+            }
+          ]
+        }
+      ],
+      "meta": {
+        "share_url": "https://www.digikala.com/product/dkp-17986495/گوشی-موبایل-اپل-مدل-iphone-16-ch-دو-سیم-کارت-ظرفیت-128-گیگابایت-و-رم-8-گیگابایت"
+      },
+      "images": {
+        "main": {
+          "url": [
+            "https://dkstatics-public.digikala.com/digikala-products/5af568b4909435c6a215ad5e728e902db234b673_1736597759.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90"
+          ]
+        }
+      }
+    }
+  }
+}

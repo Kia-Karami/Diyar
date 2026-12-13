@@ -1,0 +1,68 @@
+{
+  "count": 1200,
+  "next": null,
+  "results": [
+    {
+      "random_key": "60f90a56-f971-434b-a1de-fc602e629b53",
+      "name1": "گوشی سامسونگ (ویتنام) A55 5G | حافظه 256 رم 8 گیگابایت",
+      "name2": "Samsung Galaxy A55 5G (Vietnam) 256/8 GB",
+      "price": 140000000,
+      "price_text": "از ۱۴۰٫۰۰۰٫۰۰۰ تومان",
+      "price_prefix": "cheapest",
+      "stock_status": "",
+      "shop_text": "در ۱۵ فروشگاه",
+      "image_url": "https://image.torob.com/base/images/KQ/p0/KQp0j5DCQavr8V2q.webp",
+      "image_count": 3,
+      "is_adv": false,
+      "has_variant": true,
+      "has_nearby_shop": false,
+      "card_type": "default",
+      "badges": [],
+      "web_client_absolute_url": "/p/60f90a56-f971-434b-a1de-fc602e629b53/example-a55-256/",
+      "more_info_url": "https://api.torob.com/v4/base-product/details/?prk=60f90a56-f971-434b-a1de-fc602e629b53&search_id=fixture-search-1"
+    },
+    {
+      "random_key": "30980a1d-927b-4944-b4ef-96bfd559b615",
+      "name1": "گوشی سامسونگ A37 5G | حافظه 256 رم 8 گیگابایت",
+      "name2": "Samsung Galaxy A37 5G 256/8 GB",
+      "price": 130300000,
+      "price_text": "از ۱۳۰٫۳۰۰٫۰۰۰ تومان",
+      "price_prefix": "cheapest",
+      "stock_status": "",
+      "shop_text": "در ۱۷۱ فروشگاه",
+      "image_url": "https://image.torob.com/base/images/pl/4k/pl4kdrGSzAYHJGek.webp",
+      "image_count": 1,
+      "is_adv": true,
+      "has_variant": true,
+      "has_nearby_shop": false,
+      "card_type": "default",
+      "badges": [],
+      "web_client_absolute_url": "/p/30980a1d-927b-4944-b4ef-96bfd559b615/example-a37/",
+      "more_info_url": "https://api.torob.com/v4/base-product/details/?prk=30980a1d-927b-4944-b4ef-96bfd559b615&search_id=fixture-search-1"
+    },
+    {
+      "random_key": "1d7ed0b7-afad-4a2a-89b3-feaede52d205",
+      "name1": "گوشی سامسونگ (استوک) A55 5G | حافظه 256 رم 8 گیگابایت",
+      "name2": "Samsung Galaxy A55 5G (Stock) 256/8 GB",
+      "price": 88000000,
+      "price_text": "از ۸۸٫۰۰۰٫۰۰۰ تومان",
+      "price_prefix": "cheapest",
+      "stock_status": "کارکرده",
+      "shop_text": "در ۶ فروشگاه",
+      "image_url": "https://image.torob.com/base/images/R9/-u/R9-u31b1bWKQHnU5.webp",
+      "image_count": 2,
+      "is_adv": false,
+      "has_variant": true,
+      "has_nearby_shop": false,
+      "card_type": "default",
+      "badges": [],
+      "web_client_absolute_url": "/p/1d7ed0b7-afad-4a2a-89b3-feaede52d205/example-a55-stock/",
+      "more_info_url": "https://api.torob.com/v4/base-product/details/?prk=1d7ed0b7-afad-4a2a-89b3-feaede52d205&search_id=fixture-search-1"
+    }
+  ],
+  "spellcheck": {
+    "is_spellchecked": false,
+    "initial_query": "گوشی سامسونگ A55",
+    "corrected_query": ""
+  }
+}
