@@ -11,6 +11,14 @@ From the repository root:
 node scripts/install.mjs --project /path/to/the/user/project
 ```
 
+If the repository is not cloned yet:
+
+```bash
+git clone https://github.com/Kia-Karami/Diyar
+cd Diyar
+node scripts/install.mjs --project /path/to/the/user/project
+```
+
 - Omit `--project` when the user opened this repository as their project.
 - Use `--client claude-code`, `--client claude-desktop`, or `--client cursor` to limit
   the install. The default is `all`.
