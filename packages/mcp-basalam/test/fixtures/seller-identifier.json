@@ -1,0 +1,50 @@
+{
+  "_fixture": {
+    "source": "GET https://services.basalam.com/web/v1/echo-core/vendors?identifiers=example-shop",
+    "retrieved_at": "2026-12-13T14:54:00Z",
+    "note": "Sanitized live response: user, owner, telegram, and social fields removed; logo and cover URLs replaced with examples."
+  },
+  "backend_http_status_code": 200,
+  "data": [
+    {
+      "id": 1761655,
+      "identifier": "example-shop",
+      "title": "فروشگاه نمونه",
+      "description": "فروشنده نمونه برای تست.",
+      "summary": "فروشگاه نمونه",
+      "city": {
+        "name": "ارومیه",
+        "province": {
+          "name": "آذربایجان غربی",
+          "value": 4
+        },
+        "value": 1784
+      },
+      "status": {
+        "name": "فعال",
+        "value": 2987
+      },
+      "is_active": true,
+      "product_count": 24,
+      "wholesale_product_count": 0,
+      "score": 4.8,
+      "logo": "https://statics.basalam.com/public-000/example/logo.webp",
+      "covers": ["https://statics.basalam.com/public-000/example/cover.webp"],
+      "created_at": "2026-11-25T01:59:14+03:30",
+      "last_activity": "2026-12-13T10:33:01+03:30",
+      "instagram": "example",
+      "telegram_id": "example",
+      "user": {
+        "id": 26627943,
+        "hash_id": "exampleHash",
+        "gender": {
+          "name": "مرد"
+        },
+        "bio": "اطلاعات شخصی نمونه"
+      }
+    }
+  ],
+  "next_cursor": null,
+  "per_page": 10,
+  "result_count": 1
+}

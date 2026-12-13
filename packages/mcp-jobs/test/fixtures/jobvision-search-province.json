@@ -1,0 +1,47 @@
+{
+  "isSuccess": true,
+  "data": {
+    "currentPage": 1,
+    "pageSize": 10,
+    "jobPostCount": 1,
+    "jobPosts": [
+      {
+        "id": 1002,
+        "title": "حسابدار",
+        "properties": {
+          "isInternship": false,
+          "isRemote": false,
+          "isUrgent": false
+        },
+        "company": {
+          "id": 502,
+          "nameFa": "فروشگاه نمونه",
+          "nameEn": "Sample Store",
+          "pageUrl": "/companies/502/sample-store"
+        },
+        "location": {
+          "country": { "id": 1, "titleFa": "ایران", "titleEn": "Iran" },
+          "province": {
+            "id": 21,
+            "titleFa": "خراسان رضوی",
+            "titleEn": "Khorasan Razavi",
+            "urlTitle": "all-cities-of-khorasan-razavi"
+          },
+          "city": {
+            "id": 439,
+            "titleFa": "مشهد",
+            "titleEn": "Mashhad",
+            "urlTitle": "mashhad"
+          },
+          "region": null
+        },
+        "jobCategories": [{ "id": 12, "titleFa": "مالی و حسابداری", "titleEn": "Finance" }],
+        "workType": { "id": 120, "titleFa": "تمام وقت", "titleEn": "Full Time" },
+        "seniorityLevel": { "id": 170, "titleFa": "کارشناس", "titleEn": "Specialist" },
+        "salary": null,
+        "activationTime": { "date": "2026-12-10T09:14:07Z" },
+        "expireTime": { "date": "2027-01-10T09:14:07Z" }
+      }
+    ]
+  }
+}

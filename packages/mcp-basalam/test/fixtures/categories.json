@@ -1,0 +1,83 @@
+{
+  "_fixture": {
+    "source": "GET https://services.basalam.com/web/v1/navigation/navigation/tree",
+    "retrieved_at": "2026-12-13T14:55:00Z",
+    "note": "Sanitized live response: two top-level categories kept with a representative subtree, image URLs replaced with examples."
+  },
+  "backend_http_status_code": 200,
+  "data": [
+    {
+      "id": 11,
+      "title": "خانه و آشپزخانه",
+      "slug": "home",
+      "level": 1,
+      "parent_id": 0,
+      "rank": 1,
+      "image_url": "https://statics.basalam.com/public-000/example/home.png",
+      "children": [
+        {
+          "id": 53,
+          "title": "دکوراسیون",
+          "slug": "decor",
+          "level": 2,
+          "parent_id": 11,
+          "rank": 1,
+          "image_url": "https://statics.basalam.com/public-000/example/decor.png",
+          "children": [
+            {
+              "id": 176,
+              "title": "آینه دکوراتیو",
+              "slug": "mirror",
+              "level": 3,
+              "parent_id": 53,
+              "rank": 1,
+              "image_url": "https://statics.basalam.com/public-000/example/mirror.png",
+              "children": []
+            },
+            {
+              "id": 177,
+              "title": "تابلو و پوستر",
+              "slug": "poster",
+              "level": 3,
+              "parent_id": 53,
+              "rank": 2,
+              "image_url": "https://statics.basalam.com/public-000/example/poster.png",
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 54,
+          "title": "سرویس آشپزخانه",
+          "slug": "kitchenware",
+          "level": 2,
+          "parent_id": 11,
+          "rank": 2,
+          "image_url": "https://statics.basalam.com/public-000/example/kitchen.png",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "لوازم خانگی برقی",
+      "slug": "appliances",
+      "level": 1,
+      "parent_id": 0,
+      "rank": 2,
+      "image_url": "https://statics.basalam.com/public-000/example/appliances.png",
+      "children": [
+        {
+          "id": 1100,
+          "title": "چای‌ساز و کتری برقی",
+          "slug": "tea-maker",
+          "level": 2,
+          "parent_id": 2,
+          "rank": 1,
+          "image_url": "https://statics.basalam.com/public-000/example/tea.png",
+          "children": []
+        }
+      ]
+    }
+  ]
+}

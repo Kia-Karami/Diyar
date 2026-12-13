@@ -1,0 +1,32 @@
+{
+  "data": [
+    {
+      "id": "33333333-3333-4333-8333-333333333333",
+      "type": "a",
+      "name": "www",
+      "value": [{ "ip": "192.0.2.10" }],
+      "ttl": 3600,
+      "cloud": true,
+      "upstream_https": "default",
+      "is_protected": false,
+      "created_at": "2025-01-01T00:00:00Z",
+      "updated_at": "2025-01-01T00:00:00Z"
+    },
+    {
+      "id": "44444444-4444-4444-8444-444444444444",
+      "type": "txt",
+      "name": "_acme-challenge",
+      "value": { "text": "sanitized-test-token" },
+      "ttl": 120,
+      "cloud": false,
+      "is_protected": false
+    }
+  ],
+  "links": {},
+  "meta": {
+    "current_page": 1,
+    "last_page": 1,
+    "per_page": 25,
+    "total": 2
+  }
+}

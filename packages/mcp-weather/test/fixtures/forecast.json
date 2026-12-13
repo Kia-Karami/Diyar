@@ -1,0 +1,85 @@
+{
+  "latitude": 35.667652,
+  "longitude": 51.403595,
+  "generationtime_ms": 158.08677673339844,
+  "utc_offset_seconds": 12600,
+  "timezone": "Asia/Tehran",
+  "timezone_abbreviation": "GMT+3:30",
+  "elevation": 1173.0,
+  "current_units": {
+    "time": "iso8601",
+    "interval": "seconds",
+    "temperature_2m": "°C",
+    "relative_humidity_2m": "%",
+    "apparent_temperature": "°C",
+    "is_day": "",
+    "precipitation": "mm",
+    "weather_code": "wmo code",
+    "wind_speed_10m": "km/h",
+    "wind_direction_10m": "°"
+  },
+  "current": {
+    "time": "2026-12-13T18:15",
+    "interval": 900,
+    "temperature_2m": 6.7,
+    "relative_humidity_2m": 43,
+    "apparent_temperature": 3.6,
+    "is_day": 0,
+    "precipitation": 0.0,
+    "weather_code": 2,
+    "wind_speed_10m": 2.8,
+    "wind_direction_10m": 50
+  },
+  "daily_units": {
+    "time": "iso8601",
+    "weather_code": "wmo code",
+    "temperature_2m_max": "°C",
+    "temperature_2m_min": "°C",
+    "apparent_temperature_max": "°C",
+    "apparent_temperature_min": "°C",
+    "sunrise": "iso8601",
+    "sunset": "iso8601",
+    "precipitation_sum": "mm",
+    "precipitation_probability_max": "%",
+    "wind_speed_10m_max": "km/h",
+    "wind_gusts_10m_max": "km/h"
+  },
+  "daily": {
+    "time": [
+      "2026-12-13",
+      "2026-12-14",
+      "2026-12-15",
+      "2026-12-16",
+      "2026-12-17",
+      "2026-12-18",
+      "2026-12-19"
+    ],
+    "weather_code": [3, 3, 3, 61, 80, 80, 3],
+    "temperature_2m_max": [9.6, 10.7, 11.0, 10.4, 7.4, 8.5, 6.3],
+    "temperature_2m_min": [0.6, 3.3, 1.8, 0.6, 1.4, -0.0, -0.0],
+    "apparent_temperature_max": [6.0, 7.1, 8.3, 6.6, 4.7, 4.8, 1.9],
+    "apparent_temperature_min": [-3.0, -0.0, -1.3, -2.5, -0.5, -2.6, -2.9],
+    "sunrise": [
+      "2026-12-13T07:05",
+      "2026-12-14T07:05",
+      "2026-12-15T07:06",
+      "2026-12-16T07:07",
+      "2026-12-17T07:07",
+      "2026-12-18T07:08",
+      "2026-12-19T07:08"
+    ],
+    "sunset": [
+      "2026-12-13T16:51",
+      "2026-12-14T16:51",
+      "2026-12-15T16:52",
+      "2026-12-16T16:52",
+      "2026-12-17T16:52",
+      "2026-12-18T16:53",
+      "2026-12-19T16:53"
+    ],
+    "precipitation_sum": [0.0, 0.0, 0.0, 0.2, 4.0, 0.6, 0.0],
+    "precipitation_probability_max": [3, 20, 10, 15, 90, 45, 15],
+    "wind_speed_10m_max": [6.4, 7.1, 6.1, 8.6, 5.8, 11.6, 11.4],
+    "wind_gusts_10m_max": [17.3, 20.2, 17.3, 22.3, 15.8, 26.6, 27.0]
+  }
+}

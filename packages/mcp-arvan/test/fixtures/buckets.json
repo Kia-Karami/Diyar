@@ -1,0 +1,26 @@
+{
+  "message": "Operation completed successfully",
+  "data": [
+    {
+      "name": "assets",
+      "region": "ir-central1",
+      "regionType": "STANDARD",
+      "ownerName": "Diyar",
+      "isShared": false,
+      "multiZoneStatus": "ACTIVE",
+      "createDate": "2025-01-01T00:00:00Z",
+      "shareDate": null
+    },
+    {
+      "name": "shared-media",
+      "region": "ir-northwest1",
+      "regionType": "HI_OPS",
+      "ownerName": "Partner",
+      "isShared": true,
+      "isDeleting": true,
+      "multiZoneStatus": "INACTIVE",
+      "createDate": null,
+      "shareDate": "2025-02-01T00:00:00Z"
+    }
+  ]
+}

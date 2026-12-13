@@ -245,9 +245,21 @@
     "path": "packages/mcp-sheypoor",
     "command": "node",
     "args": ["packages/mcp-sheypoor/dist/index.js"],
-    "env": [],
-    "kind": "read",
-    "risk": "medium",
+    "env": [
+      {
+        "name": "SHEYPOOR_BACKEND",
+        "required": false,
+        "description": "mock (default) or real. Real posting needs a signed-in account.",
+        "default": "mock"
+      },
+      {
+        "name": "SHEYPOOR_MCP_HOME",
+        "required": false,
+        "description": "Session directory; default ~/.diyar/sheypoor."
+      }
+    ],
+    "kind": "mixed",
+    "risk": "high",
     "status": "ready",
     "docs": "packages/mcp-sheypoor/README.md"
   },
@@ -314,6 +326,303 @@
     "risk": "low",
     "status": "ready",
     "docs": "packages/mcp-wikipedia/README.md"
+  },
+  {
+    "name": "diyar-liara",
+    "title": "Liara PaaS",
+    "package": "@diyar/mcp-liara",
+    "path": "packages/mcp-liara",
+    "command": "node",
+    "args": ["packages/mcp-liara/dist/index.js"],
+    "env": [
+      {
+        "name": "LIARA_TOKEN",
+        "required": true,
+        "description": "Liara API token from the Liara console."
+      },
+      {
+        "name": "LIARA_TEAM_ID",
+        "required": false,
+        "description": "Default Liara team id."
+      }
+    ],
+    "kind": "action",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-liara/README.md"
+  },
+  {
+    "name": "diyar-arvan",
+    "title": "ArvanCloud",
+    "package": "@diyar/mcp-arvan",
+    "path": "packages/mcp-arvan",
+    "command": "node",
+    "args": ["packages/mcp-arvan/dist/index.js"],
+    "env": [
+      {
+        "name": "ARVAN_API_KEY",
+        "required": true,
+        "description": "ArvanCloud Machine User API key."
+      }
+    ],
+    "kind": "action",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-arvan/README.md"
+  },
+  {
+    "name": "diyar-melipayamak",
+    "title": "Melipayamak SMS",
+    "package": "@diyar/mcp-melipayamak",
+    "path": "packages/mcp-melipayamak",
+    "command": "node",
+    "args": ["packages/mcp-melipayamak/dist/index.js"],
+    "env": [
+      {
+        "name": "MELIPAYAMAK_API_KEY",
+        "required": true,
+        "description": "Melipayamak Console API key."
+      },
+      {
+        "name": "MELIPAYAMAK_SENDER",
+        "required": false,
+        "description": "Default sender line."
+      }
+    ],
+    "kind": "action",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-melipayamak/README.md"
+  },
+  {
+    "name": "diyar-hesabfa",
+    "title": "Hesabfa Accounting",
+    "package": "@diyar/mcp-hesabfa",
+    "path": "packages/mcp-hesabfa",
+    "command": "node",
+    "args": ["packages/mcp-hesabfa/dist/index.js"],
+    "env": [
+      {
+        "name": "HESABFA_API_KEY",
+        "required": true,
+        "description": "Hesabfa API key."
+      },
+      {
+        "name": "HESABFA_LOGIN",
+        "required": false,
+        "description": "Hesabfa login (email or mobile)."
+      },
+      {
+        "name": "HESABFA_PASSWORD",
+        "required": false,
+        "description": "Hesabfa password."
+      },
+      {
+        "name": "HESABFA_LOGIN_TOKEN",
+        "required": false,
+        "description": "Alternative to login and password."
+      }
+    ],
+    "kind": "action",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-hesabfa/README.md"
+  },
+  {
+    "name": "diyar-push",
+    "title": "Pushe and Chabok Push",
+    "package": "@diyar/mcp-push",
+    "path": "packages/mcp-push",
+    "command": "node",
+    "args": ["packages/mcp-push/dist/index.js"],
+    "env": [
+      {
+        "name": "PUSHE_TOKEN",
+        "required": false,
+        "description": "Pushe API token."
+      },
+      {
+        "name": "PUSHE_APP_ID",
+        "required": false,
+        "description": "Pushe app id."
+      },
+      {
+        "name": "CHABOK_TOKEN",
+        "required": false,
+        "description": "Chabok access token."
+      },
+      {
+        "name": "CHABOK_APP_ID",
+        "required": false,
+        "description": "Chabok app id."
+      }
+    ],
+    "kind": "action",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-push/README.md"
+  },
+  {
+    "name": "diyar-telegram",
+    "title": "Telegram Bot",
+    "package": "@diyar/mcp-telegram",
+    "path": "packages/mcp-telegram",
+    "command": "node",
+    "args": ["packages/mcp-telegram/dist/index.js"],
+    "env": [
+      {
+        "name": "TELEGRAM_BOT_TOKEN",
+        "required": true,
+        "description": "Telegram bot token from BotFather."
+      }
+    ],
+    "kind": "action",
+    "risk": "low",
+    "status": "ready",
+    "docs": "packages/mcp-telegram/README.md"
+  },
+  {
+    "name": "diyar-bale",
+    "title": "Bale Bot",
+    "package": "@diyar/mcp-bale",
+    "path": "packages/mcp-bale",
+    "command": "node",
+    "args": ["packages/mcp-bale/dist/index.js"],
+    "env": [
+      {
+        "name": "BALE_BOT_TOKEN",
+        "required": true,
+        "description": "Bale bot token."
+      }
+    ],
+    "kind": "action",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-bale/README.md"
+  },
+  {
+    "name": "diyar-rubika-eitaa",
+    "title": "Rubika and Eitaa Bots",
+    "package": "@diyar/mcp-rubika-eitaa",
+    "path": "packages/mcp-rubika-eitaa",
+    "command": "node",
+    "args": ["packages/mcp-rubika-eitaa/dist/index.js"],
+    "env": [
+      {
+        "name": "RUBIKA_BOT_TOKEN",
+        "required": false,
+        "description": "Rubika bot token."
+      },
+      {
+        "name": "EITAA_BOT_TOKEN",
+        "required": false,
+        "description": "Eitaa bot token."
+      }
+    ],
+    "kind": "action",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-rubika-eitaa/README.md"
+  },
+  {
+    "name": "diyar-jobs",
+    "title": "Jobvision and Jobinja",
+    "package": "@diyar/mcp-jobs",
+    "path": "packages/mcp-jobs",
+    "command": "node",
+    "args": ["packages/mcp-jobs/dist/index.js"],
+    "env": [],
+    "kind": "read",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-jobs/README.md"
+  },
+  {
+    "name": "diyar-weather",
+    "title": "Weather for Iranian Cities",
+    "package": "@diyar/mcp-weather",
+    "path": "packages/mcp-weather",
+    "command": "node",
+    "args": ["packages/mcp-weather/dist/index.js"],
+    "env": [],
+    "kind": "read",
+    "risk": "low",
+    "status": "ready",
+    "docs": "packages/mcp-weather/README.md"
+  },
+  {
+    "name": "diyar-basalam",
+    "title": "Basalam Marketplace",
+    "package": "@diyar/mcp-basalam",
+    "path": "packages/mcp-basalam",
+    "command": "node",
+    "args": ["packages/mcp-basalam/dist/index.js"],
+    "env": [
+      {
+        "name": "BASALAM_API_BASE",
+        "required": false,
+        "description": "Optional development or proxy override."
+      }
+    ],
+    "kind": "read",
+    "risk": "medium",
+    "status": "ready",
+    "docs": "packages/mcp-basalam/README.md"
+  },
+  {
+    "name": "diyar-snappfood",
+    "title": "Snappfood",
+    "package": "@diyar/mcp-snappfood",
+    "path": "packages/mcp-snappfood",
+    "command": "node",
+    "args": ["packages/mcp-snappfood/dist/index.js"],
+    "env": [
+      {
+        "name": "SNAPPFOOD_BACKEND",
+        "required": false,
+        "description": "mock (default) or real.",
+        "default": "mock"
+      },
+      {
+        "name": "SNAPPFOOD_MCP_HOME",
+        "required": false,
+        "description": "Session directory; default ~/.diyar/snappfood."
+      }
+    ],
+    "kind": "action",
+    "risk": "high",
+    "status": "ready",
+    "docs": "packages/mcp-snappfood/README.md"
+  },
+  {
+    "name": "diyar-okala",
+    "title": "Okala Grocery",
+    "package": "@diyar/mcp-okala",
+    "path": "packages/mcp-okala",
+    "command": "node",
+    "args": ["packages/mcp-okala/dist/index.js"],
+    "env": [
+      {
+        "name": "OKALA_BACKEND",
+        "required": false,
+        "description": "mock (default) or real.",
+        "default": "mock"
+      },
+      {
+        "name": "OKALA_STORE_ID",
+        "required": false,
+        "description": "Store id for real search and cart."
+      },
+      {
+        "name": "OKALA_MCP_HOME",
+        "required": false,
+        "description": "Session directory; default ~/.diyar/okala."
+      }
+    ],
+    "kind": "action",
+    "risk": "high",
+    "status": "ready",
+    "docs": "packages/mcp-okala/README.md"
   },
   {
     "name": "snapp",

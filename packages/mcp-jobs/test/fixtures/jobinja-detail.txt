@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fa">
+  <head>
+    <meta charset="utf-8" />
+    <title>توسعه‌دهنده بک‌اند</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "JobPosting",
+        "title": "توسعه‌دهنده بک‌اند",
+        "employmentType": "FULL_TIME",
+        "datePosted": "2026-12-10",
+        "jobLocationType": "TELECOMMUTE",
+        "identifier": { "@type": "PropertyValue", "value": "1140617" },
+        "baseSalary": {
+          "@type": "MonetaryAmount",
+          "currency": "IRT",
+          "value": 40000000,
+          "unitText": "MONTH"
+        },
+        "hiringOrganization": {
+          "@type": "Organization",
+          "name": "شرکت نمونه",
+          "sameAs": "https://jobinja.ir/companies/sample-co/jobs",
+          "logo": "https://example.com/logo.png",
+          "description": "شرکت نمونه یک شرکت نرم‌افزاری است."
+        },
+        "applicantLocationRequirements": {
+          "@type": "Country",
+          "name": "IR"
+        },
+        "jobLocation": {
+          "@type": "place",
+          "address": {
+            "@type": "PostalAddress",
+            "addressCountry": { "@type": "Country", "name": "IR" }
+          }
+        },
+        "description": "<div dir=\"rtl\"><p>Design and build backend services.</p><ul><li>Node.js</li><li>PostgreSQL</li></ul></div>"
+      }
+    </script>
+  </head>
+  <body>
+    <main>
+      <h1>توسعه‌دهنده بک‌اند</h1>
+    </main>
+  </body>
+</html>

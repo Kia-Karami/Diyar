@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="fa">
+  <head>
+    <meta charset="utf-8" />
+    <title>Search results</title>
+  </head>
+  <body>
+    <ul class="o-listView__list c-jobListView__list">
+      <li class="o-listView__item c-jobListView__item">
+        <h2 class="o-listView__itemTitle c-jobListView__title">
+          <a
+            class="c-jobListView__titleLink"
+            target="_blank"
+            href="https://jobinja.ir/companies/sample-co/jobs/tyTA/backend-developer?_ref=16"
+            >توسعه‌دهنده بک‌اند</a
+          >
+          <span class="c-jobListView__passedDays">(۲ روز پیش)</span>
+        </h2>
+        <ul class="o-listView__itemComplementInfo c-jobListView__meta">
+          <li class="c-jobListView__metaItem">
+            <i class="c-jobListView__metaItemIcon c-icon--construction"></i>
+            <span>شرکت نمونه</span>
+          </li>
+          <li class="c-jobListView__metaItem">
+            <i class="c-jobListView__metaItemIcon c-icon--place"></i>
+            <span>تهران، تهران</span>
+          </li>
+          <li class="c-jobListView__metaItem">
+            <i class="c-jobListView__metaItemIcon c-icon--resume"></i>
+            <span>قرارداد تمام‌وقت</span>
+          </li>
+        </ul>
+      </li>
+      <li class="o-listView__item c-jobListView__item">
+        <h2 class="o-listView__itemTitle c-jobListView__title">
+          <a
+            class="c-jobListView__titleLink"
+            target="_blank"
+            href="https://jobinja.ir/companies/sample-store/jobs/tyMN/accountant"
+            >حسابدار</a
+          >
+          <span class="c-jobListView__passedDays">(۵ روز پیش)</span>
+        </h2>
+        <ul class="o-listView__itemComplementInfo c-jobListView__meta">
+          <li class="c-jobListView__metaItem">
+            <i class="c-jobListView__metaItemIcon c-icon--construction"></i>
+            <span>فروشگاه نمونه</span>
+          </li>
+          <li class="c-jobListView__metaItem">
+            <i class="c-jobListView__metaItemIcon c-icon--place"></i>
+            <span>خراسان رضوی، مشهد</span>
+          </li>
+          <li class="c-jobListView__metaItem">
+            <i class="c-jobListView__metaItemIcon c-icon--resume"></i>
+            <span>قرارداد پاره‌وقت</span>
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </body>
+</html>

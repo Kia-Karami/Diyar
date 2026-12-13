@@ -74,7 +74,34 @@ importers:
         specifier: ^3.24.0
         version: 3.25.76
 
+  packages/mcp-arvan:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-bale:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
   packages/mcp-bama:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-basalam:
     dependencies:
       '@modelcontextprotocol/sdk':
         specifier: ^1.0.0
@@ -128,7 +155,43 @@ importers:
         specifier: ^3.24.0
         version: 3.25.76
 
+  packages/mcp-hesabfa:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-jobs:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
   packages/mcp-kavenegar:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-liara:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-melipayamak:
     dependencies:
       '@modelcontextprotocol/sdk':
         specifier: ^1.0.0
@@ -146,11 +209,56 @@ importers:
         specifier: ^3.24.0
         version: 3.25.76
 
+  packages/mcp-okala:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      playwright-core:
+        specifier: ^1.64.1
+        version: 1.66.0
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-push:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-rubika-eitaa:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
   packages/mcp-sheypoor:
     dependencies:
       '@modelcontextprotocol/sdk':
         specifier: ^1.0.0
         version: 1.32.2(zod@3.25.76)
+      playwright-core:
+        specifier: ^1.64.1
+        version: 1.66.0
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-snappfood:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      playwright-core:
+        specifier: ^1.64.1
+        version: 1.66.0
       zod:
         specifier: ^3.24.0
         version: 3.25.76
@@ -163,6 +271,15 @@ importers:
       playwright-core:
         specifier: ^1.64.1
         version: 1.66.0
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-telegram:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
       zod:
         specifier: ^3.24.0
         version: 3.25.76
@@ -186,6 +303,15 @@ importers:
         version: 3.25.76
 
   packages/mcp-tsetmc:
+    dependencies:
+      '@modelcontextprotocol/sdk':
+        specifier: ^1.0.0
+        version: 1.32.2(zod@3.25.76)
+      zod:
+        specifier: ^3.24.0
+        version: 3.25.76
+
+  packages/mcp-weather:
     dependencies:
       '@modelcontextprotocol/sdk':
         specifier: ^1.0.0

@@ -1,6 +1,15 @@
 import type { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
 import {
+  createListing as createListingAction,
+  listMyListings as listMyListingsAction,
+  login as loginAction,
+  loginStatus as loginStatusAction,
+  logout as logoutAction,
+  previewListing as previewListingAction,
+  type PreviewListingInput,
+} from "./actions.js";
+import {
   SheypoorError,
   getListing,
   listCategories,
@@ -61,6 +70,59 @@ export function handleListCategories(): ToolResult {
 
 export function handleListCities(): ToolResult {
   return ok(listCities());
+}
+
+export async function handleSheypoorLogin(waitSeconds?: number): Promise<ToolResult> {
+  try {
+    return ok(await loginAction({ wait_seconds: waitSeconds }));
+  } catch (error: unknown) {
+    return fail(error);
+  }
+}
+
+export async function handleSheypoorLoginStatus(): Promise<ToolResult> {
+  try {
+    return ok(await loginStatusAction());
+  } catch (error: unknown) {
+    return fail(error);
+  }
+}
+
+export async function handleSheypoorLogout(): Promise<ToolResult> {
+  try {
+    return ok(await logoutAction());
+  } catch (error: unknown) {
+    return fail(error);
+  }
+}
+
+export async function handleSheypoorPreviewListing(
+  input: PreviewListingInput,
+): Promise<ToolResult> {
+  try {
+    return ok(await previewListingAction(input));
+  } catch (error: unknown) {
+    return fail(error);
+  }
+}
+
+export async function handleSheypoorCreateListing(input: {
+  preview_token: string;
+  confirm: boolean;
+}): Promise<ToolResult> {
+  try {
+    return ok(await createListingAction(input));
+  } catch (error: unknown) {
+    return fail(error);
+  }
+}
+
+export async function handleSheypoorListMyListings(limit?: number): Promise<ToolResult> {
+  try {
+    return ok(await listMyListingsAction({ limit }));
+  } catch (error: unknown) {
+    return fail(error);
+  }
 }
 
 export function registerTools(server: McpServer): void {
@@ -161,5 +223,133 @@ export function registerTools(server: McpServer): void {
       inputSchema: {},
     },
     () => handleListCities(),
+  );
+
+  // -------------------------------------------------------------------------
+  // Account actions. Default backend is mock; real is opt-in.
+  // -------------------------------------------------------------------------
+
+  server.registerTool(
+    "sheypoor_login",
+    {
+      title: "Sign in to Sheypoor",
+      description:
+        "Sign in to Sheypoor for the action tools. With SHEYPOOR_BACKEND=real this opens https://www.sheypoor.com/session in a browser window on the user's computer; the user signs in there themselves (phone number, SMS code and any captcha). This server never asks for, sees or relays those values. It waits up to wait_seconds, then returns; if still waiting, ask the user to finish in the window and call sheypoor_login_status. On the default mock backend it only activates a simulated session and opens no browser. Side effect (real): saves Sheypoor session cookies on this computer. Persian example: «به شیپور وارد شو».",
+      inputSchema: {
+        wait_seconds: z
+          .number()
+          .int()
+          .min(5)
+          .max(300)
+          .default(60)
+          .describe("How long to wait for the user to finish signing in. Default 60 seconds."),
+      },
+      annotations: { openWorldHint: true },
+    },
+    async (input) => handleSheypoorLogin(input.wait_seconds ?? 60),
+  );
+
+  server.registerTool(
+    "sheypoor_login_status",
+    {
+      title: "Sheypoor sign-in status",
+      description:
+        "Report whether a Sheypoor session is available: logged_in, a masked account id/phone when available, the session's saved/expiry times, and whether a browser sign-in window is still waiting. Never returns tokens or a full phone number. Read-only. Persian example: «وضعیت ورود به شیپور را بگو».",
+      inputSchema: {},
+      annotations: { readOnlyHint: true },
+    },
+    () => handleSheypoorLoginStatus(),
+  );
+
+  server.registerTool(
+    "sheypoor_logout",
+    {
+      title: "Sign out of Sheypoor",
+      description:
+        "Sign out of Sheypoor. With SHEYPOOR_BACKEND=real this deletes the saved session tokens at ~/.diyar/sheypoor/auth.json and the Sheypoor browser profile; the user will need to sign in again. On the default mock backend it clears only the simulated session. Side effect: irreversible for the saved session. Persian example: «از شیپور خارج شو».",
+      inputSchema: {},
+      annotations: { destructiveHint: true },
+    },
+    () => handleSheypoorLogout(),
+  );
+
+  server.registerTool(
+    "sheypoor_preview_listing",
+    {
+      title: "Preview a new Sheypoor listing",
+      description:
+        "Validate and normalize a listing and return a preview plus a preview_token valid for 5 minutes. Nothing is posted. Omit price to make the listing negotiable (توافقی). category accepts a maintained slug, an English subcategory slug, or a numeric Sheypoor category id; city accepts a supported slug or Persian name. Show the user the preview, warnings and consequence, then call sheypoor_create_listing only if they explicitly approve. Default SHEYPOOR_BACKEND=mock: the preview is simulated and nothing is posted. With SHEYPOOR_BACKEND=real the eventual post uses your own session and is experimental. Listing text is sent as entered. Persian example: «این آگهی را برای ثبت آماده کن: آپارتمان ۸۰ متری در ونک، ۱۲ میلیارد تومان».",
+      inputSchema: {
+        title: z.string().min(1).max(80).describe("Listing title, at most 80 characters."),
+        description: z
+          .string()
+          .min(1)
+          .max(4_000)
+          .describe("Listing description. Contact details may be rejected by Sheypoor."),
+        category: z
+          .string()
+          .min(1)
+          .describe(
+            "Category slug or numeric id, e.g. real-estate, vehicles, houses-apartments-for-sale, 43603. Call sheypoor_list_categories for top-level values.",
+          ),
+        city: z.string().min(1).describe("City slug or Persian name, e.g. tehran, تهران, مشهد."),
+        price: z
+          .number()
+          .int()
+          .nonnegative()
+          .optional()
+          .describe("Asking price in Toman. Omit for a negotiable (توافقی) listing."),
+      },
+    },
+    async (input) =>
+      handleSheypoorPreviewListing({
+        title: input.title,
+        description: input.description,
+        category: input.category,
+        city: input.city,
+        price: input.price,
+      }),
+  );
+
+  server.registerTool(
+    "sheypoor_create_listing",
+    {
+      title: "Post a Sheypoor listing",
+      description:
+        "Post the exact listing from sheypoor_preview_listing. Requires that preview_token and confirm: true; the token is single-use and expires after 5 minutes. Rejects unknown, expired, already-used or wrong-backend tokens. Posts at most once and never retries a network error or 5xx: the listing may already exist, so check sheypoor_list_my_listings before trying again. Default SHEYPOOR_BACKEND=mock simulates the post and creates nothing. SHEYPOOR_BACKEND=real is experimental and not live-verified. Persian example after the user approves: «بله، آگهی را ثبت کن».",
+      inputSchema: {
+        preview_token: z
+          .string()
+          .min(1)
+          .describe("The preview_token returned by sheypoor_preview_listing. Valid for 5 minutes."),
+        confirm: z
+          .literal(true)
+          .describe(
+            "Must be true. Confirms the user approved the exact preview. Nothing is posted without it.",
+          ),
+      },
+      annotations: { destructiveHint: true, idempotentHint: false, openWorldHint: true },
+    },
+    async (input) => handleSheypoorCreateListing(input),
+  );
+
+  server.registerTool(
+    "sheypoor_list_my_listings",
+    {
+      title: "List my Sheypoor listings",
+      description:
+        "List the signed-in account's own listings. On the real backend this uses Sheypoor's /api/v10.0.0/user/listings/active endpoint, which is experimental: the endpoint exists and requires a session (probed 2026-12-13), but its response shape is not live-verified. On the default mock backend it lists simulated listings only. Requires sheypoor_login. Titles and price/status text are scrubbed and marked untrusted. Read-only: makes no changes. Persian example: «آگهی‌های من را نشان بده».",
+      inputSchema: {
+        limit: z
+          .number()
+          .int()
+          .min(1)
+          .max(50)
+          .default(20)
+          .describe("Maximum number of listings to return."),
+      },
+      annotations: { readOnlyHint: true },
+    },
+    async (input) => handleSheypoorListMyListings(input.limit ?? 20),
   );
 }

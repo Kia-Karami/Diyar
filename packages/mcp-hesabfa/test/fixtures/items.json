@@ -1,0 +1,81 @@
+{
+  "Success": true,
+  "ErrorCode": 0,
+  "ErrorMessage": "",
+  "Result": {
+    "TotalCount": 2,
+    "FilteredCount": 2,
+    "From": 1,
+    "To": 2,
+    "List": [
+      {
+        "Id": 1,
+        "Code": "1001",
+        "Name": "Sample goods",
+        "ItemType": 0,
+        "Unit": "pcs",
+        "SubUnit": "",
+        "ConversionFactor": 1,
+        "Barcode": "1234567890123",
+        "Stock": 25,
+        "BuyPrice": 80000,
+        "SellPrice": 100000,
+        "PurchasesTitle": "",
+        "SalesTitle": "",
+        "NodeId": 10,
+        "NodeName": "Goods",
+        "NodeFamily": "Goods: Sample",
+        "Tag": "fixture",
+        "Description": "",
+        "ProductCode": "P-1001",
+        "Active": true,
+        "SalesTaxable": true,
+        "PurchaseTaxable": true,
+        "TaxType": 12,
+        "TaxId": "",
+        "TaxUnit": 0,
+        "ReorderPoint": 5,
+        "LeadTime": 2,
+        "MinimumOrder": 1,
+        "PriceList": [
+          {
+            "Title": "Default",
+            "Currency": "IRR",
+            "Price": 100000
+          }
+        ]
+      },
+      {
+        "Id": 2,
+        "Code": "1002",
+        "Name": "Sample service",
+        "ItemType": 1,
+        "Unit": "pcs",
+        "SubUnit": "",
+        "ConversionFactor": 1,
+        "Barcode": "",
+        "Stock": 0,
+        "BuyPrice": 0,
+        "SellPrice": 109000,
+        "PurchasesTitle": "",
+        "SalesTitle": "",
+        "NodeId": 11,
+        "NodeName": "Services",
+        "NodeFamily": "Services: Sample",
+        "Tag": "",
+        "Description": "",
+        "ProductCode": "",
+        "Active": true,
+        "SalesTaxable": true,
+        "PurchaseTaxable": false,
+        "TaxType": 12,
+        "TaxId": "",
+        "TaxUnit": 0,
+        "ReorderPoint": 0,
+        "LeadTime": 0,
+        "MinimumOrder": 1,
+        "PriceList": []
+      }
+    ]
+  }
+}

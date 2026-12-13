@@ -7,7 +7,7 @@ Jalali dates, Iranian data, and MCP access to Iranian services.
 
 One monorepo with:
 
-- **16 app MCP servers** plus a utility MCP server.
+- **29 app MCP servers** plus a utility MCP server.
 - **27 Persian and Iran skills** for writing, design, web, money, dates, commerce, and
   professional work.
 - A CLI that lists, adds, and removes catalogued servers in Claude Desktop, Cursor, and
@@ -38,20 +38,33 @@ browser login and confirmed actions.
 | `@diyar/mcp-wikipedia` | Persian Wikipedia search and pages       | Public           |
 | `@diyar/mcp-tsetmc`    | Tehran stock quotes and history          | Public           |
 | `@diyar/mcp-tgju`      | Currency, gold, coin, and crypto prices  | Public           |
-| `@diyar/mcp-sheypoor`  | Classifieds search and listing details   | Public           |
 | `@diyar/mcp-bama`      | Car search, details, and price ranges    | Public           |
 | `@diyar/mcp-alibaba`   | Flights, trains, buses, and hotels       | Public           |
+| `@diyar/mcp-jobs`      | Jobvision and Jobinja job search         | Public           |
+| `@diyar/mcp-weather`   | Weather and air quality for Iran         | Public           |
+| `@diyar/mcp-basalam`   | Social-commerce product search           | Public           |
 
 ### Mixed and action MCP servers
 
-| Package                | Purpose                                          | Access                   |
-| ---------------------- | ------------------------------------------------ | ------------------------ |
-| `@diyar/mcp-digikala`  | Product search and prices; optional cart actions | Public, or browser login |
-| `@diyar/mcp-divar`     | Listing search; optional posting actions         | Public, or browser login |
-| `@diyar/mcp-zarinpal`  | Payment links and verification                   | `ZARINPAL_MERCHANT_ID`   |
-| `@diyar/mcp-kavenegar` | SMS, OTP, message status, account credit         | `KAVENEGAR_API_KEY`      |
-| `@diyar/mcp-alopeyk`   | Delivery quotes, orders, status, cancel          | `ALOPEYK_TOKEN` for real |
-| `@diyar/mcp-tapsi`     | Ride quotes, booking, status, cancel             | Browser login for real   |
+| Package                   | Purpose                                          | Access                   |
+| ------------------------- | ------------------------------------------------ | ------------------------ |
+| `@diyar/mcp-digikala`     | Product search and prices; optional cart actions | Public, or browser login |
+| `@diyar/mcp-divar`        | Listing search; optional posting actions         | Public, or browser login |
+| `@diyar/mcp-zarinpal`     | Payment links and verification                   | `ZARINPAL_MERCHANT_ID`   |
+| `@diyar/mcp-kavenegar`    | SMS, OTP, message status, account credit         | `KAVENEGAR_API_KEY`      |
+| `@diyar/mcp-alopeyk`      | Delivery quotes, orders, status, cancel          | `ALOPEYK_TOKEN` for real |
+| `@diyar/mcp-tapsi`        | Ride quotes, booking, status, cancel             | Browser login for real   |
+| `@diyar/mcp-sheypoor`     | Listing search; optional posting actions         | Public, or browser login |
+| `@diyar/mcp-liara`        | Deploy apps, logs, databases                     | `LIARA_TOKEN`            |
+| `@diyar/mcp-arvan`        | DNS, CDN, and storage management                 | `ARVAN_API_KEY`          |
+| `@diyar/mcp-melipayamak`  | SMS, OTP, status, credit                         | `MELIPAYAMAK_API_KEY`    |
+| `@diyar/mcp-hesabfa`      | Invoices, contacts, items, create invoice        | `HESABFA_*`              |
+| `@diyar/mcp-push`         | Pushe and Chabok push notifications              | `PUSHE_*` / `CHABOK_*`   |
+| `@diyar/mcp-telegram`     | Telegram bot messages, updates, chat             | `TELEGRAM_BOT_TOKEN`     |
+| `@diyar/mcp-bale`         | Bale bot messages and updates                    | `BALE_BOT_TOKEN`         |
+| `@diyar/mcp-rubika-eitaa` | Rubika and Eitaa bot messages                    | Bot tokens               |
+| `@diyar/mcp-snappfood`    | Restaurant search, menu, cart, order             | Browser login for real   |
+| `@diyar/mcp-okala`        | Grocery search, product, cart, order             | Browser login for real   |
 
 Action servers default to a mock backend. Real actions are opt-in and require explicit
 confirmation.

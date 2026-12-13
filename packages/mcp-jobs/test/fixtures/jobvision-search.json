@@ -1,0 +1,86 @@
+{
+  "traceId": null,
+  "isSuccess": true,
+  "statusCode": 0,
+  "message": "ok",
+  "data": {
+    "currentPage": 1,
+    "pageSize": 10,
+    "jobPostCount": 2,
+    "jobPosts": [
+      {
+        "id": 1001,
+        "title": "Senior Backend Developer",
+        "properties": {
+          "isInternship": false,
+          "isRemote": true,
+          "isUrgent": true,
+          "requiredRelatedExperienceYears": 5
+        },
+        "company": {
+          "id": 501,
+          "nameFa": "شرکت نمونه",
+          "nameEn": "Sample Co",
+          "pageUrl": "/companies/501/استخدام-شرکت-نمونه"
+        },
+        "location": {
+          "country": { "id": 1, "titleFa": "ایران", "titleEn": "Iran" },
+          "province": {
+            "id": 17,
+            "titleFa": "تهران",
+            "titleEn": "Tehran",
+            "urlTitle": "all-cities-of-tehran"
+          },
+          "city": { "id": 320, "titleFa": "تهران", "titleEn": "Tehran" },
+          "region": { "id": 329, "titleFa": "مرکز", "titleEn": "Center" }
+        },
+        "jobCategories": [
+          { "id": 30, "titleFa": "توسعه نرم افزار و برنامه نویسی", "titleEn": "Software" }
+        ],
+        "workType": { "id": 120, "titleFa": "تمام وقت", "titleEn": "Full Time" },
+        "seniorityLevel": { "id": 172, "titleFa": "کارشناس ارشد", "titleEn": "Senior" },
+        "salary": null,
+        "activationTime": { "date": "2026-12-03T09:14:07Z" },
+        "expireTime": { "date": "2027-02-01T09:14:07Z" }
+      },
+      {
+        "id": 1002,
+        "title": "حسابدار",
+        "properties": {
+          "isInternship": false,
+          "isRemote": false,
+          "isUrgent": false
+        },
+        "company": {
+          "id": 502,
+          "nameFa": "فروشگاه نمونه",
+          "nameEn": "Sample Store",
+          "pageUrl": "/companies/502/استخدام-فروشگاه-نمونه"
+        },
+        "location": {
+          "country": { "id": 1, "titleFa": "ایران", "titleEn": "Iran" },
+          "province": {
+            "id": 21,
+            "titleFa": "خراسان رضوی",
+            "titleEn": "Khorasan Razavi",
+            "urlTitle": "all-cities-of-khorasan-razavi"
+          },
+          "city": { "id": 439, "titleFa": "مشهد", "titleEn": "Mashhad" },
+          "region": null
+        },
+        "jobCategories": [{ "id": 12, "titleFa": "مالی و حسابداری", "titleEn": "Finance" }],
+        "workType": { "id": 120, "titleFa": "تمام وقت", "titleEn": "Full Time" },
+        "seniorityLevel": { "id": 170, "titleFa": "کارشناس", "titleEn": "Specialist" },
+        "salary": {
+          "id": 0,
+          "titleFa": "۴۵ - ۶۰ میلیون تومان",
+          "titleEn": "45 - 60 Million Tomans",
+          "min": 45,
+          "max": 60
+        },
+        "activationTime": { "date": "2026-12-10T09:14:07Z" },
+        "expireTime": { "date": "2027-01-10T09:14:07Z" }
+      }
+    ]
+  }
+}

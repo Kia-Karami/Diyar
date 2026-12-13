@@ -60,6 +60,13 @@ export interface City {
   slug: string;
   /** Persian city name. */
   name: string;
+  /**
+   * Numeric Sheypoor city id, read from the public
+   * `https://www.sheypoor.com/api/web/locations` endpoint on 2026-12-13.
+   * Used only by the experimental real posting adapter; read-only tool output
+   * does not include it.
+   */
+  id?: string;
   /** Additional accepted spellings. */
   aliases?: string[];
 }
@@ -112,6 +119,61 @@ export const CITIES: City[] = [
   { slug: "gonbad-kavus", name: "گنبدکاووس", aliases: ["گنبد کاووس"] },
   { slug: "lahijan", name: "لاهیجان" },
 ];
+
+/**
+ * Numeric city ids read from the public
+ * `https://www.sheypoor.com/api/web/locations` endpoint on 2026-12-13.
+ * Used only by the experimental real posting adapter. The read-only tools and
+ * `sheypoor_list_cities` output are unchanged.
+ */
+const CITY_IDS: Record<string, string> = {
+  tehran: "301",
+  mashhad: "444",
+  isfahan: "127",
+  shiraz: "647",
+  tabriz: "12",
+  karaj: "229",
+  ahvaz: "476",
+  qom: "712",
+  kermanshah: "820",
+  rasht: "920",
+  urmia: "62",
+  zahedan: "577",
+  hamedan: "1087",
+  kerman: "781",
+  yazd: "1111",
+  ardabil: "100",
+  "bandar-abbas": "1035",
+  arak: "999",
+  eslamshahr: "291",
+  zanjan: "536",
+  sanandaj: "730",
+  qazvin: "703",
+  gorgan: "864",
+  sari: "972",
+  babol: "952",
+  amol: "951",
+  neyshabur: "450",
+  dezful: "496",
+  "khomeyni-shahr": "153",
+  "shahin-shahr": "176",
+  qods: "320",
+  varamin: "331",
+  pakdasht: "298",
+  andimeshk: "475",
+  abadan: "478",
+  borujerd: "876",
+  maragheh: "46",
+  sabzevar: "412",
+  semnan: "554",
+  shahrud: "555",
+  "gonbad-kavus": "866",
+  lahijan: "936",
+};
+
+export function resolveCityId(city: City): string | undefined {
+  return city.id !== undefined && city.id.length > 0 ? city.id : CITY_IDS[city.slug];
+}
 
 /**
  * Normalize Persian/Arabic characters and separators so that "Bandar Abbas",

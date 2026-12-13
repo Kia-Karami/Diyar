@@ -1,0 +1,19 @@
+{
+  "isSuccess": true,
+  "data": {
+    "jobCategories": [
+      {
+        "id": 30,
+        "urlTitle": "software",
+        "titleFa": "توسعه نرم افزار و برنامه نویسی",
+        "titleEn": "Software"
+      },
+      {
+        "id": 12,
+        "urlTitle": "finance",
+        "titleFa": "مالی و حسابداری",
+        "titleEn": "Finance"
+      }
+    ]
+  }
+}

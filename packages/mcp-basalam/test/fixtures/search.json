@@ -1,0 +1,115 @@
+{
+  "_fixture": {
+    "source": "GET https://services.basalam.com/web/v1/search/product/search?q=گوشی سامسونگ&from=0&size=12",
+    "retrieved_at": "2026-12-13T14:52:00Z",
+    "note": "Sanitized live response: two products kept, tracking and owner fields removed, image URLs replaced with examples."
+  },
+  "backend_http_status_code": 200,
+  "meta": {
+    "algorithm": "simple_batched_pagination",
+    "count": 2,
+    "experiments": {
+      "new_design_experiment": false,
+      "search_algorithm_v4": false,
+      "search_product_clustering": "disable"
+    },
+    "took": 134
+  },
+  "correction": {
+    "applied": false,
+    "corrected": null,
+    "original": "گوشی سامسونگ",
+    "source": "known_words"
+  },
+  "products": [
+    {
+      "IsAvailable": true,
+      "IsSaleable": true,
+      "_score": 100634.55,
+      "canAddToCart": true,
+      "categoryId": 0,
+      "new_categoryId": 806,
+      "categoryTitle": "گوشی موبایل",
+      "has_variation": false,
+      "id": 68334896,
+      "isVendorOnline": true,
+      "name": "گوشی سامسونگ A07 64/4",
+      "photo": {
+        "MEDIUM": "https://statics.basalam.com/public-000/example/phone-a07.webp",
+        "SMALL": "https://statics.basalam.com/public-000/example/phone-a07-small.webp"
+      },
+      "price": 445000000,
+      "primaryPrice": 499000000,
+      "rating": {
+        "average": 4.6,
+        "count": 12,
+        "signals": 0
+      },
+      "sales_count": 35,
+      "stock": 6,
+      "status": "در دسترس",
+      "vendor": {
+        "cityId": 1784,
+        "id": 1761655,
+        "identifier": "example-shop",
+        "name": "فروشگاه نمونه",
+        "owner": {
+          "city": "ارومیه",
+          "hashId": "exampleHash",
+          "id": 26627943
+        },
+        "score": null,
+        "status": {
+          "id": 2987,
+          "title": "فعال"
+        },
+        "username": "نمونه"
+      }
+    },
+    {
+      "IsAvailable": false,
+      "IsSaleable": false,
+      "_score": 92310.1,
+      "canAddToCart": false,
+      "categoryId": 0,
+      "new_categoryId": 806,
+      "categoryTitle": "گوشی موبایل",
+      "has_variation": true,
+      "id": 45037704,
+      "isVendorOnline": false,
+      "name": "گوشی سامسونگ A55 128/8",
+      "photo": {
+        "MEDIUM": "https://statics.basalam.com/public-000/example/phone-a55.webp"
+      },
+      "price": 780000000,
+      "primaryPrice": null,
+      "rating": {
+        "average": 0,
+        "count": 0,
+        "signals": 0
+      },
+      "sales_count": 0,
+      "stock": 0,
+      "status": "ناموجود",
+      "vendor": {
+        "cityId": 2212,
+        "id": 1485153,
+        "identifier": "second-shop",
+        "name": "فروشگاه دوم",
+        "owner": {
+          "city": "مشهد",
+          "hashId": "secondHash",
+          "id": 22653548
+        },
+        "score": null,
+        "status": {
+          "id": 2987,
+          "title": "فعال"
+        },
+        "username": "دوم"
+      }
+    }
+  ],
+  "sorts": [],
+  "suggestions": []
+}

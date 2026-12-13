@@ -1,0 +1,54 @@
+{
+  "Success": true,
+  "ErrorCode": 0,
+  "ErrorMessage": "",
+  "Result": {
+    "Id": 42,
+    "Number": "1003",
+    "Reference": "TEST-ORDER-1",
+    "Date": "2026-12-13 00:00:00",
+    "DueDate": "2026-12-20 00:00:00",
+    "ContactCode": "000001",
+    "Contact": {
+      "Code": "000001",
+      "Name": "Tohid Store"
+    },
+    "ContactTitle": "Tohid Store",
+    "Sum": 200000,
+    "Payable": 200000,
+    "Paid": 0,
+    "Rest": 200000,
+    "Freight": 0,
+    "FreightPersonCode": "",
+    "FreightPersonName": "",
+    "Note": "Test fixture, no live invoice",
+    "Sent": false,
+    "Returned": false,
+    "InvoiceType": 0,
+    "Status": 1,
+    "InvoiceItems": [
+      {
+        "Id": 501,
+        "RowNumber": 0,
+        "ItemCode": "1001",
+        "Item": {
+          "Code": "1001",
+          "Name": "Sample goods"
+        },
+        "Description": "Sample goods",
+        "Unit": "pcs",
+        "Quantity": 2,
+        "UnitPrice": 100000,
+        "Sum": 200000,
+        "Discount": 0,
+        "Tax": 0,
+        "TotalAmount": 200000,
+        "SerialNumbers": []
+      }
+    ],
+    "Others": [],
+    "Currency": "IRR",
+    "CurrencyRate": 1,
+    "Tag": ""
+  }
+}

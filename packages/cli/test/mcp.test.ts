@@ -8,17 +8,30 @@ const APP_SERVERS = [
   "diyar-alibaba",
   "diyar-alopeyk",
   "diyar-aparat",
+  "diyar-arvan",
+  "diyar-bale",
   "diyar-bama",
+  "diyar-basalam",
   "diyar-digikala",
   "diyar-divar",
   "diyar-ganjoor",
+  "diyar-hesabfa",
+  "diyar-jobs",
   "diyar-kavenegar",
+  "diyar-liara",
+  "diyar-melipayamak",
   "diyar-neshan",
+  "diyar-okala",
+  "diyar-push",
+  "diyar-rubika-eitaa",
   "diyar-sheypoor",
+  "diyar-snappfood",
   "diyar-tapsi",
+  "diyar-telegram",
   "diyar-tgju",
   "diyar-torob",
   "diyar-tsetmc",
+  "diyar-weather",
   "diyar-wikipedia",
   "diyar-zarinpal",
 ];
@@ -39,9 +52,9 @@ afterEach(() => {
 });
 
 describe("catalog", () => {
-  it("loads the utility server, all 16 app servers, and Snapp", () => {
+  it("loads the utility server, all app servers, and Snapp", () => {
     const catalog = loadCatalog();
-    expect(catalog).toHaveLength(18);
+    expect(catalog).toHaveLength(APP_SERVERS.length + 2);
 
     const names = catalog.map((server) => server.name);
     expect(names).toContain("diyar-core");
@@ -85,7 +98,7 @@ describe("mcp list", () => {
   it("prints a human-readable list", () => {
     const result = run(["mcp", "list"]);
     expect(result.code).toBe(0);
-    expect(result.output).toContain("Diyar MCP catalog (18 servers)");
+    expect(result.output).toContain(`Diyar MCP catalog (${loadCatalog().length} servers)`);
     expect(result.output).toContain("diyar-neshan");
     expect(result.output).toContain("snapp");
   });
@@ -94,7 +107,7 @@ describe("mcp list", () => {
     const result = run(["mcp", "list", "--json"]);
     expect(result.code).toBe(0);
     const catalog = JSON.parse(result.output) as Array<{ name: string }>;
-    expect(catalog).toHaveLength(18);
+    expect(catalog).toHaveLength(APP_SERVERS.length + 2);
     expect(catalog.map((server) => server.name)).toContain("diyar-core");
   });
 });

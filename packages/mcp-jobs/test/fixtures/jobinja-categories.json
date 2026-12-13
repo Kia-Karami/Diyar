@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "name": "وب، برنامه‌نویسی و نرم‌افزار",
+    "english_name": "web, software development",
+    "machine_name": "web-software"
+  },
+  {
+    "id": 2,
+    "name": "مالی و حسابداری",
+    "english_name": "finance and accounting",
+    "machine_name": "finance"
+  }
+]

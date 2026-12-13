@@ -1,0 +1,16 @@
+{
+  "data": [
+    {
+      "id": 1,
+      "english_name": "Tehran ",
+      "name": "تهران",
+      "slug": "تهران"
+    },
+    {
+      "id": 2,
+      "english_name": "Khorasan Razavi ",
+      "name": "خراسان رضوی",
+      "slug": "خراسان-رضوی"
+    }
+  ]
+}

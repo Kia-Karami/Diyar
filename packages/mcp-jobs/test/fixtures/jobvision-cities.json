@@ -1,0 +1,17 @@
+{
+  "isSuccess": true,
+  "data": [
+    {
+      "id": 320,
+      "titleFa": "تهران",
+      "titleEn": "Tehran",
+      "state": { "id": 17, "titleFa": "تهران", "titleEn": "Tehran" }
+    },
+    {
+      "id": 439,
+      "titleFa": "مشهد",
+      "titleEn": "Mashhad",
+      "state": { "id": 21, "titleFa": "خراسان رضوی", "titleEn": "Khorasan Razavi" }
+    }
+  ]
+}

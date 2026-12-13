@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="fa">
+  <head>
+    <meta charset="utf-8" />
+    <title>Search results</title>
+  </head>
+  <body>
+    <div class="c-jobSearch__noResult">
+      <span class="c-notify c-notify--large">
+        متاسفانه برای فیلترهای اعمال شده نتیجه‌ای یافت نشد.
+      </span>
+    </div>
+  </body>
+</html>

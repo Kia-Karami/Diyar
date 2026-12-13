@@ -1,0 +1,82 @@
+{
+  "traceId": null,
+  "isSuccess": true,
+  "statusCode": 0,
+  "message": "ok",
+  "data": {
+    "id": 1001,
+    "title": "Senior Backend Developer",
+    "description": "<div><strong>About the role</strong><br>Build APIs and services.</div><p>Remote-friendly team.</p>",
+    "isRemote": true,
+    "isInternship": false,
+    "isUrgent": true,
+    "location": {
+      "country": { "id": 1, "titleFa": "ایران", "titleEn": "Iran" },
+      "province": {
+        "id": 17,
+        "titleFa": "تهران",
+        "titleEn": "Tehran",
+        "urlTitle": "all-cities-of-tehran"
+      },
+      "city": {
+        "id": 320,
+        "titleFa": "تهران",
+        "titleEn": "Tehran",
+        "urlTitle": "tehran"
+      },
+      "region": { "id": 329, "titleFa": "مرکز", "titleEn": "Center" }
+    },
+    "company": {
+      "id": 501,
+      "name": { "titleFa": "شرکت نمونه", "titleEn": "Sample Co" },
+      "logoUrl": "https://example.com/logo.png",
+      "companyLink": "/companies/501/sample-co",
+      "description": {
+        "titleFa": "شرکت نمونه یک شرکت نرم‌افزاری است.",
+        "titleEn": "Sample Co is a software company."
+      }
+    },
+    "jobCategories": [
+      {
+        "id": 30,
+        "titleFa": "توسعه نرم افزار و برنامه نویسی",
+        "titleEn": "Software"
+      }
+    ],
+    "workType": { "titleFa": "تمام وقت", "titleEn": "Full Time" },
+    "seniorityLevel": { "titleFa": "کارشناس ارشد", "titleEn": "Senior" },
+    "salary": {
+      "titleFa": "۴۵ - ۶۰ میلیون تومان",
+      "titleEn": "45 - 60 Million Tomans",
+      "min": 45,
+      "max": 60
+    },
+    "gender": { "titleFa": "تفاوتی ندارد" },
+    "industry": { "titleFa": "فناوری اطلاعات" },
+    "requiredRelatedExperienceYears": 5,
+    "workDays": "Saturday to Wednesday",
+    "isExpired": false,
+    "activationTime": { "date": "2026-12-03T09:14:07Z" },
+    "expireTime": { "date": "2027-02-01T09:14:07Z" },
+    "academicRequirements": [
+      {
+        "academicField": { "titleFa": "کامپیوتر" },
+        "degreeLevel": { "titleFa": "کارشناسی" }
+      }
+    ],
+    "softwareRequirements": [
+      {
+        "software": { "titleFa": "TypeScript" },
+        "skill": { "titleFa": "پیشرفته" }
+      }
+    ],
+    "languageRequirements": [
+      {
+        "language": { "titleFa": "انگلیسی" },
+        "skill": { "titleFa": "متوسط" }
+      }
+    ],
+    "skills": [{ "titleFa": "Node.js" }, { "titleFa": "PostgreSQL" }],
+    "benefits": [{ "titleFa": "بیمه درمان تکمیلی" }]
+  }
+}

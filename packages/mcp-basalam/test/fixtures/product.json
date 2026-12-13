@@ -1,0 +1,121 @@
+{
+  "_fixture": {
+    "source": "GET https://services.basalam.com/web/v1/core/product/68334896",
+    "retrieved_at": "2026-12-13T14:53:00Z",
+    "note": "Sanitized live response: description shortened, owner and user objects removed, image URLs replaced with examples."
+  },
+  "backend_http_status_code": 200,
+  "id": 68334896,
+  "title": "گوشی سامسونگ A07 64/4",
+  "description": "گوشی اقتصادی سامسونگ با حافظه داخلی ۶۴ گیگابایت و رم ۴ گیگابایت. این متن برای تست کوتاه شده است.",
+  "price": 445000000,
+  "primary_price": 499000000,
+  "discount": null,
+  "inventory": 6,
+  "is_available": true,
+  "is_saleable": true,
+  "is_showable": true,
+  "can_add_to_cart": true,
+  "rating": 4.6,
+  "review_count": 12,
+  "salesCount": 35,
+  "viewCount": 640,
+  "created_at": "2026-11-25 14:29:11",
+  "updated_at": "2026-12-12 20:40:49",
+  "category": {
+    "id": 806,
+    "parent_id": 10,
+    "title": "گوشی موبایل",
+    "parent": {
+      "id": 10,
+      "parent_id": 0,
+      "title": "کالای دیجیتال"
+    }
+  },
+  "navigation": {
+    "categoryIds": [806],
+    "parent": {
+      "categoryIds": [10],
+      "slug": "electronic-devices",
+      "title": "کالای دیجیتال"
+    },
+    "slug": "mobile-phones",
+    "title": "گوشی موبایل"
+  },
+  "attributes": [
+    {
+      "id": 73033723,
+      "key": "نوع پردازنده - CPU",
+      "value": "Mediatek Helio G99 (6 nm)"
+    },
+    {
+      "id": 75658919,
+      "key": "حافظه داخلی",
+      "value": "64 گیگابایت"
+    },
+    {
+      "id": 75658920,
+      "key": "حافظه RAM",
+      "value": "4 گیگابایت"
+    }
+  ],
+  "attribute_groups": [
+    {
+      "attributes": [
+        {
+          "id": 1707,
+          "title": "حافظه داخلی",
+          "value": "64",
+          "unit": null
+        }
+      ]
+    }
+  ],
+  "photo": {
+    "extra_small": "https://statics.basalam.com/public-000/example/phone-a07-small.webp",
+    "large": "https://statics.basalam.com/public-000/example/phone-a07-large.webp",
+    "medium": "https://statics.basalam.com/public-000/example/phone-a07.webp"
+  },
+  "photos": [],
+  "vendor": {
+    "id": 1761655,
+    "identifier": "example-shop",
+    "title": "فروشگاه نمونه",
+    "city": {
+      "id": 1784,
+      "parent_id": 4,
+      "title": "ارومیه",
+      "parent": {
+        "id": 4,
+        "title": "آذربایجان غربی"
+      }
+    },
+    "score": null,
+    "product_count": 1,
+    "is_active": true,
+    "status": {
+      "id": 2987,
+      "title": "فعال"
+    },
+    "owner": {
+      "id": 26627943,
+      "hashId": "exampleHash",
+      "name": "مالک نمونه"
+    },
+    "user": {
+      "id": 26627943,
+      "hash_id": "exampleHash",
+      "gender": {
+        "name": "مرد"
+      }
+    }
+  },
+  "status": {
+    "id": 2976,
+    "title": "در دسترس"
+  },
+  "shipping_data": {
+    "illegal_for_iran": false,
+    "illegal_for_same_city": false
+  }
+}
