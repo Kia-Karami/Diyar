@@ -1,0 +1,47 @@
+# ---------- Secrets ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.json
+
+# ---------- macOS ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ---------- Editors / IDEs ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---------- Logs ----------
+*.log
+logs/
+
+# ---------- Dependencies ----------
+node_modules/
+.pnp
+.pnp.js
+vendor/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---------- Build output ----------
+dist/
+build/
+out/
+target/
+*.tsbuildinfo
+coverage/
+
+# ---------- Misc ----------
+tmp/
+temp/
+.cache/
