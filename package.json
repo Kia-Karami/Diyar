@@ -13,6 +13,7 @@
     "build": "pnpm -r run build",
     "build:plugin": "node scripts/build-plugin.mjs",
     "check:plugin": "pnpm --filter @diyar/mcp-core exec node scripts/check-plugin.mjs",
+    "install:clients": "node scripts/install.mjs",
     "test": "vitest run",
     "typecheck": "pnpm build && pnpm -r run typecheck",
     "lint": "eslint .",

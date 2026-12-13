@@ -49,6 +49,12 @@
         "name": "DIGIKALA_MCP_HOME",
         "required": false,
         "description": "Override the session directory. Default ~/.diyar/digikala."
+      },
+      {
+        "name": "DIGIKALA_ACCOUNT",
+        "required": false,
+        "default": "off",
+        "description": "off disables login and cart tools; set to account to enable them."
       }
     ],
     "kind": "mixed",

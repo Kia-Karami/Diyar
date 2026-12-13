@@ -3,6 +3,21 @@
 Persian and Iran capabilities for AI agents. Diyar gives an agent correct Persian text,
 Jalali dates, Iranian data, and MCP access to Iranian services.
 
+## Install with your agent
+
+Paste this repository into Claude Code, Cursor, or another agent and say:
+
+> Install Diyar from https://github.com/Kia-Karami/Diyar
+
+The agent follows [INSTALL.md](INSTALL.md). The one command is:
+
+```bash
+node scripts/install.mjs --project /path/to/your/project
+```
+
+It installs the Claude Code plugin, the Claude Desktop config, or Cursor rules and MCP
+servers, depending on what it finds. No API key is needed for the seven bundled servers.
+
 ## Status
 
 One monorepo with:
