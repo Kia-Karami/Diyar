@@ -1,3 +1,6 @@
 dist
 node_modules
 pnpm-lock.yaml
+plugins/diyar/servers
+plugins/diyar/skills
+plugins/diyar/.mcp.json

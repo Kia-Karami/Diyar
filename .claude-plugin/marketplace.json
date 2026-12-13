@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "diyar",
+  "description": "Persian and Iran capabilities for Claude Code: skills and read-only MCP servers.",
+  "owner": {
+    "name": "Kia-Karami",
+    "email": "KiarashKarami.me@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "diyar",
+      "source": "./plugins/diyar",
+      "description": "Persian and Iran skills with read-only MCP servers for Digikala, Torob, Wikipedia, Weather, Jobs, and Basalam.",
+      "version": "0.1.0"
+    }
+  ]
+}

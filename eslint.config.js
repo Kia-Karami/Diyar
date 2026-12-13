@@ -10,6 +10,7 @@ export default tseslint.config(
       "**/*.d.ts",
       "pnpm-lock.yaml",
       "skills/**",
+      "plugins/diyar/**",
       ".agents/**",
       ".claude/**",
     ],
@@ -22,6 +23,12 @@ export default tseslint.config(
     rules: {
       "no-undef": "off",
       "@typescript-eslint/consistent-type-imports": "error",
+    },
+  },
+  {
+    files: ["scripts/**/*.mjs", "packages/*/scripts/**/*.mjs"],
+    languageOptions: {
+      globals: { console: "readonly", process: "readonly" },
     },
   },
 );

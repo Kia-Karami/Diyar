@@ -1,0 +1,49 @@
+{
+  "mcpServers": {
+    "diyar-core": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/servers/core.mjs"
+      ]
+    },
+    "diyar-digikala": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/servers/digikala.mjs"
+      ],
+      "env": {
+        "DIGIKALA_ACCOUNT": "off"
+      }
+    },
+    "diyar-torob": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/servers/torob.mjs"
+      ]
+    },
+    "diyar-wikipedia": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/servers/wikipedia.mjs"
+      ]
+    },
+    "diyar-weather": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/servers/weather.mjs"
+      ]
+    },
+    "diyar-jobs": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/servers/jobs.mjs"
+      ]
+    },
+    "diyar-basalam": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/servers/basalam.mjs"
+      ]
+    }
+  }
+}

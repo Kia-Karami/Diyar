@@ -1,0 +1,15 @@
+{
+  "$schema": "https://anthropic.com/claude-code/plugin.schema.json",
+  "name": "diyar",
+  "version": "0.1.0",
+  "description": "Persian and Iran skills plus read-only MCP servers for shopping, price comparison, knowledge, jobs, weather, and social commerce.",
+  "author": {
+    "name": "Kia-Karami",
+    "email": "KiarashKarami.me@gmail.com"
+  },
+  "homepage": "https://github.com/Kia-Karami/Diyar",
+  "repository": "https://github.com/Kia-Karami/Diyar",
+  "license": "MIT",
+  "keywords": ["persian", "iran", "mcp", "jalali", "persian-writing"],
+  "skills": ["./skills"]
+}

@@ -10,12 +10,34 @@ One monorepo with:
 - **29 app MCP servers** plus a utility MCP server.
 - **27 Persian and Iran skills** for writing, design, web, money, dates, commerce, and
   professional work.
+- A **Claude Code plugin** with all skills, seven read-only MCP servers, and four commands.
 - A CLI that lists, adds, and removes catalogued servers in Claude Desktop, Cursor, and
   Claude Code.
 
 The Snapp MCP is maintained separately at
 [Kia-Karami/snapp-mcp](https://github.com/Kia-Karami/snapp-mcp). It is the reference for
 browser login and confirmed actions.
+
+## Install as a plugin
+
+Claude Code:
+
+```text
+/plugin marketplace add Kia-Karami/Diyar
+/plugin install diyar@diyar
+```
+
+The plugin includes all 27 skills, seven read-only MCP servers (core, Digikala, Torob,
+Wikipedia, Weather, Jobs, Basalam), and four commands.
+
+Cursor:
+
+```bash
+node packages/cli/dist/index.js skills install --client cursor --write
+node packages/cli/dist/index.js mcp add diyar-digikala --client cursor --write
+```
+
+Packaging details: [docs/client-packaging.md](docs/client-packaging.md).
 
 ## Packages
 

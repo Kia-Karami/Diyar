@@ -4,6 +4,7 @@ import { homedir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { VERSION } from "@diyar/core";
+import { handleSkills } from "./skills.js";
 
 export interface CommandResult {
   code: number;
@@ -43,6 +44,10 @@ export interface RunOptions {
   platform?: NodeJS.Platform;
   env?: NodeJS.ProcessEnv;
   catalogPath?: string;
+  /** Home directory used for user-scope skill installs. Injected by tests. */
+  home?: string;
+  /** Repository root that holds skills/. Injected by tests. */
+  repoRoot?: string;
 }
 
 interface ServerConfig {
@@ -76,6 +81,9 @@ Commands:
                                              Add a server to a client config.
   mcp remove <name> --client <client> [--write]
                                              Remove a server from a client config.
+  skills list [--json]                       List the bundled skills.
+  skills install --client cursor|claude [--scope project|user] [--write]
+                                             Install skills as Cursor rules or Claude skills.
 
 MCP clients:
   claude-desktop, cursor, claude-code
@@ -554,6 +562,13 @@ export function run(argv: readonly string[], options: RunOptions = {}): CommandR
       } catch (error: unknown) {
         return fail(error instanceof Error ? error.message : String(error));
       }
+
+    case "skills":
+      return handleSkills(rest, {
+        repoRoot: options.repoRoot ?? REPO_ROOT,
+        projectRoot: options.projectRoot ?? process.cwd(),
+        home: options.home ?? homedir(),
+      });
 
     default:
       return { code: 1, output: `Unknown command: ${command}\n\n${HELP}` };

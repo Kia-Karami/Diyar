@@ -7,7 +7,7 @@ import { afterEach, beforeEach, describe, expect, it } from "vitest";
 import { clearCache } from "../src/client.js";
 import { createAccountRuntime, type AccountRuntime } from "../src/account/runtime.js";
 import { CART_ADD_INPUT, CART_REMOVE_INPUT, requireConfirm } from "../src/account/tools.js";
-import { createServer } from "../src/index.js";
+import { createServer, createServerFromEnv } from "../src/index.js";
 
 let home: string;
 
@@ -238,5 +238,21 @@ describe("digikala account tools", () => {
     expect(body.notice).toMatch(/digikala_login/);
 
     await disconnect();
+  });
+
+  it("exposes only read tools when DIGIKALA_ACCOUNT=off", async () => {
+    const server = createServerFromEnv({ DIGIKALA_ACCOUNT: "off" });
+    const client = new Client({ name: "diyar-test", version: "0.0.0" });
+    const [clientTransport, serverTransport] = InMemoryTransport.createLinkedPair();
+
+    await server.connect(serverTransport);
+    await client.connect(clientTransport);
+
+    const tools = await client.listTools();
+    expect(tools.tools).toHaveLength(4);
+    expect(tools.tools.map((tool) => tool.name)).not.toContain("digikala_login");
+
+    await client.close();
+    await server.close();
   });
 });

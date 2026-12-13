@@ -122,9 +122,14 @@ export function createServer(options: CreateServerOptions = {}): McpServer {
   return server;
 }
 
+export function createServerFromEnv(env: NodeJS.ProcessEnv = process.env): McpServer {
+  return env.DIGIKALA_ACCOUNT === "off"
+    ? createServer()
+    : createServer({ account: createAccountRuntime() });
+}
+
 async function main(): Promise<void> {
-  const account = createAccountRuntime();
-  const server = createServer({ account });
+  const server = createServerFromEnv();
   const transport = new StdioServerTransport();
   await server.connect(transport);
 }
