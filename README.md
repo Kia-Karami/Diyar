@@ -1,3 +1,5 @@
+![Diyar — Make your agent native in Persian](assets/banner.png)
+
 # Diyar
 
 Persian and Iran capabilities for AI agents. Diyar gives an agent correct Persian text,
